@@ -1,1 +1,1192 @@
-{}
+{
+    "2612.08196": {
+        "title": "Dynamical Excitation of the Cold Classical Kuiper Belt",
+        "authors": [
+            "Amir Siraj",
+            "Christopher F. Chyba",
+            "Scott Tremaine"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.08196v1/fig_rayleigh_free_elements.svg",
+                "caption": "Figure 1: Free eccentricities (top) and free inclinations (bottom) of the $N=741$ cold classical KBOs of our sample (blue), with Rayleigh distributions (black) overlaid; the inclination distribution is truncated at the $i<4^{\\circ}$ selection edge. The curves are drawn with modes $\\sigma_{e}=0.05$ and $\\sigma_{i}=1.7^{\\circ}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08196v1/fig_obs_sigma_single.svg",
+                "caption": "Figure 2: Modes of maximum-likelihood Rayleigh fits to the free eccentricities (red) and free inclinations (blue, in radians) of the cold classical sample, in five $1$-AU bins of semimajor axis, with $1\\sigma$ bootstrap uncertainties. $\\sigma_{e}$ and $\\sigma_{i}$ are comparable at the belt\u2019s inner edge; $\\sigma_{e}$ rises outward by a factor of $2.5$ while $\\sigma_{i}$ remains essentially flat."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08196v1/fig_nbody_bestchi2_vs_mass_unc.svg",
+                "caption": "Figure 3: Best pooled $\\chi^{2}_{u}$ as a function of $m_{p}$, one curve per perihelion class ($q_{p}=40$, $42$, and $50$\u00a0AU); each curve takes the lowest $\\chi^{2}_{u}$ over the $(a_{p},i_{p})$ grid and over time at that $(m_{p},q_{p})$. Shaded bands show the $\\pm 1\\sigma$ seed-sampling uncertainty (Section\u00a0VI.6). The $q_{p}=50$\u00a0AU class reaches $\\chi^{2}_{u}\\sim 3$ at $m_{p}=2-4\\,M_{\\oplus}$ and is the best fitting; the $q_{p}=42$\u00a0AU class is competitive only through a narrow high-inclination pocket; the $q_{p}=40$\u00a0AU class is not competitive at any mass."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08196v1/fig_nbody_top10_distinct_families_unc_qcolormap.svg",
+                "caption": "Figure 4: Free-eccentricity profile $\\sigma_{e}(a)$ (top) and free-inclination profile $\\sigma_{i}(a)$ (bottom) of the top $10$ distinct planets (colored, ranked as in Table\u00a02), compared with the observed CCKB profiles (black, with bootstrap error bars). Line styles distinguish the $q_{p}=50$\u00a0AU, $a_{p}=55$\u00a0AU family (solid), the $q_{p}=42$\u00a0AU, $a_{p}=65$\u00a0AU, $i_{p}=20^{\\circ}$ family (dotted), and the remaining planets (dash-dotted). The parameters, best-fit time, $\\chi^{2}_{u}$, and winning probability of each planet are given in Table\u00a02."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08196v1/fig_nbody_longa_chi2.svg",
+                "caption": "Figure 5: Pooled $\\chi^{2}_{u}$ trajectories from the $$1$$-Gyr follow-up integrations at $a_{p}\\in\\{55,60,65,80,100,150\\}$\u00a0AU and $(m_{p},q_{p},i_{p})=(3\\,M_{\\oplus},50~{\\rm AU},2^{\\circ})$, shown at the 1\u00a0Myr snapshot cadence."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08196v1/fig_nbody_outeredge_classes.svg",
+                "caption": "Figure 6: Cold $dN/da$ ($e<0.1$, $i<5^{\\circ}$) at four time snapshots in the $42-100$\u00a0AU follow-up integration of the best-fit planet ($m_{p}=3\\,M_{\\oplus}$, $a_{p}=55$\u00a0AU, $q_{p}=50$\u00a0AU, $i_{p}=2^{\\circ}$)."
+            }
+        ],
+        "abstract": "The cold classical Kuiper belt (CCKB) is the solar system's most dynamically pristine population, yet it carries a residual velocity dispersion that standard mechanisms do not readily explain. Its free eccentricities and inclinations are well approximated by Rayleigh distributions with modes $\\sigma_e \\simeq 0.05$ and $\\sigma_i \\simeq 1.7^\\circ$, and $\\sigma_e$ grows by a factor of $\\simeq 2.5$ across $42-47$ AU while $\\sigma_i$ remains flat. Self-stirring, stirring by the hot classical population, and excitation inherited at formation all fall short by an order of magnitude or more, and Neptune-migration histories achieve the observed level but have not been shown to produce the observed outward growth of $\\sigma_e$. We show that a planet with mass $m_p \\sim 1-4\\, M_\\oplus$, semimajor axis $a_p \\sim 50-70$ AU, perihelion just inside or just outside the cold belt, inclination $i_p \\lesssim 30^\\circ$, and a residence time $\\sim 10-100$ Myr can reproduce the observed dispersions. A single such planet produces the level, the Rayleigh shape, and the radial $\\sigma_e$ gradient, the last being the fingerprint of a spatially localized perturber. The favored configuration, with perihelion just outside the belt, stirs the cold belt most strongly near its outer edge and imposes an eccentricity ceiling. If the belt once extended farther, the same configuration could truncate it near $47$ AU, where the observed edge lacks a widely accepted explanation. Such a planet could have had its perihelion raised onto a detached orbit, as proposed for several distant-planet candidates, or been ejected. The CCKB's excitation and outer edge are natural byproducts of a phase the early solar system plausibly passed through.\n    "
+    },
+    "2612.08295": {
+        "title": "Quaoar's Shape and Gravity: Constraints on Differentiation and Nonhydrostatic Support",
+        "authors": [
+            "Csaba Kiss",
+            "Anik\u00f3 Farkas-Tak\u00e1cs"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.08295v1/quaoar_analogue_efficiency.svg",
+                "caption": "Figure 1: Bulk serpentinization efficiency as a function of accretion start time\n$t_{0}$ after CAI formation for Quaoar-1,\nQuaoar-2, and the Orcus\n($R=400$\u2009km, $\\rho$=1.53\u2009g\u2009cm-3), Pluto\n($$R=1200$$\u2009km, $\\rho$=1.80\u2009g\u2009cm-3), and Eris\n(R=1200\u2009km, $\\rho$=2.40\u2009g\u2009cm-3) analogue configurations\nof Farkas-Tak\u00e1cs & Kiss [4]. All values refer to the simulation endpoints, 1.5\u2009Myr after accretion begins. Lines connect the calculated cases to guide the eye.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08295v1/quaoar_temperature_cross_sections.png",
+                "caption": "Figure 2: Temperature cross-sections of the Quaoar-1 and Quaoar-2 simulations for accretion beginning 3, 4, and 5\u2009Myr after CAI formation, as labelled. Colours show the temperature at the end of each simulation, 1.5\u2009Myr after the onset of accretion, using a common scale. Concentric annuli represent the original spherical simulation shells, before any assumed redistribution by differentiation. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08295v1/cross_sections_3myr_all_shapes.svg",
+                "caption": "Figure 3: \nPolar cross-sections of segregated Quaoar models derived from simulations starting 3\u00a0Myr after CAI formation. Brown, green, and blue indicate residual rock, serpentine, and water ice, respectively. The hydrostatic, prescribed oblate, Kiss, and Proudfoot models use the Quaoar-1 composition, whereas the Margoti triaxial\nmodels use the Quaoar-2 composition.\nPanels show approximate hydrostatic figures at rotation periods of 8.84 and 17.68\u00a0h, a prescribed oblate figure with $f=0.097$,\nand three families of prescribed triaxial figures.\nThe Kiss models adopt $a/b=1.19$ and $b/c=1.16$ [11]; the Margoti models adopt $(a,b,c)=(620.7,546.5,511.5)$\u00a0km [14]; and the Proudfoot models use the occultation-based shape adopted by\nProudfoot et\u00a0al. [19], with\n$(a,b,c)=(583.3,555.3,510.0)$\u00a0km.\nThe prescribed oblate model retains the internal boundaries of the 8.84\u00a0h hydrostatic reference.\nFor each triaxial family, internal interfaces are spherical, follow the corresponding long-period hydrostatic reference, have half the logarithmic axis distortion of the exterior, or are geometrically similar to the exterior. Component masses and volumes are conserved between interface prescriptions within each family. All panels share the same spatial scale, without exaggeration of flattening. Prescribed figures are illustrative nonhydrostatic configurations,\nnot demonstrated mechanically stable solutions.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08295v1/shape_J2_reviewer_revision.svg",
+                "caption": "Figure 4: Gravitational quadrupole coefficient $J_{2}$, normalized to a reference radius of 549\u00a0km, versus flattening for the Quaoar interior models. Colours distinguish model families and the additional 4- and 5-Myr fully segregated oblate endpoints, as indicated in the legend. Filled and open symbols denote fully segregated rock\u2013serpentine\u2013ice interiors and mixed rock\u2013serpentine cores beneath ice mantles, respectively. Solid and dotted curves show approximate hydrostatic sequences at 8.84 and 17.68\u00a0h, while dashed tracks show prescribed oblate deformations at 8.84\u00a0h using the 3-Myr models. Stars mark homogeneous benchmarks. Triaxial models adopt the external axis ratios of the indicated models; their horizontal coordinate is the rotational-phase-averaged apparent flattening for an equator-on view. For each triaxial shape family, both interior arrangements are evaluated with four internal-interface geometries, distinguished by symbol shape: spherical, oblate-reference, half-distorted, and geometrically similar to the exterior. The triaxial points include the 3, 4, and 5\u00a0Myr models; some symbols overlap. These discrete configurations are distinct from the intermediate compositional-segregation sequences shown by the oblate hydrostatic curves. The horizontal bar for the Kiss models shows the rotational-phase range; the other horizontal envelopes also reflect the adopted axis uncertainties. Stress annotations give $S_{\\rm VM}$ in MPa; all triaxial models use 17.68\u2009h rotation period.\nThe \u201c17.68 h oblate\u201d annotation refers to the prescribed $f=0.097$ geometries evaluated at the longer period, not the hydrostatic reference. The grey vertical band indicates the adopted oblate-shape constraint at $2\\sigma$; this constraint does not directly apply to the phase-averaged triaxial projections. The separate right-hand panel shares the $J_{2}$ scale: the green point and error bar show the median and 16th\u201384th percentile interval of the pole-constrained solution of Proudfoot et\u00a0al. [18], while magenta ticks with downward arrows indicate the alternative robust-outlier-fit upper limits, $J_{2}<0.026$ ($1\\sigma$) and $J_{2}<0.042$ ($2\\sigma$). Annotation arrows in the main panel connect labels to the corresponding model configurations."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08295v1/quaoar_friction_stress_combined.svg",
+                "caption": "Figure 5: Whole-body stress and frictional-support diagnostics for Quaoar\u2019s prescribed figures, adopting 8.84\u00a0h for the oblate models and 17.68\u00a0h for the triaxial models. Symbols plotted against the lower horizontal axis give the von Mises equivalent of the volume-averaged stress tensor, $S_{\\rm VM}$, and the minimum friction angle, $\\phi_{\\min}^{\\rm avg}$, required to satisfy the averaged cohesionless Drucker\u2013Prager criterion. Colours distinguish the external-shape models, symbol shapes identify the internal-interface geometries, and filled/open symbols denote fully segregated interiors/mixed silicate cores beneath ice mantles. The points include simulations beginning 3, 4, and 5\u00a0Myr after CAI formation. Crosses connected horizontally to the symbols show the conditional ice-mantle allocation $S_{\\rm ice}=S_{\\rm VM}(V/V_{\\rm ice})$. Their vertical positions retain the whole-body friction thresholds and do not represent an ice-specific failure calculation. Dashed curves, read against the upper horizontal axis, bound the minimum Drucker\u2013Prager intercept $k_{\\min}^{\\rm avg}(\\phi)$ within each shape family; pale shading spans the model range and describe necessary averaged support requirements.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08295v1/durham_strain_times.svg",
+                "caption": "Figure 6: \nTime required to accumulate 1% creep strain in water ice\nas a function of temperature, assuming constant differential\nstresses of 1, 2, and 3\u00a0MPa (colours).\nDotted, dashed, and dash-dotted curves show the Goldsby composite\nflow law for grain sizes of 0.1, 1, and 10\u00a0mm, respectively.\nSolid curves show the independently calibrated dislocation-creep\nregime\u00a0B tabulated by Durham & Stern [3], which is\ngrain-size independent ($p=0$).\nThe horizontal line marks 4.5\u00a0Gyr.\nPressure corrections are neglected in both prescriptions.\nThe low-temperature predictions involve substantial extrapolation\nof laboratory flow laws; the Durham curves retain regime\u00a0B\nthroughout and do not include a transition to regime\u00a0C.\nThese constant-condition strain-accumulation times are not\nglobal figure-relaxation times.\n"
+            }
+        ],
+        "abstract": "Quaoar's occultation-derived shapes, rotational light curves, and satellite-based gravitational constraints provide a joint test of its internal differentiation and departure from hydrostatic equilibrium. We combine early serpentinization simulations with interior models ranging from locally mixed compositions to segregated rock--serpentine--ice layers. For the proposed oblate and triaxial figures, we calculate gravitational quadrupoles, approximate hydrostatic references, and whole-body stress diagnostics of the required mechanical support. Mineral hydration depends strongly on formation time, modifying both the silicate composition and the remaining water inventory. For the 8.84~h rotation period corresponding to a single-peaked light curve, differentiation improves agreement with the low satellite orbit derived gravitational quadrupole but produces an equilibrium figure rounder than the nominal occultation solution. Prescribing the observed oblate flattening gives whole-body equivalent stresses below 1~MPa, compared with several MPa or more for the proposed triaxial configurations at the 17.68~h period corresponding to a double-peaked light curve; some of these triaxial configurations remain compatible with the satellite-based gravitational constraints. The oblate figure rotating at 8.84~h requires the least integrated deviatoric support, making it the least mechanically demanding candidate for long-term preservation among the tested nonhydrostatic models. Interpreting it as a differentiated oblate fossil figure would require more despinning than Weywot's outward migration can supply at its currently estimated mass. Quaoar's shape and gravitational quadrupole therefore constrain its internal and rotational evolution jointly, while preservation over the age of the Solar System remains dependent on the thermal structure and rheology of the supporting material.\n    "
+    },
+    "2612.08397": {
+        "title": "Evidence against local gravitational instability in the massive protoplanetary disk of WaOph 6",
+        "authors": [
+            "Nicol\u00e1s Viaux",
+            "Alejandra Rojas Lilay\u00fa",
+            "James Miley"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.08397v1/fig1_residuals_arms.png",
+                "caption": "Figure 1: The spiral substructure of WaOph\u00a06 in 2017 and 2025. Residual images after subtraction of an axisymmetric model fitted in the visibilities, in units of the noise of each image, at a common resolution of $0.15^{\\prime\\prime}$ (circle), made from the adopted visibilities as in Extended Data Fig.\u00a04, with the effective geometry of each epoch (that of the joint fit for 2021). Black lines: crest of the arms A and B traced in the 2017 residual; in the 2025 panel the same crest is rotated by $4.3^{\\circ}$, the rigid rotation fitted in the visibilities, and in the 2021 panel it is drawn without rotation. Green dashed line (2025 panel): the 2017 crest displaced as it would be by Keplerian shear, $4.3^{\\circ}$ at 40\u00a0au plus the shear of the gas over 7.78\u00a0yr; at the ends of the arms the two lines differ by at most $0.05^{\\prime\\prime}$, less than the beam, which is why the measurement is made in the visibilities. Open circles: crest traced independently in each image. The 2021 epoch is used as a check."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08397v1/fig3_delta_simulations.svg",
+                "caption": "Figure 2: Shear of the pattern in the data and in simulations with a known shear. Difference of angular speed of the pattern between 34 and 60\u00a0au, $f\\,[\\Omega_{\\rm K}(34~{\\rm au})-\\Omega_{\\rm K}(60~{\\rm au})]$, with the effective geometry of each epoch profiled. Histograms: 40 simulations with Keplerian shear (open) and 40 with a rigid pattern (grey), in which a continuous pattern is injected and analysed in the same way as the data. Diamond and grey band: the data, with statistical and systematic uncertainties added in quadrature. Vertical lines: rigid pattern (dotted) and Keplerian shear of the gas (dash-dotted)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08397v1/fig4a_pv_diagrams.png",
+                "caption": "Figure 3: The gas rotates in a Keplerian fashion. Top: position\u2013velocity diagrams of 12CO $J=2$\u20131 along the major axis of the disk in 2017 and 2025, averaged over one beam across the cut. White contour: $5\\sigma$. Dashed line: Keplerian curve for $M_{\\star}=1.056\\,M_{\\odot}$ and an inclination of $47.4^{\\circ}$, for the midplane. Grey band: velocities contaminated by the Ophiuchus cloud. Bottom: azimuthal velocity per ring in 2017 (open squares) and 2025 (filled circles) with $1\\sigma$ uncertainties, the Keplerian curve, and the residuals."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08397v1/fig4b_rotation_curve.svg",
+                "caption": "Figure 3: The gas rotates in a Keplerian fashion. Top: position\u2013velocity diagrams of 12CO $J=2$\u20131 along the major axis of the disk in 2017 and 2025, averaged over one beam across the cut. White contour: $5\\sigma$. Dashed line: Keplerian curve for $M_{\\star}=1.056\\,M_{\\odot}$ and an inclination of $47.4^{\\circ}$, for the midplane. Grey band: velocities contaminated by the Ophiuchus cloud. Bottom: azimuthal velocity per ring in 2017 (open squares) and 2025 (filled circles) with $1\\sigma$ uncertainties, the Keplerian curve, and the residuals."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08397v1/fig5_toomre.svg",
+                "caption": "Figure 4: Toomre parameter of the disk. $Q$ as a function of radius, computed with the Keplerian frequency for the stellar mass of this work and with the gas surface density and midplane temperature of ref.\u00a0Pezzotta et al. (2026). Line and bands: median and $1\\sigma$ and $2\\sigma$ intervals from a Monte Carlo propagation of the uncertainties of the inputs. Circles: values at 30, 50 and 66\u00a0au quoted in the text; diamond: minimum of the profile. Horizontal lines: $Q=1$ and $Q=1.7$. Shaded region: radial range of the spiral substructure."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08397v1/ed1_shear_illustration.svg",
+                "caption": "Extended Data Fig. 1: Meaning o$f$ the shear factor. Analytic illustration, without data. a) Angular speed of the gas (grey) and of the pattern (black) for three values of f. Dotted line: reference radius $r_{0}=40$\u00a0au, where all patterns turn at the same speed $\\Omega_{0}$, which is free in the fit and is set to $0.8^{\\circ}\\,{\\rm yr}^{-1}$ for the drawing. b) Rotation at each radius after 7.78\u00a0yr, relative to $r_{0}$. c), d) A two-armed logarithmic spiral with a pitch angle of $15^{\\circ}$ at a time $t_{0}$ and 40\u00a0yr later, for $f=0$ and $f=1$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08397v1/ed_raw_images.png",
+                "caption": "Extended Data Fig. 2: Continuum images before subtraction of the axisymmetric model. Images of 2017, 2021 and 2025, each at its native resolution (CLEAN images made before the final amplitude self-calibration, shown for illustration) (beams of $0.08^{\\prime\\prime}\\times 0.04^{\\prime\\prime}$, $0.13^{\\prime\\prime}\\times 0.09^{\\prime\\prime}$ and $0.11^{\\prime\\prime}\\times 0.08^{\\prime\\prime}$, ellipses), in units of the peak intensity of each image and with a linear scale saturated at 0.2 of the peak to show the outer disk. Dashed lines: crests of the arms A and B of Fig.\u00a01, rotated by $4.3^{\\circ}$ in 2025 and drawn without rotation in 2021."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08397v1/Figures/ed3_arm_significance.png",
+                "caption": "Extended Data Fig. 3: Significance of the arm segments in each epoch. Each arm is divided into four radial bands. The amplitude of a template for each segment, made from the pattern fitted to 2017 alone and rotated by the rigid rotation of each epoch, is fitted to the residual visibilities of that epoch, and the label is the amplitude divided by its uncertainty: formal for 2017, whose data define the pattern, and for 2021 and 2025 the smaller of the formal value and that from the scatter of the same fit with the templates placed at 25 random azimuths. Background: the residual images of Fig.\u00a01; lines: the crests of Fig.\u00a01, rotated in the same way."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08397v1/ed_resmaps_geometry.png",
+                "caption": "Extended Data Fig. 4: Residual images for four geometries of the disk. Residuals of 2017 (top) and 2025 (bottom) after subtraction of the axisymmetric model fitted with each geometry: the per-epoch effective geometry adopted in this work, a common geometry from the joint fit of rings and pattern, the geometry of the gasPezzotta et al. (2026), and a fit of the axisymmetric emission aloneAizawa et al. (2026). Dirty images by direct Fourier transform of the visibilities, with weights $w/(1+w/\\tilde{w})$, where $\\tilde{w}$ is the median weight, intermediate between natural and uniform weighting, and a Gaussian taper to a $0.15^{\\prime\\prime}$ beam (circle), in units of the noise in a corner of a $\\pm 1.2^{\\prime\\prime}$ field."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08397v1/ed_rotation_contours.png",
+                "caption": "Extended Data Fig. 5: Illustration of the rotation of the pattern between 2017 and 2025. a) Residual of 2025 (colour) with contours of the residual of 2017 rotated rigidly by $4.3^{\\circ}$ (contours at 4, 8 and 12 times the noise), both at a resolution of $0.15^{\\prime\\prime}$ (the residual maps of Extended Data Fig.\u00a04 for the adopted geometry). The 2017 image is deprojected with the geometry of the joint fit ($47.4^{\\circ}$, $173.5^{\\circ}$), rotated in the plane of the disk and reprojected. b) Correlation between the two residuals, the Pearson coefficient between the pixels of the 2025 residual and of the rotated 2017 residual whose deprojected radius lies between 30 and 66\u00a0au, as a function of a rigid rotation of the 2017 pattern (solid line), compared with the rigid rotation fitted in the visibilities (grey band) and with the single value obtained with the 2017 pattern displaced as a Keplerian pattern ($4.3^{\\circ}$ at 40\u00a0au plus the Keplerian shear over 7.78\u00a0yr; dash-dotted line). Pixels within a beam are correlated, so the curve has no formal uncertainty; the comparison of images is shown for illustration only; the measurement is made in the visibilities."
+            }
+        ],
+        "abstract": "Spirals in massive protoplanetary disks may signal gravitational instability, a possible route to wide-orbit giant planets, or a companion. How a spiral moves tells the two apart: spirals sustained by the gravity of the disk turn with the gas at every radius and wind up, whereas a wave launched by a companion turns as a single pattern. Here we report the first measurement of the motion of the millimetre spiral of WaOph~6, a massive disk where it has been attributed to gravitational instability. We modeled the spiral as a single free-form pattern fitted to the visibilities to study its motion over a period of 7.8 years using the Atacama Large Millimeter/submillimeter Array (ALMA). Between 34 and 60~au the angular speed of the pattern changes by $-0.07\\pm0.24$ degrees per year, whereas that of the gas changes by 1.07 degrees per year. Keplerian shear is disfavoured at $3.0$--$4.1\\sigma$, and the motion is consistent with a rigid pattern. The disk is gravitationally stable where the spiral is seen (Toomre parameter 11--17). These results provide evidence against local gravitational instability as the origin of the spiral and demonstrate the importance of studying motion in millimeter disk structures over time, as this offers insights into how they form.\n    "
+    },
+    "2612.08741": {
+        "title": "In-flight calibration of the Asteroid Framing Camera of the ESA Hera Mission",
+        "authors": [
+            "Shumpei Nakahara",
+            "Koki Yumoto",
+            "Jean-Baptiste Vincent",
+            "Ivano Bertini",
+            "Barbara Frulio",
+            "Marco Mallardo",
+            "Davide Banzi",
+            "Riccardo Lasagni Manghi",
+            "Valery Lainey",
+            "Frank Preusker",
+            "Carolyn M. Ernst",
+            "Olivier S. Barnouin",
+            "Gabor Kovacs",
+            "Michael Kueppers",
+            "Patrick Michel",
+            "Seiji Sugita"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.08741v1/figures/earth_moon_set1.png",
+                "caption": "Figure 1: Representative images of the Earth\u2013Moon system acquired with AFC at four different exposure times: 0.436 ms, 1.073 ms, 1.921 ms, and 5.103 ms (from left to right)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08741v1/figures/mars_image.png",
+                "caption": "Figure 2: \nRepresentative AFC1 images acquired during the Mars flyby:\n(a) Mars, (b) Deimos, (c) Phobos, and (d) Deimos observed\nagainst the Martian disk near closest approach.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08741v1/figures/deimos_image.png",
+                "caption": "Figure 2: \nRepresentative AFC1 images acquired during the Mars flyby:\n(a) Mars, (b) Deimos, (c) Phobos, and (d) Deimos observed\nagainst the Martian disk near closest approach.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08741v1/figures/phobos_image.png",
+                "caption": "Figure 2: \nRepresentative AFC1 images acquired during the Mars flyby:\n(a) Mars, (b) Deimos, (c) Phobos, and (d) Deimos observed\nagainst the Martian disk near closest approach.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08741v1/figures/deimos_mars_image.png",
+                "caption": "Figure 2: \nRepresentative AFC1 images acquired during the Mars flyby:\n(a) Mars, (b) Deimos, (c) Phobos, and (d) Deimos observed\nagainst the Martian disk near closest approach.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08741v1/figures/temperature.png",
+                "caption": "Figure 3: \nRelationship between the CMOS detector temperatures of AFC1\nand AFC2. Because the temperatures recorded in the FITS\nheaders are discretized, each plotted point may represent\nmultiple images acquired at the same recorded temperature.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08741v1/figures/image_coordinate.png",
+                "caption": "Figure 4: \nOrientations of the AFC1 (blue) and AFC2 (red) coordinate frames\nrelative to the spacecraft frame (black), computed using\nhera_v17.hlp5.tf.\nThe axes are projected onto the spacecraft XY plane, viewed\nfrom the +Z side, with $\\odot$ indicating an approximately\nout-of-page +Z direction.\nThe origins are separated for clarity and do not represent\nthe physical mounting positions.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08741v1/figures/AFC1_hotpixels_scatter.png",
+                "caption": "Figure 5: Exposure-time dependence of hot-pixel signals in AFC1 and AFC2. The coordinates (row, column) of hot pixels in CMOS sensors are given in the legend. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08741v1/figures/AFC2_hotpixels_scatter.png",
+                "caption": "Figure 5: Exposure-time dependence of hot-pixel signals in AFC1 and AFC2. The coordinates (row, column) of hot pixels in CMOS sensors are given in the legend. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08741v1/figures/AFC1_bias_pixel_median_hist.png",
+                "caption": "Figure 6:  (a) Distribution of the pixel-wise median bias levels derived from bias images acquired with an exposure time of 0.224 ms, used as a proxy for zero-exposure frames. (b) Histogram of pixel-wise standard deviation values computed across the bias frames."
+            }
+        ],
+        "abstract": "Hera is an ESA mission investigating the binary asteroid system (65803) Didymos-Dimorphos following NASA's DART impact. The Asteroid Framing Cameras (AFCs), part of the mission's core payload, are two imagers that support navigation and scientific activities. During the first six months of Hera's cruise phase, the AFCs observed a variety of targets. Using the obtained data, we conducted in-flight calibration for reliable scientific observations. Within this dataset, no significant changes in the AFC detector and optical characteristics were detected relative to the ground-based calibrations. More specifically, detector bias was stable (17+/-1.3 DN), and dark current was negligible (<0.1 DN) for short-exposure (<200 ms) observations. The detector response was confirmed to be highly linear (deviation from linearity <3% up to 2000 DN) and updated radiometric and geometric calibration parameters were derived from stellar, planetary, and lunar observations. Updated geometric calibration can reproduce star positions with residuals below 0.3 pixels. The PSF, ghost features, hot pixels, and detector noise characteristics were quantitatively characterized, enabling improved image correction and performance assessment. These results demonstrate that the AFCs can observe albedo and reflectance with errors <7.5%. Furthermore, using in-flight stellar observations, we evaluated the debris-detection limit. We show that, with a 5-s exposure, stars as faint as 10th magnitude can be reliably detected without significant confusion with background stars. This sensitivity will allow the AFCs to detect impact fragments with the same properties as Dimorphos down to 1 m in diameter from a distance of 1000 km.\n    "
+    },
+    "2612.09129": {
+        "title": "The Role of Ice Composition and Temperature in CO$_2$ Segregation under Astrophysical Conditions",
+        "authors": [
+            "Michelle R. Brann",
+            "Mahesh Rajappan",
+            "Karin I. \u00d6berg"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.09129v1/0916_before_after_add_CO2.png",
+                "caption": "Figure 1: (a) IR spectra of a 130-monolayer carbon dioxide and water (CO2:H2O, 40:100, Experiment $\\#8$) ice as deposited at 15 K (purple) and after annealing to 70 K, and after waiting at 70 K for 110 min. A pure CO2 spectrum (grey) is shown for reference. As a result of the thermal anneal and as a marker of CO2 segregation, CO2 IR spectral features sharpen at 3707 cm-1, 3600 cm-1 (b), 2343 cm-1 (c), and 660 cm-1 (d). All CO2:H2O spectra are offset for clarity.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09129v1/0916_curve_fit_spectra.png",
+                "caption": "Figure 2: Example multi-Gaussian fits to selected IR features of a 130-monolayer carbon dioxide and water (CO2:H2O, 40:100, Experiment $\\#8$). Spectra are shown as deposited at 15 K (top left), after annealing to 70 K (top center), and after holding at 70 K for 110 min (top right). Measured IR spectra are shown in black, with the total fit shown in green. Five Gaussian components centered at 3708, 3702, 3652, 3600, and 3595 cm-1 reproduce the CO2 combination bands and H2O dangling-bond features, with the segregated CO2 components highlighted in purple. The degree of segregation (bottom) is quantified as the area ratio 3708 cm-1\u2009/\u2009(3708 cm-1 + 3702\u00a0cm-1), but the ratio of 3600 cm-1\u2009/\u2009(3600 cm-1 + 3595\u00a0cm-1) is given as reference.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09129v1/CO2_H2O_seg_powerlaw_v2_mate.png",
+                "caption": "Figure 3: Steady state (SS) segregation of CO2 in CO2:H2O ices as a function of CO2/H2O ratio at 70 K, whereby segregation increases as the amount of CO2 increases. The dashed curve shows the power law fit, and the shaded region indicates the 1$\\sigma$ confidence band."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09129v1/0226_curve_fit.png",
+                "caption": "Figure 4: Example multi-Gaussian fits to selected IR features of a 310-monolayer CO:CO2:H2O ice (23:19:100, Experiment #18). Spectra are shown as deposited at 15 K, after annealing to 70 K, and after holding at 70 K for two hours. Measured IR spectra are shown in black, with the total fit shown in green. Six Gaussian components centered at 3708, 3702, 3652, 3620, 3600, and 3595 cm-1 reproduce the CO2 combination bands and H2O dangling-bond features, with the segregated CO2 components highlighted in purple.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09129v1/CO_CO2_H2O_seg_v4_mate.png",
+                "caption": "Figure 5: Segregation of CO2 in CO:CO2:H2O ices as a function of CO/H2O ratio at 70 K. For astrophysically relevant ($\\sim$19 CO2:100 H2O) ices, segregation increases modestly with CO. Dashed lines indicate fit to the data, and error bars are 1$\\sigma$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09129v1/3component_constant_co_v4_mate.png",
+                "caption": "Figure 6: Segregation of CO2 in CO:CO2:H2O ices as a function of CO2/H2O ratio at 70 K. The ices are divided into two groups based on their CO/CO2 ratios. The dashed purple curve shows the CO2:H2O power-law model, and the solid green curve shows the CO-enhanced model which multiplies the CO2:H2O baseline by the Langmuir-like CO-enhancement term. The CO-containing mixtures exhibit enhanced CO2 segregation relative to the binary CO2:H2O baseline. Error bars are 1$\\sigma$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09129v1/CO_CO2_H2O_temp_v6_mate.png",
+                "caption": "Figure 7: Normalized segregation ($SS_{\\rm seg}/S_{\\rm max}$) of CO2 in CO:CO2:H2O ices as a function of annealing temperature, where $S_{\\rm max}$ is the predicted maximum segregation for each experiment\u2019s ice composition from the CO2:H2O power-law and CO-enhancement model (Equation 4) Segregation increases from $\\sim$12% of the predicted maximum at 60\u00a0K to near-saturation at 72\u00a0K. The solid line shows the fit of Equation\u00a05 to the normalized values, the dashed line indicates the mean normalized segregation at 70\u00a0K, and the shaded region gives the 17% relative uncertainty on that mean."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09129v1/seg_compare_panel_a_all_customcmap_v3_mate.png",
+                "caption": "Figure 8: Steady-state (SS) CO2 segregation as a function of CO2/H2O ratio and temperature compared to previous studies [25, 31, 21]. Our results (Brann, diamonds) show the closest agreement with He18 which also determined segregation from the $u_{1}+u_{3}$ combination mode. Hodyss08 and \u00d6berg09 HV markers have reduced opacity to denote differences in analysis method and experimental conditions relative to this study."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09129v1/binary_curvefit_and_fid_v2_mate.png",
+                "caption": "Figure 9: Steady state (SS) segregation of the three fiducial binary CO2:H2O experiments (6,7,8) (a) and as a function of $x_{\\mathrm{CO_{2}}}/x_{\\mathrm{H_{2}O}}$ (b) at 70 K. Experiments 6,7,8 have CO2:H2O ratios of $\\sim$ 39:100 and an average segregation of 11%."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09129v1/appendix_curvefit.png",
+                "caption": "Figure 10: Steady state (SS) segregation of the six fiducial experiments (12,13, 16 (a) and 18,19,22 (b)) at 70 K. Experiments 12,13, 16 (left, green) have CO:CO2:H2O ratios of $\\sim$22:17:100 while Experiments 18,19,22 (right, purple) have CO:CO2:H2O ratios of $\\sim$24:19:100."
+            }
+        ],
+        "abstract": "Interstellar ice mantles in dense clouds, protostellar envelopes, and protoplanetary disks are dominated by H$_2$O with substantial contributions from CO$_2$, CO, and other volatile species. CO$_2$ can exist in both mixed and relatively pure ice environments, with the presence of pure CO$_2$ ice frequently used to infer ice thermal processing resulting in ice segregation and distillation. To better constrain the impact of ice thermal processing on the subsequent ice composition, we investigate CO$_2$ segregation from H$_2$O-rich ices by thermally annealing mixed molecular ices under ultrahigh vacuum conditions and monitoring their evolution with in situ infrared spectroscopy. We find that segregation is strongly controlled by both ice composition and temperature: the segregated fraction increases steeply with the initial CO$_2$:H$_2$O ratio, CO enhances segregation in CO$_2$-poor ternary mixtures, and segregation increases sharply between 63 and 68 K before reaching a plateau. This behavior is captured by a composition-dependent model that combines a binary CO$_2$:H$_2$O segregation baseline with a saturating volatile-driven enhancement term. These results demonstrate that the amount of pure CO$_2$ ice from ice segregation reflects the combined effects of thermal history, initial CO$_2$ abundance, and volatile matrix composition. As a consequence, the absence of pure CO$_2$ along a given line of sight does not on its own rule out thermal processing if the ice composition disfavors it. More generally, these multivariate ice experiments and accompanying analytical model are key to both predict the thermal ice evolution and to provide an interpretative key for observed ice spectra.\n    "
+    },
+    "2612.09189": {
+        "title": "Relativistic Spin--Orbit Dynamics of Highly Oblique Exoplanetary Systems I: Cassini Equilibria and Separatrix-Mediated Transitions with a Fixed External Axis",
+        "authors": [
+            "Ying Wang",
+            "Wei Sun",
+            "Hui Zhang"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.09189v1/geometry_fixed_v6.svg",
+                "caption": "Figure 1: Geometry of the fixed-axis model, shown with a residual disk and an inner planetary orbit. The vectors $\\bm{k}$, $\\bm{l}$, and $\\bm{s}$ denote the fixed external axis, the inner-orbit normal, and the stellar spin direction, respectively. The labels $I$ and $\\theta$ mark the orbit\u2013external-axis and spin\u2013orbit inclinations. The annotation in the lower right states the Cassini-equilibrium condition; all geometrical sizes are schematic."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09189v1/fig1_fixed_axis.svg",
+                "caption": "Figure $2$: Fixed-axis dynamics at $I=20^{\\circ}$. (a,b) Contours of equation\u00a0(11) at $\\zeta=-0.555$, with $\\epsilon=0$ and $\\epsilon=\\epsilon_{\\rm rep}$ as adopted here, respectively. Black dots mark elliptic Cassini equilibria (centers), the black cross marks a hyperbolic Cassini equilibrium (saddle), and the red contour is its separatrix. The endpoints $\\phi/\\pi=0$ and 2 are the same periodic boundary, so repeated endpoint dots denote the same $\\phi=0$ equilibrium; the axis limits are extended slightly to display markers near $p=\\pm 1$ and the phase boundary. (c) PN-off (blue) and PN-on (red) equilibrium branches; solid and dashed curves denote elliptic centers and hyperbolic saddles. (d) Parameter paths for $\\zeta=-0.95$ to $-0.25$, with the Colombo-top center\u2013saddle bifurcation curve in gray and dots at path endpoints. (e) Directly calculated shift of the center\u2013saddle bifurcation with $\\zeta_{\\rm SN}<0$ and the first-order expansion in equation\u00a0(14); the vertical dotted line marks this value of $\\epsilon$. The panels describe equilibrium structure and its displacement, without assigning capture probabilities."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09189v1/fold_parameter_map.png",
+                "caption": "Figure 3: Relativistic displacement of the center\u2013saddle coalescence on the selected $\\phi=\\pi$, $\\zeta_{\\rm SN}<0$ Cassini branch for $f_{\\alpha}=1$. The color and contours show $\\Delta\\zeta_{\\rm SN}=\\zeta_{\\rm SN}(\\epsilon,I)-\\zeta_{\\rm SN}(0,I)$, obtained from $F=F_{\\theta}=0$ with the nondegeneracy conditions stated in the text. The grid has $\\Delta\\epsilon=0.01$ and $\\Delta I=5^{\\circ}$ over $0\\leq\\epsilon\\leq 0.12$ and $5^{\\circ}\\leq I\\leq 60^{\\circ}$; all grid points contain the tracked fold. Both $\\epsilon$ and $\\zeta$ are dimensionless. This fixed-parameter equilibrium map does not give a capture fraction."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09189v1/spin_down_fixed_axis_capture.svg",
+                "caption": "Fi$g$ure 4: Fixed-axis entry history and final motion during a prescribed decrease of the host star\u2019s classical spin-precession coefficient, with fixed external nodal rate g. (a) Coefficient evolution. (b) Entry fraction $P_{\\rm enter}$ (blue), continuous retention within a surviving separatrix $P_{\\rm sep}$ (green), and continued libration about the same Cassini center after separatrix loss $P_{\\rm post}$ (purple hatching). Here the bar colors encode statistics rather than phase-space regions. Zero counts are explicitly marked; the two retention categories are not combined into one bar. (c) PN-on representative trajectory\u2019s energy relative to the saddle; blue, green, and purple denote $\\mathcal{R}_{0},\\mathcal{R}_{+},\\mathcal{R}_{-}$. The dotted line marks the center\u2013saddle bifurcation at $u\\simeq 414.67$. (d,e) Instantaneous portraits at $u=$120$$ and $300$; the black dashed contour is the saddle separatrix, black dots mark elliptic Cassini equilibria (centers), and the red dot is the actual trajectory state. Arrows identify the $\\mathcal{R}_{+}$ and $\\mathcal{R}_{-}$ centers near the upper and lower boundaries. (f) Final-coefficient portrait: no saddle or three-region partition remains. The red curve shows the trajectory over $600\\leq u\\leq 1000$, and the dot marks $u=600$. The endpoints $\\phi=-\\pi$ and $\\pi$ are the same periodic boundary, and identical endpoint markers denote the same equilibrium. The original target center survives, but this trajectory circulates. (g) Separate history and final-motion rows: $72$ phases transfer to $\\mathcal{R}_{-}$ before saddle loss (purple), whereas 120 remain in $\\mathcal{R}_{0}$ until saddle loss (light gray); all $192$ ultimately circulate (dark gray). Final motion is checked through $u=7000$, without changing the coefficient evolution. The representative phase has zero-based index $161$, $\\phi_{0}=161(2\\pi/192)$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09189v1/declining_target_summary.png",
+                "caption": "Figure 5: Final libration about the target $\\phi=0$ Cassini center while external nodal precession weakens. (a) With $f_{\\alpha}=1$, only $|\\zeta|$ is weakened along the prescribed exponential path; colors give the PN-on minus PN-off final target-libration fraction across inclination and relativistic strength. The crossed cell contains an unresolved trajectory, so no difference is reported. (b) A separate matched-endpoint experiment evolves both $f_{\\alpha}$ and $\\zeta$ and compares an $f_{\\alpha}$-first path, a $|\\zeta|$-first path, and a joint change with the same initial coefficients, final coefficients, and total duration. (c) Different durations along the $|\\zeta|$-first path in panel (b). Blue and red denote PN-off and PN-on, labels give the numbers of final target librators, and the dotted line marks $\\epsilon=\\epsilon_{\\rm rep}$. All calculations use $\\theta_{0}=45^{\\circ}$ and $N=128$ uniform initial phases; panels (b) and (c) fix $I=20^{\\circ}$. The fractions describe terminal motion for the prescribed phase ensemble and do not require prior capture. Appendix\u00a0C defines the controlled paths."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09189v1/capture_fixed.png",
+                "caption": "Figure 6: Entry and departure of a representative trajectory as external precession strengthens. The calculation follows Equation\u00a0(19) with $I=20^{\\circ}$, $\\theta_{0}=45^{\\circ}$, $\\phi_{0}=\\pi/$8$$, and $u_{r}=600$; blue and red denote PN-off and PN-on. The top row shows the target-island area, the trajectory energy relative to the instantaneous saddle, and the unwrapped phase angle $\\phi$. The inset in panel (b) resolves PN-off entry and subsequent departure, and the dotted line marks the end of the ramp. The bottom row shows PN-on phase portraits before entry, near entry, and after the coefficients become constant. Light blue, light green, and light purple denote $\\mathcal{R}_{0},\\mathcal{R}_{+},$ and $\\mathcal{R}_{-}$; dashed contours, dots, and crosses mark the separatrix, elliptic Cassini equilibria, and hyperbolic saddles. Arrows in panel (d) identify the $\\mathcal{R}_{+}$ and $\\mathcal{R}_{-}$ centers. The endpoints $\\phi=-\\pi$ and $\\pi$ are the same periodic boundary, so matching endpoint markers are copies of one equilibrium. The red dot is the trajectory state, and the short red segment covers the surrounding 8 time units."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09189v1/strengthening_final_fraction.svg",
+                "caption": "Fig$u_{r}$e 7: Fraction retained through the terminal diagnostic after entry into the target island as external precession strengthens, shown against ramp duration ur. The calculations fix $I=20^{\\circ}$, $\\theta_{0}=45^{\\circ}$, and $f_{\\alpha}=1$, and use the same $N=512$ uniform phases and the same endpoints of $\\zeta$. Blue and red denote PN-off and PN-on; line segments connect only the computed durations. Every phase starts outside the target island and enters at least once in both models, so the difference measures post-entry retention or departure. Extended integrations confirm target-center libration for retained trajectories and continued circulation for departed trajectories."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09189v1/common_three_history_heatmap.png",
+                "caption": "Figure 8: Relativistic changes in capture and terminal Cassini libration for three controlled coefficient histories. Rows show a decrease in stellar spin precession, weakening of the external nodal-precession rate magnitude, and strengthening of that magnitude; columns give the entry-fraction difference $\\Delta P_{\\rm enter}^{\\rm pair}$, target-center terminal-libration difference $\\Delta P_{\\rm final\\,lib}^{(0)}$, and total final-capture difference $\\Delta P_{\\rm cap,final}^{\\rm pair}$. The third column includes both continuous retention from first entry and recapture after an exit. Capture and final-capture fractions use the phases initially outside $\\mathcal{R}_{0}$ in both PN realizations as the common denominator; terminal-libration fractions use all $N=256$ phases. Each cell is one $(\\epsilon,I)$ pair; the grid and histories are specified in Section\u00a0IV.1. The dotted vertical line marks $\\epsilon=\\epsilon_{\\rm rep}$. Cells with unresolved terminal classifications are left blank; the strengthening cell $(I,\\epsilon)=(50^{\\circ},0.02)$ is marked by a cross and masked in the second and third columns because its terminal classification is sensitive to the diagnostic sampling interval. The three histories share their initial coefficients and normalized excursion, but the external-precession weakening and strengthening histories end at different $\\zeta$. Differences are conditional on the stated uniform phase ensemble and prescribed histories, not population-wide capture probabilities."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09189v1/fixed_escape_mechanism.svg",
+                "caption": "Figure 9: Fixed-axis paired trajectories at $u_{r}=400$, $\\phi_{0}/\\pi=1.08984375$. Left: instantaneous saddle-energy difference. Right: its rate. Circles mark entry and crosses mark exit; blue and orange denote PN-off and PN-on. The example is the median phase among outcomes retained only with PN-on; fractions use all $1024$ phases."
+            }
+        ],
+        "abstract": "The large stellar obliquities observed in hot-Jupiter systems motivate studying how externally driven orbital precession alters stellar-spin dynamics. In the fixed-external-axis approximation, we use an orbit-averaged Hamiltonian with prescribed histories and no orbital back-reaction to examine leading-order post-Newtonian (PN) stellar-spin precession. Relativity shifts Cassini equilibria, the separatrix, and the center--saddle coalescence threshold; at $I=20^\\circ$ and $\\epsilon=0.048079$, the critical parameter shifts by $0.03372$. This changes the target island's parameter range but does not determine capture. We compare paired PN-off and PN-on calculations for controlled decreases in classical stellar-spin and external nodal precession, and for increased nodal precession. We distinguish first entry, continuous retention, recapture after exit, total final capture, and terminal libration about the target Cassini center. More entries need not yield more retained or terminally librating trajectories, and terminal libration does not establish a preceding capture. The relativistic change depends on $I$, $\\epsilon$, the evolving coefficients, their order, and the evolution time; the duration scans do not establish a universal monotonic rate dependence. The energy margin relative to the instantaneous saddle explains post-entry retention and escape, and phase-resolved integrations confirm recapture. The reported fractions are conditional on the chosen phase ensemble and controlled histories and are not occurrence rates for self-consistent planetary systems. Relativistic Cassini dynamics must therefore be assessed from the static phase-space structure, actual separatrix crossings, and terminal motion together; neither a critical-parameter shift nor terminal libration alone determines capture.\n    "
+    },
+    "2612.09294": {
+        "title": "Observational Signatures of MHD Winds in Protoplanetary Disks",
+        "authors": [
+            "Marius Lehmann",
+            "Jacob B. Simon",
+            "Kevin Flaherty",
+            "A. Meredith Hughes",
+            "Charles J. Law"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.09294v1/bfield_rhovr_bet5e4_and_lic_weak_strong_bet5e4_bet5e3_combined_ab_STAGE_11_SPONGE_snap0100_lic12AU.png",
+                "caption": "Figure 1: Meridional field and flow structure at 1000 inner orbits.\n(a) Toroidal field $B_{\\phi}$ in mG (left) and radial mass\nflux density $\\rho v_{r}$ in $\\mathrm{g\\,cm^{-2}\\,s^{-1}}$\n(right) for B5e4, with poloidal field lines in black.\nGreen dashed curves mark the FUV front, the solid magenta\ncurve the Alfv\u00e9n surface (left), and green arrows the poloidal\nvelocity (right).\nColor limits are the 95th percentiles of $|B_{\\phi}|$ and $|\\rho v_{r}|$\nwithin the plotted window. (b) Line-integral-convolution maps\nof poloidal flow for B5e4 (left) and B5e3\n(right), colored by the dimensionless ratio $|v_{p}|/c_{s}$ on a logarithmic scale, with white\narrows indicating direction. Dashed curves mark the FUV and CO\ndissociation fronts and $\\beta=1$, while solid curves mark the\nAlfv\u00e9n surface."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09294v1/fig_curvepick_combined_5_20AU_withHallChi_STAGE_11_SPONGE_qcor05_eps003_epstop006_TDARTOIS_bet5e4+bet5e3_trsm05_LORES_orbit1500_tavg1000orb.png",
+                "caption": "Figure 2: Vertical profiles for the runs B5e4 and B5e3 at $$R=5$$ and $20$\u00a0AU. Thicker, darker curves show R=5\u00a0AU and thinner, lighter curves show $R=20$\u00a0AU. (a): radial and polar velocity components and the fractional deviation of the azimuthal velocity from Keplerian. (b): ionization fraction (left), the ambipolar and Hall Els\u00e4sser numbers $\\mathrm{Am}$ (solid) and $\\chi$ (dash-dot) (middle), and the plasma $\\beta$ (right); the dotted horizontal lines mark $\\mathrm{Am}=1$ and $\\beta=1$. (c): poloidal and toroidal field components, normalized to the initial midplane field strength $B_{\\rm mid,0}$. The shaded bands span the FUV front heights at the two radii. The B5e3 FUV front lies outside the plotted range. All curves are time-averaged over orbits 1000\u20132000."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09294v1/betaseq_stacked_12CO_CI_rz_STAGE11_beam0p1as_center_xlabels.png",
+                "caption": "Figure 3: Systemic-velocity channel maps of 12CO (top row) and [C\u2009i]\u00a01\u20130 (middle row), with the corresponding emitting locations overlaid on gas temperature in the $R$\u2013$z$ plane (bottom row). The columns show the fiducial runs near their end, with increasing initial magnetic field strength from left to right. The maps are convolved with a circular Gaussian beam of $0.1^{\\prime\\prime}$ FWHM, indicated in each panel, corresponding to $15.8$\u00a0AU at the adopted distance of $158$\u00a0pc. Arrows in the B5e4 maps label the disk hemisphere from which the emission originates ($z>0$ or $$$z<0$$$). The upper-left inner [C\u2009i] lobe, for example, traces the lower layer (z<0).\nIn 12CO, the z<0 arrow marks emission just beyond the dark band on the near side. The hot streaks flanking the polar outflow in the bottom row are discussed in Section\u00a0VIII.1. [C\u2009i] emission is negligible on the shared color scale in the strongest-field run (B1.25e3). The hatched regions mark the cells used to compute the median local plasma $\\beta=P_{\\rm gas}/P_{\\rm mag}$ and its 16th\u201384th percentile interval. We sample $75<r<150$\u00a0AU and $0.2<|z|/r<0.3$ in both hemispheres. The height range follows the CN-emitting layer inferred for TW\u00a0Hya by Teague et al. [58], and the radial interval covers $0.25$\u2013$0.50$ of our $300$\u00a0AU outer radius, matching the fraction of the $240$\u00a0AU aperture spanned by their $60$\u2013$120$\u00a0AU field constraints.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09294v1/sigfuvseq_stacked_12CO_CI_rz_STAGE11_beam0p1as.png",
+                "caption": "Figure 4: Systemic-velocity 12CO (top) and [C\u2009i]\u00a01\u20130\n(middle) channel maps, with the corresponding $R$\u2013$z$ overlays\n(bottom), for B2.5e3, B2.5e3-FUV2, and B2.5e3-FUV4 from left to right.\nTheir FUV penetration columns are $\\Sigma_{\\rm FUV}=0.03$, $0.06$,\nand $0.12\\,{\\rm g\\,cm^{-2}}$, respectively."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09294v1/iseq_stacked_CI_bet1e4_bet25e3_STAGE11_beam0p1as.png",
+                "caption": "Figure 5: Systemic-velocity [C\u2009i]\u00a01\u20130 channel maps at viewing inclinations of $15^{\\circ}$, $45^{\\circ}$, $65^{\\circ}$, and $90^{\\circ}$ from left to right. The top row shows B1e4, and the bottom row shows B2.5e3.\nThe systemic channel selects gas with near-zero net line-of-sight velocity. Exactly edge-on ($i=90^{\\circ}$), vertical motion has no line-of-sight component, but projected radial outflow can cancel projected rotation away from the central vertical axis. In the flared emitting layers, these locations project into the bow-tie pattern. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09294v1/cseq_stacked_latest_bet1e4_bet25e3_12CO_CI_STAGE11_beam0p1as.png",
+                "caption": "Figure 6: Line-of-sight velocity-channel sequences showing, from top to bottom, [C\u2009i]\u00a01\u20130 for B1e4 and B2.5e3, and 12CO $J=2$\u20131 for B2.5e3 and B1.25e3. Columns share channel-center velocities from $-1.20$ to $+1.20\\,\\mathrm{km\\,s^{-1}}$ relative to systemic."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09294v1/stage11_CO1250_CI2500_fullmap_velocity_decomposition.png",
+                "caption": "Figure 7: Projected rotational (left), poloidal (middle), and\ntotal (right) velocity at the representative systemic-channel emitting\nlocations, for 12CO in B1.25e3 (top) and\n[C\u2009i]\u00a01\u20130 in B2.5e3 (bottom), around 20,000 inner orbits.\nThe dashed contours in panels (c) and (f) mark where the total\nprojected velocity is zero."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09294v1/spiral_origin_column_19470.png",
+                "caption": "Figure 8: Locations and optical depths of selected systemic-channel\nwind-spiral emission at late times in the fiducial simulations.\nPanel (a) shows the intensity-weighted median height $|z|$ versus\ncylindrical radius $R$ for valid emitting locations within each run\u2019s\nselected pixel mask, combining both hemispheres, with shading\nspanning the weighted 16th\u201384th percentiles in each radial bin.\nThe B1.25e3 curve uses 12CO and the others\n[C\u2009i]. Representative locations occur at optical depth unity\nmeasured from the observer for optically thick rays, or half the\nray\u2019s total optical depth otherwise. Panel (b) shows systemic-channel\nmaps of [C\u2009i] in B2.5e3 (left) and 12CO\nin B1.25e3 (right), with dashed outlines showing the\nmasks used in panel (a). The annotations give $\\widetilde{\\tau}$, the\nmedian total optical depth through the full sightlines weighted by\neach selected pixel\u2019s emergent channel intensity, and $f_{\\tau>1}$,\nthe fraction of that intensity contributed by sightlines with total\noptical depth greater than unity."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09294v1/betaseq_CO_moment1_beam_bet1e4_bet125e3.png",
+                "caption": "Figure 9: 12CO $J=2$\u20131 Moment\u00a01 maps for B1e4 (left) and B1.25e3 (right), convolved with a circular Gaussian beam of $0.1^{\\prime\\prime}$ (top row) and $0.3^{\\prime\\prime}$ (bottom row); the beam is drawn in the lower left of each panel. At the adopted distance of $158$\u00a0pc these correspond to $15.8$ and $47.4$\u00a0AU. All four panels share one velocity scale. The outer velocity twist in B1.25e3 is clearest at $0.1^{\\prime\\prime}$ and is strongly smoothed at $0.3^{\\prime\\prime}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09294v1/betaseq_C_moment1_beam_bet1e4_bet25e3.png",
+                "caption": "Figure 10: As Figure\u00a09, but for [C\u2009i]\u00a01\u20130, in B1e4 (left) and B2.5e3 (right). The weak-field map shows the rotation-dominated pattern typical of $\\beta_{0}\\geq 10^{4}$, the strong-field map the wound pattern typical of $\\beta_{0}\\leq 5\\times 10^{3}$. The finer beam better resolves the bend in the zero-velocity contour of B2.5e3. The displacement of the velocity extrema remains visible at $0.3^{\\prime\\prime}$."
+            }
+        ],
+        "abstract": "Magnetized winds can drive accretion in protoplanetary disks, but their observational signatures remain uncertain. We use global, axisymmetric non-ideal magnetohydrodynamic simulations and synthetic $^{12}\\mathrm{CO}$ $J=2$--1 and [C I] 1--0 observations to test how field strength, far-ultraviolet (FUV) shielding, and disk evolution affect wind signatures. Near systemic velocity, poloidal wind motion distorts the Keplerian emission lobes into spiral-shaped features in channel maps. The [C I] features are clearest for initial midplane plasma beta values ($\\beta_0$) between $2.5\\times10^3$ and $5\\times10^3$. The $^{12}\\mathrm{CO}$ maps show spirals only in the strongest-field fiducial model ($\\beta_0=1.25\\times10^3$). Deeper FUV penetration shifts emission into slower, rotation-dominated gas and can erase the apparent spirals even while the wind persists. In the two strongest-field models, spirals dim over $\\sim10^4$ yr after peak brightness, partly as CO columns decline. They remain visible through the end of the simulations ($\\sim28{,}000$ yr). Aligned Hall drift and higher stellar X-ray luminosity can promote asymmetries across the disk midplane, yielding lopsided [C I] channel maps. Winds fill the central dip of the integrated [C I] profile and can mimic microturbulent broadening, while $^{12}\\mathrm{CO}$ largely retains a double-peaked profile. Ambipolar heating of the midplane current layer produces narrow, bright $^{12}\\mathrm{CO}$ stripes in the two strongest-field runs. Our sensitivity estimates favor deep ALMA Band 8 observations at 0.2 to 0.3 arcsec angular resolution to recover extended [C I] wind signatures. In $^{12}\\mathrm{CO}$, the narrow stripes are the most promising targets and require resolution finer than 0.1 arcsec to resolve the heated accretion layer.\n    "
+    },
+    "2612.09506": {
+        "title": "Helium-silicate miscibility in super-Earths and sub-Neptunes",
+        "authors": [
+            "Akash Gupta",
+            "Jie Deng"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.09506v1/figures/fig1_snapshots_and_profiles.png",
+                "caption": "Figure 1: Snapshots of two-phase simulations of the helium-silicate system, both at $x_{\\rm He}^{\\rm bulk}=0.83$ (16.6 wt% helium). Left: 4000 K and 30 GPa (29,160 atoms). Right: 10,000 K and 10 GPa (13,720 atoms). Top row: the initial condition, a slab of MgSiO3 joined to helium fluid along the long axis of the cell. Middle row: the final configuration, after several nanoseconds. Bottom row: profiles of the final configuration along the long axis, in which colored circles (left axis) are the number density of each element divided by its mean over the cell, and black circles (right axis) the mass density. In the left panel, the black curve is a hyperbolic-tangent fit to the mass density (Appendix B). Blue lines mark the Gibbs dividing surface, and the light blue bands around them the corresponding transition zone, or interface, between the two phases. At 4000 K, helium-rich and silicate-rich phases coexist, whereas at 10,000 K they mix into a single homogeneous phase.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09506v1/figures/fig3_coexistence_isotherms.png",
+                "caption": "Figure 2: Compositions of the coexisting phases against pressure from 2000 to 10,000 K. Open circles are the compositions $x_{\\rm He}$ of the silicate-rich and helium-rich phases of simulations that show phase separation, and filled circles the bulk compositions of simulations that stay one phase. Translucent bars are the $2\\sigma$ thermal fluctuation across time, and thin bars the $2\\sigma$ standard error of the mean. Curves are the coexistence (binodal) curves of a global excess Gibbs-energy surface fitted to our simulations (Appendix C), dashed beyond the highest sampled pressures. The darker band along each curve is its $2\\sigma$ range, and the light fill the two-phase region of the phase diagram. At 2000-4000 K, the horizontal pink lines and their $2\\sigma$ band correspond to the melting conditions of MgSiO3, with the solid regime hatched. The 2500 K panel adds experimental measurements of He dissolution in molten chondritic silicate without and with Fe-Ni metal [12], and calculations for enstatite and basalt-like melt [134] and MORB [37], converted to $x_{\\rm He}$ per nominal MgSiO3 formula unit. The experiments are uncertain by $\\pm 200$ K in temperature, and their nominal pressures may be underestimated by a few GPa. These results show that the helium content of the silicate-rich phase rises steeply with temperature, and at 7000 K and above, the mixtures become completely miscible at low pressures.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09506v1/figures/fig4_phase_diagram_planets_w_split_log_linear__y_unsplit__okabe_ito__v2.png",
+                "caption": "Figure 3: Phase diagram of the He-MgSiO3 system. In the orange shaded region the system can separate into silicate-rich and helium-rich phases, and above the thick orange critical curve the components are stable as one homogeneous fluid. Beyond our simulations the critical curve is dashed above 10,000 K and, like the isopleths, dash-dotted at low pressure, where it is anchored at the critical point of MgSiO3 (square, $6600\\pm 150$ K at 0.14 GPa; Xiao and Stixrude 138). The orange dotted curve ending there is the condensation curve of MgSiO3, which bounds the two-phase region at low pressure. The thin orange curves are isopleths that mark where the silicate-rich phase holds $x_{\\rm He}=0.5$, 0.1 and 0.01, as a mantle would if it dissolved all the helium of a solar-composition envelope of mass fraction $f_{\\rm H+He}=10\\%$, 1% and 0.1%. The melting curve of MgSiO3 is denoted in pink, with the band denoting its 2$\\sigma$ uncertainty, and with the solid regime hatched. Green lines follow the mantle-envelope boundary (MEB) of a 4-Earth-mass sub-Neptune (equilibrium temperature $T_{\\rm eq}=1000$ K, dotted; Young et al. 141), a 10-Earth-mass sub-Neptune evolving to 10 Gyr ($T_{\\rm eq}=400$ K, dash-dotted; Tejada Arevalo et al. 122) and a planet that loses its envelope over about 5 Gyr to become an 8.8-Earth-mass super-Earth (300 times the Earth\u2019s flux, dashed; Tang et al. 121). Each MEB starts at about 13,000-15,000 K, with arrows in the direction of time. The blue region spans three models of the Earth\u2019s mantle after the Moon-forming impact [87]. Bands denote $2\\sigma$ uncertainty, and pressure is linear above 28 GPa. This figure suggests that helium may have been completely miscible with the magma oceans of planets with Earth-like rocky interiors early in their lives, as all three MEBs start above the critical curve, and only cross it or the $x_{\\rm He}\\approx 0.5$ isopleth after millions to billions of years.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09506v1/figures/fig6_hhe_evolution_schematic__warm_earthy__v2.png",
+                "caption": "Figure 4: Illustration of a potential scenario for how a cooling planet\u2019s atmospheric H/He ratio may evolve, if helium separates from the magma ocean before hydrogen given helium\u2019s higher miscibility temperatures (Section III.2). Left: the hot magma ocean mixes completely with both gases. Middle: helium exsolves first, and the H/He ratio of the atmosphere falls. Right: hydrogen is released on further cooling, and the ratio rises again. The color of each envelope shows its H/He ratio on the scale at right. The planetary structures and the color scale are qualitative. Changes in the atmosphere\u2019s H/He ratio due to fractionation during atmosphere loss or partitioning into the metallic core are not considered. The proposed exsolution sequence may further depend on the hydrogen-helium-silicate system."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09506v1/figures/figA6_elemental_he_fluid_trimmed.png",
+                "caption": "Figure S1: Silicate content and composition of the helium-rich phase against pressure. Panel (a) gives the mass of magnesium (Mg), silicon (Si) and oxygen (O) as a percentage of the mass of the helium-rich phase. Panels (b) and (c) give the atom ratios $n_{\\rm Si}/n_{\\rm Mg}$ and $n_{\\rm O}/(n_{\\rm Mg}+2n_{\\rm Si})$ of the phase, the second comparing oxygen with the amount that MgO and SiO2 would need. Both are 1 for MgSiO3 (dotted lines). While panel (a) is limited to systems with at least 0.01 Mg atoms per frame of the last 0.5 ns analysis window, the other two panels include systems where the denominator averages at least 0.1 atoms per frame. Colors give the temperature and lines join each temperature, and circles and down-triangles correspond to $x_{\\rm He}^{\\rm bulk}$=0.83 and 0.91. Bars are $2\\sigma$ standard errors of the mean. The pressure axis is logarithmic up to 28 GPa and linear above. Near the critical curve, silicate can make up more than half of the mass of the helium-rich phase, for instance 52 wt% at 6000 K and 1 GPa, and differs from MgSiO3 in composition. The helium mass fraction of Equation (2) is therefore only approximate for this phase there, whereas in the silicate-rich phase it agrees closely with the mass fraction counted element by element (Appendix B).\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09506v1/figures/figA14_partition_coefficient__x_split.png",
+                "caption": "Figure S2: Variation of the partition coefficient of helium between the coexisting phases against pressure from 2000 to 10,000 K. The partition coefficient $K_{\\rm D}$ is defined as $x_{\\rm He}^{\\rm Sil-rich}/x_{\\rm He}^{\\rm He-rich}$ where $x_{\\rm He}^{\\rm Sil-rich}$ and $x_{\\rm He}^{\\rm He-rich}$ are the helium mole fractions in the silicate-rich and the helium-rich phase for the two-phase simulations of Figure 2. At 2000-4000 K the helium-rich phase is nearly pure helium, with $x_{\\rm He}\\geq 0.9996$, so that there the partition coefficient equals the solubility. Thin bars are $2\\sigma$ standard errors of the mean and translucent bars represent the $2\\sigma$ thermal fluctuation. All curves for $K_{\\rm D}$ are from the same asymmetric (subregular) solution model as shown in Figures 2 and 3 (Appendix C), with bands representing their $2\\sigma$ uncertainty. They end at the highest sampled pressure at 2000-4000 K and are dashed beyond it at 6000 K and above. At 7000 K and above they start from $K_{\\rm D}=1$ at their critical pressure (stars; Section II.3). The pressure axis is logarithmic up to 28 GPa and linear above, and the top axis gives it in kbar. Helium favors the helium-rich phase at every state we simulated, strongly at low temperature and only weakly near the critical curve."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09506v1/figures/figA4_solubility_fits.png",
+                "caption": "Figure S3: Arrhenius fits to the solubility of helium at 0.1, 1 and 10 GPa. Shown is the helium mole fraction $x_{\\rm He}$ of the silicate-rich phase against inverse temperature, with the temperature on the top axis. The lines are the Arrhenius fits of Appendix C to the two-phase states at 2000-4000 K (filled symbols), solid over the fitted temperatures and dashed where extended to hotter states (open symbols). The slopes of these lines give the apparent enthalpies of solution, $\\Delta H=45\\pm 12$, $53.3\\pm 2.6$ and $60.4\\pm 4.4$ kJ\u2009mol-1 ($2\\sigma$) at 0.1, 1 and 10 GPa, respectively. Thin bars are $2\\sigma$ standard errors of the mean and translucent bars represent the $2\\sigma$ thermal fluctuation. The bands are the $2\\sigma$ range of each line when every fitted state carries its thermal fluctuation. The 0.1 GPa slope is the least certain because its silicate-rich phases hold only 5-18 helium atoms. Helium dissolves in the silicate at a cost in enthalpy that is nearly constant from 2000 to 4000 K, whereas above 4000 K its solubility rises faster than this Arrhenius law, and the open symbols lie above the dashed lines (see Sections II.2 and II.4)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09506v1/figures/figA1_training_errors.png",
+                "caption": "Figure S4: Training set performance of the final machine-learning potential (MLP) across the sampled temperature-pressure-composition regimes of the reported simulations. The left panel gives the absolute error of the energy per atom, and the middle and right panels the root-mean-square errors of the force and stress components of a configuration, each cell the mean over its configurations. Colors represent the magnitudes. Numbers in parentheses mark cells with fewer than 100 configurations, and blank cells have none. Overall, the root-mean-square errors of the energy, force and stress are 2.78 meV\u2009atom-1, 0.144 eV\u2009\u00c5-1 and 0.09 GPa.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09506v1/figures/figA2_mlp_dft_parity.png",
+                "caption": "Figure S5: Comparison of the machine-learning inter-atomic potential (MLP) predictions with density functional theory (DFT) calculations, and the dependence of the partition coefficient on system size. Panels (a-c) compare the energies, forces and static stresses predicted by the MLP with those from DFT for 168,840 atoms, corresponding to 469 energies, 506,520 force components and 2814 stress components at 1600-12,000 K, 0.05-180 GPa and ten compositions, and the dashed lines indicate perfect agreement. The root-mean-square errors are 2.75 meV\u2009atom-1 in energy, 0.163 eV\u2009\u00c5-1 in force and 0.145 GPa in stress. Panels (d) and (e) compare the radial distribution functions of five element pairs each (all unique) from the MLP (solid lines) and from DFT (open circles) for systems of 360 atoms with 36 MgSiO3 formula units and 180 helium atoms. Panel (d) is at 3000 K and 10 GPa and panel (e) at 6000 K and 10 GPa. Panel (f) shows the logarithm of the partition coefficient, $\\log_{10}K_{\\rm D}$, at 3000 K, 1 GPa and $x_{\\rm He}^{\\rm bulk}=0.83$ as a function of the number of atoms in the simulation, with the MgSiO3 formula units counted by magnesium, silicon or oxygen (colors). The bars are $2\\sigma$ standard errors of the mean, the gray band shows the $2\\sigma$ thermal fluctuation across time of the magnesium count, and the yellow vertical band marks our production cells of 13,720-34,300 atoms."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.09506v1/figures/figA9_two_phase_indicators_trimmed.png",
+                "caption": "Figure S6: Diagnostics that classify the simulations as one-phase or two-phase. The columns are the simulations at 2000, 4000, 7000 and 10,000 K. The rows correspond to the criteria defined in Appendix B. Orange dashed lines mark the values across which we expect a system to transition between one-phase and two-phase, with the two-phase side shaded. Following Figure 2, open symbols are two-phase and filled symbols one-phase homogeneous simulations, and color and shape give $x_{\\rm He}^{\\rm bulk}$. Bars are $2\\sigma$ standard errors, corrected for the correlation between frames. As evident from inter-comparison of these diagnostics, they are largely in agreement.\n"
+            }
+        ],
+        "abstract": "Sub-Neptunes and super-Earths are thought to form with primordial hydrogen-helium envelopes above silicate magma oceans. Helium, about a quarter of such an envelope's mass, is usually treated as weakly soluble, yet its solubility is known only far below the temperatures of their mantle-envelope boundaries. We perform two-phase coexistence simulations of fluid helium and silicate melt across 2000-10,000 K and 0.1-140 GPa, using a machine-learning inter-atomic potential trained on r$^2$SCAN density functional theory. Although helium is a noble gas, we find that it becomes completely miscible with the melt at high temperature, and compression can restore phase separation. The fitted pressure at which a miscibility gap opens rises from approximately 2 GPa at 7,000 K to 40 GPa at 10,000 K, opposite to the reported pressure dependence of hydrogen-silicate miscibility. Below this miscibility temperature, helium dissolves at a cost in enthalpy that entropy overcomes with heating, so its solubility rises steeply and, even at 6000 K, reaches up to an order of magnitude more than planetary evolution models assume today. The mantle-envelope boundaries of young planets may start in the one-phase regime, so magma oceans could dissolve helium without a thermodynamic limit. Both hydrogen and helium may then be completely miscible with magma oceans. If so, helium might exsolve first and hydrogen later as a planet cools. Even without atmospheric loss, this may cause the atmosphere's hydrogen-to-helium ratio to first fall and then rise over time. The abundance of chemically inert helium may thus have observable imprints of such atmosphere-interior interactions.\n    "
+    },
+    "2612.10001": {
+        "title": "Independent Detection and Gaia DR4 Statistical Validation of TIC~9066956~b (TIC~9066956.01): An Ultra-Short-Period Sub-Neptune in the Hot Neptunian Desert Orbiting an Isolated M3.5V Dwarf",
+        "authors": [
+            "Federico Velardo",
+            "Giuseppe Conzo"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.10001v1/Fig1_transit_diagnostics.png",
+                "caption": "Figure 1: High-cadence photometric diagnostics of TIC\u00a09066956\u00a0b (TIC\u00a09066956.01) from the 200\u00a0s TESS-SPOC light curves (Sectors 69 and 70). (a) Phase-folded photometry (light blue points), 4.5\u00a0min binned medians (dark blue circles), and the global 6-sector cadence-integrated Mandel\u2013Agol quadratic limb-darkening MCMC model (red line with $1\\sigma$ posterior credible band); residuals to the best-fit model are shown directly beneath. (b) Comparison of odd (blue) and even (orange) transit profiles binned at 6\u00a0min resolution, demonstrating full depth consistency ($\\Delta=0.75\\sigma$). (c) Phase-folded light curve centered on orbital phase $\\varphi=0.50$, showing no secondary eclipse ($+510\\pm 446$\u00a0ppm, $+1.14\\sigma$)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10001v1/Fig2_oc_depths.svg",
+                "caption": "Figure 2: Multi-sector stability of TIC\u00a09066956\u00a0b (TIC\u00a09066956.01) across all six TESS sectors (2018\u20132025). (a) $O-C$ mid-transit timing residuals spanning 6.77\u00a0yr (3,430 cycles), color- and symbol-coded by exposure cadence (1800\u00a0s gray triangles, 600\u00a0s light blue squares, 200\u00a0s dark blue circles), confirming a strictly linear ephemeris ($\\mathrm{RMS}=0.70$\u00a0min, $\\chi^{2}_{\\mathrm{red}}=0.34$). (b) Per-sector measured transit depths and individual red-noise detection significances compared against the global 6-sector MCMC depth ($4992\\pm 335$\u00a0ppm, red dashed line and $1\\sigma$ shaded band)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10001v1/Fig3_mcmc_corner.png",
+                "caption": "Figure 3: Posterior probability distributions and 2D covariance contours from the global 6-sector cadence-integrated Mandel\u2013Agol MCMC fit (32 walkers $\\times$ 3,000 steps; 900-step burn-in). Dashed vertical lines mark the 16th, 50th, and 84th percentiles."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10001v1/Fig7_sed_gaia_dr4.svg",
+                "caption": "Figure 4: Independent host-star and dynamical vetting of TIC\u00a09066956 from broadband photometry and 66-month Gaia DR4 spectroscopy. (a) Nine-band broadband SED (Gaia DR4 $G_{\\mathrm{BP}},G,G_{\\mathrm{RP}}$, 2MASS $J,H,K_{s}$, and AllWISE $W_{1},W_{2},W_{3}$) anchored to the Gaia DR4 distance ($d=89.75\\pm 0.20$\u00a0pc) compared to our best-fit reddened single-star model ($\\Delta\\mathrm{BIC}=-4.77$ relative to an unresolved binary). (b) Circular-orbit RV semi-amplitude $K(M_{c})$ at $P=0.71345$\u00a0days ($M_{*}=0.354$\u00a0$M_{\\odot}$, $i=84.45^{\\circ}$) compared to the conservative Gaia DR4 30-transit upper bound ($K\\leq 16.6$\u00a0km\u2009s-1), dynamically excluding all on-target stellar eclipsing binaries ($M_{c}\\gtrsim 39$\u00a0$M_{\\mathrm{Jup}}$)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10001v1/Fig8_gaia_dr4_rvs.svg",
+                "caption": "Figure 5: Gaia DR4 spectroscopic and epoch radial-velocity vetting of TIC\u00a09066956. (a) Co-added Gaia DR4 mean RVS spectrum ($846\\text{--}870$\u00a0nm, $G_{\\mathrm{RVS}}=13.285$, 30 transits; light blue raw data with $1\\sigma$ shaded uncertainty and dark blue 5-pixel smoothed profile) showing clean, single-lined Ca\u2009ii infrared triplet absorption at vacuum wavelengths $850.0$, $854.4$, and $866.5$\u00a0nm shifted by $-7.98$\u00a0km\u2009s-1 ($\\texttt{rv\\_assumed\\_sb2}=\\mathrm{F}$, $\\texttt{emission\\_lines}=\\mathrm{F}$). (b) Individual-transit Gaia DR4 radial velocities phase-folded on the TESS ephemeris ($P=0.71344772$\u00a0days, $\\varphi=0$ at mid-transit), showing the three formally valid transits (filled dark blue circles; weighted mean $-8.5\\pm 6.0$\u00a0km\u2009s-1) and ten additional low-S/N transits near the combined CCF peak (open circles) against the Gaia DR4 combined CCF velocity ($-7.98\\pm 2.69$\u00a0km\u2009s-1, green band) and the excluded circular orbits of $0.08$\u00a0$M_{\\odot}$ ($K=32.0$\u00a0km\u2009s-1, orange dashed) and $0.15$\u00a0$M_{\\odot}$ ($K=56.5$\u00a0km\u2009s-1, red dotted) eclipsing binaries."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10001v1/Fig4_tpf_imaging_contrast.png",
+                "caption": "Figure 6: Spatial locali$$z$$ation and deep archival imaging vetting of TIC\u00a09066956. (a) Six-sector WCS-aligned, sky-subtracted TPF difference image (Sectors 2, 29, 42, 69, 70, and 92); the 2D difference centroid (black cross) lies $3.66^{\\prime\\prime}$ from TIC\u00a09066956 (green star), compared to $9.12^{\\prime\\prime}$ from the faint NE neighbor at $12.78^{\\prime\\prime}$ (cyan diamond). (b) Deep DECALS DR10 RGB cutout ($35^{\\prime\\prime}\\times 35^{\\prime\\prime}$) showing TIC\u00a09066956 (core saturated in z), the NE star ($G=18.90$, $12.78^{\\prime\\prime}$), and the faint red SW source PS1\u00a093843566078702070 ($z=20.62$, $6.60^{\\prime\\prime}$, magenta square). (c) Empirical $5\\sigma$ contrast curve measured from the unsaturated Pan-STARRS1 z-band stack ($\\mathrm{FWHM}=1.03^{\\prime\\prime}$) compared against the maximum contrast allowing a $100\\%$ ($5.75$\u00a0mag) or $50\\%$ ($5.00$\u00a0mag) BEB; the faint SW source ($\\Delta z=6.83$\u00a0mag) lies well below the physical threshold."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10001v1/Fig5_proper_motion.png",
+                "caption": "Figure 7: Multi-epoch archival proper-motion check of TIC\u00a09066956 from 1954 to 2010 ($60^{\\prime\\prime}\\times 60^{\\prime\\prime}$ cutouts, North up, East left). Panels (a)\u2013(b) show the 1954 POSS1/DSS1 Blue and Red plates, where TIC\u00a09066956 sits at its predicted 1954 coordinates (blue cross) while the 2024.5 TESS epoch position (red circle; $8.94^{\\prime\\prime}$ SE) reveals completely blank sky ($-1.4\\sigma$ and $+0.6\\sigma$), ruling out a bright ($T\\leq 19.5$) background eclipsing binary. Panels (c)\u2013(f) track the linear SE motion through DSS2, 2MASS $J$, and AllWISE $W_{1}$, while the $12.78^{\\prime\\prime}$ NE neighbor (teal diamond) remains stationary."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10001v1/Fig9_gaia_dr4_epoch_validation.svg",
+                "caption": "Figure 8: Gaia DR4 epoch-level astrometric and space-based LSF validation of TIC\u00a09066956 (Gaia DR4\u00a02432763248476007296). (a) Along-scan astrometric residuals across 54 AGIS transits (463 CCDs, 5.13\u00a0yr baseline; transit RMS $=0.153$\u00a0mas, $\\mathrm{UWE}=1.081$, $0/63$ multipeak/blended, acceleration $p=0.264$). (b) Direct $3\\sigma$ astrometric companion mass upper limits excluding all stellar companions beyond $0.13$\u00a0AU and all brown dwarfs beyond $0.4$\u00a0AU, reaching $1.65$\u00a0$M_{\\mathrm{Jup}}$ at $2.07$\u00a0AU. (c) Master normalized space-based LSF from 492 AF2--AF9 profiles ($\\mathrm{FWHM}=103.1\\pm 3.2$\u00a0mas, null $1.6\\%$ directional elongation) and 63 shifted transit residual profiles ($\\times 2$). (d) Direct $5\\sigma$ space-based contrast curve across $0.12^{\\prime\\prime}\\text{--}0.41^{\\prime\\prime}$ (conservative single-transit and coherent 5-transit stack) bridging inside Pan-STARRS1 ($0.75^{\\prime\\prime}$)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10001v1/Fig6_triceratops_desert.svg",
+                "caption": "Figure 9: Bayesian statistical validation and astrophysical context of TIC\u00a09066956\u00a0b (TIC\u00a09066956.01). (a) 20-run mean scenario probabilities from TRICERATOPS with full TRILEGAL background synthesis and the conservative single-transit Gaia DR4 space-based LSF contrast curve ($0.12^{\\prime\\prime}\\text{--}0.41^{\\prime\\prime}$); target-star planetary scenarios account for $98.86\\%$ ($\\mathrm{TP}=95.59\\%$, $\\mathrm{PTP}=3.27\\%$, $\\mathrm{DTP}=0.0023\\%$) and total planetary probability reaches $99.96\\%$, lowering $\\mathrm{FPP}=0.0114\\pm 0.0002$ ($16.6\\sigma$ below the $0.015$ validation threshold) with $\\mathrm{NFPP}=3.56\\times 10^{-6}$ and all eclipsing-binary scenarios summing to $0.0439\\%$. (b) Period\u2013radius diagram illustrating the empirical hot Neptunian desert and ridge boundaries of Castro-Gonz\u00e1lez et al. (2024). TIC\u00a09066956\u00a0b ($P=0.7134$\u00a0days, $R_{p}=2.81\\pm 0.13$\u00a0$R_{\\oplus}$, red star) lies $7.1\\sigma$ above the lower desert boundary ($1.90$\u00a0$R_{\\oplus}$) alongside rare desert benchmarks such as LTT\u00a09779\u00a0b, TOI-849\u00a0b, and TOI-332\u00a0b."
+            }
+        ],
+        "abstract": "We present the independent detection, Gaia DR4 host characterization, global photometric modeling, transit-timing analysis, and statistical validation of TIC 9066956 b, an ultra-short-period sub-Neptune transiting an isolated M3.5V dwarf (T = 13.86 mag, R* = 0.367 +/- 0.011 Rsun, M* = 0.354 +/- 0.009 Msun, Teff = 3299 +/- 157 K, d = 89.75 +/- 0.20 pc). The signal was found in a Box Least Squares search of TESS-SPOC Full-Frame Image light curves of K and M dwarfs fainter than the Quick-Look Pipeline cutoff (T > 13.5), is absent from official catalogs, and was independently flagged in two Zenodo deposits. A global cadence-integrated Mandel-Agol MCMC fit of six TESS sectors (6.77 yr, 174 transits) gives P = 0.71344772 +/- 0.00000045 d, Rp/R* = 0.0707 +/- 0.0024, Rp = 2.81 +/- 0.13 Rearth, S = 116.5 (+25.7/-22.0) Searth and Teq = 915 +/- 47 K, placing the planet 7.1 sigma above the lower boundary of the hot Neptunian desert. Transit times show no significant orbital decay (dP/dt = +174.0 +/- 98.5 ms/yr) or periodic TTVs (FAP = 0.022). Gaia DR4 astrometry (RUWE = 1.126), empty non-single-star and eclipsing-binary tables, and single-lined RVS velocities indicate an isolated single star and exclude on-target eclipsing binaries down to ~39 Mjup. Gaia DR4 epoch astrometry excludes stellar companions beyond 0.13 AU and brown dwarfs beyond 0.4 AU, while EPOCH_IMAGE line spread function profiles give space-based 5-sigma contrast limits at 0.12-0.41 arcsec, inside the Pan-STARRS1 limit. With TPF difference imaging and a 1954 POSS1 blank-sky check, a 20-run TRICERATOPS validation yields FPP = 0.0114 +/- 0.0002 and NFPP = 3.56e-6 (99.96% planetary probability), validating the planet. With a predicted RV semi-amplitude of 12-22 m/s, TSM = 84.7 and ESM = 15.8, TIC 9066956 b is a prime target for mass measurement and atmospheric spectroscopy. Data: doi:https://doi.org/10.5281/zenodo.24902147\n"
+    },
+    "2612.10011": {
+        "title": "Searching for planetary normal modes in the rings of Uranus",
+        "authors": [
+            "Augustus Hahn",
+            "Matthew Hedman",
+            "Richard G. French"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.10011v1/Triple_Eta_plots_9_15_26.svg",
+                "caption": "Figure 1: Overview of the initial $$m$$ode scans for the $\\eta$ ring. For each value of m in the ring, we scanned a range of pattern speeds within $\\pm 1^{\\circ}/$day of the expected resonant pattern speed and identified the pattern speeds with the maximum amplitude and minimum RMSD. The amplitudes, RMSD values and pattern speed offsets for these two solutions are plotted above as a function of m for each ring. The solutions with the highest amplitudes are denoted with a green pluses, while the solutions with the minimum RMSD scores are indicated with red crosses. The average RMSD score and amplitude is marked as a grey line and the shaded region denotes the region with $2\\sigma$ of this mean. A real structure in the ring should have both a low RMSD score and a high amplitude. The difference in pattern speeds should fall near zero and the maximum amplitude and minimum RMSD solutions should have the same parameters."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10011v1/Triple_Six_plots_9_15_26.svg",
+                "caption": "(a) RMSD score, amplitude and pattern speed offset plots for the 6 ring"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10011v1/Triple_Five_plots_9_15_26.svg",
+                "caption": "(b) RMSD score, amplitude and pattern speed offset plots for the 5 ring"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10011v1/Triple_Four_plots_9_15_26.svg",
+                "caption": "(a) RMSD score, amplitude and pattern speed offset plots for the 4 ring"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10011v1/Triple_Alpha_plots_9_15_26.svg",
+                "caption": "(b) RMSD score, amplitude and pattern speed offset plots for the $\\alpha$ ring"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10011v1/Triple_Beta_plots_9_15_26.svg",
+                "caption": "(a) RMSD score, amplitude and pattern speed offset plots for the $\\beta$ ring"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10011v1/Scan_Eta_1deg_ring_-17_mode.png",
+                "caption": ""
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10011v1/Scan_Eta_1deg_ring_-17_mode_amp.png",
+                "caption": ""
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10011v1/Scan_Eta_ring_-17_mode.png",
+                "caption": ""
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10011v1/Scan_Eta_ring_-17_mode_amp.png",
+                "caption": ""
+            }
+        ],
+        "abstract": "The internal structure of Uranus has yet to be fully constrained, and one way to probe the planet's interior is to search for signatures of planetary normal-mode oscillations within its rings. These signals could be detectable as radial variations within the rings due to resonances between the ring-particles' orbital motion and the planetary oscillations. We conducted a search for signatures of these resonances within the inner rings, using the available stellar occultation data compiled by R. G. French et al. (2023). Following the methods outlined in R. O. Chancia et al. (2017), potential signatures were scored based on a combination of their estimated pattern speeds, amplitudes and fit statistics, as well as the proximity of predicted normal-mode resonances to the observed ring location. This analysis revealed that the most promising candidate signal from a planetary normal mode is a $m=-17$ pattern in the $\\eta$ ring. This mode was found to have a pattern speed of 1232.0416 $\\pm$ 0.0021 deg$/$day and an amplitude of 0.311 $\\pm$ 0.048 km using 61 ground based occultations and three Voyager 2 occultations of the $\\eta$ ring. The pattern speed of this signal is consistent with predictions for structures generated by a resonance with a $\\ell=|m|=17$ fundamental planetary normal mode. If this pattern is indeed due to a planetary normal-mode oscillation, then the observed properties of this pattern should help constrain the internal structure of Uranus.\n    "
+    },
+    "2612.10825": {
+        "title": "Magnetospheric electric field effects on ion precipitation at Mercury: BepiColombo/MIPA observations",
+        "authors": [
+            "Jonas Rabia",
+            "Hayley N. Williamson",
+            "Yoshifumi Futaana",
+            "Stas Barabash",
+            "Mathias Rojo",
+            "Martin Wieser",
+            "Hans Nilsson",
+            "Manabu Shimoyama",
+            "Anna Milillo",
+            "Alessandro Aronica",
+            "Stefano Orsini",
+            "Valeria Mangano",
+            "Adrian Kazakov"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.10825v1/Figure1.png",
+                "caption": "Figure 1: Map of the magnetic field derived from the KT17 model in the MSM coordinates \u2014 (a) Magnetic field strength in the magnetic equatorial plane, i.e., at $z_{MSM}$ = 0 $R_{M}$ viewed from the top. (b) Magnetic field strength and field lines in the ($xz$)MSM plane at y = 0 $R_{M}$. The Shue magnetopause derived using $R_{SS}$ = 1.4 $R_{M}$ is displayed as gray lines. Red contours show the open-closed magnetic field lines boundary."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10825v1/Figure2.svg",
+                "caption": "Figure 2: Schematic illustration of the method used to derive the surface potential - Every location within the northern polar cap (green) is mapped onto a virtual sphere shifted by dz, producing an enlarged polar cap as the southern cap (blue). Likewise, every location within the northern equatorial region is magnetically projected onto the southern equatorial region (red). The arrows indicate the direction in which magnetic mapping is performed rather than the actual direction of the magnetic field."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10825v1/Figure3.png",
+                "caption": "Figure 3: Electric surface potential in kV derived from the Volland-Stern model. The boundaries between open and closed magnetic field lines are displayed as dashed black lines. A polar cap potential $\\phi_{pc}$ = 20 kV is used for this calculation."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10825v1/Figure4.png",
+                "caption": "Figure 4: Map of the electric field derived from KT17 and Volland-Stern surface potential models in the equatorial plane (a) and noon-midnight plane (b). The electric field is parallel to the equatorial plane and is oriented in the dawn-dusk direction."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10825v1/Figure5.png",
+                "caption": "Figure 5: Initial properties of the ions used in the simulation \u2014 (a, b) BepiColombo trajectory during MFB2 in Mercury-Solar-Magnetic (MSM) coordinates. Particles are injected along the spacecraft trajectory, with flow directions derived from MIPA observations, represented by the gray arrows. (c) Time-energy-differential energy flux (DEF) spectrogram of the MIPA observations during the time interval considered. The time corresponding to the closest approach (altitude $\\sim$ 200 km) is highlighted by a dashed white line."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10825v1/Figure6.svg",
+                "caption": "Figure 6: Comparison of single ion trajectories (K = 0.8 keV) in the presence (green and purples lines) and absence (orange lines) of an electric field \u2014 (a, b) Trajectories in the MSM reference frame. Panels (a) and (b) display views from the north and dusk directions, respectively. The initial flow direction of the ion is displayed as a black arrow. (c) Histogram of the fate of the ions injected in our simulation. Ratios are calculated with respect to the total number of initially injected test particles."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10825v1/Figure7.png",
+                "caption": "Figure 7: Maps of ion precipitation regions for the no electric field case (a, c) and $\\phi_{pc}$=20 kV case (b, d) \u2014 (a, b) Ion precipitating flux onto the surface (c, d) Energy of the test particles when reaching the surface. The boundaries between open and closed magnetic field lines are represented as black dotted lines. The magnetic footprint of the BepiColombo spacecraft during MFB2 calculated using KT17 is displayed as solid blue lines."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10825v1/Figure8.png",
+                "caption": "Figure 8: Maps of the precipitating particle properties for the $\\phi_{pc}=20$ kV case \u2014 Energy gain defined as $K_{gain}=K_{precipitation}-K_{initial}$ (a), initial pitch angle (b), and time spent in the simulation box before precipitation (c) of the test particles. Panel (d) highlights the four ion populations identified based on the properties shown in panels (a-c)."
+            }
+        ],
+        "abstract": "The precipitation of charged particles onto Mercury's surface is a key process in the Hermean system, as it is one of the main loss mechanisms of magnetospheric particles and also results in surface sputtering, an important source of the Hermean magnetospheric ions. These two processes are strongly dependent on the properties of the precipitating particles, in particular their energy, which influences not only how they interact with the surface but also where precipitation occurs. In this study, we use single-particle tracing numerical simulations to study the effect of the global magnetospheric electric field on precipitating particle properties. Ion measurements made by BepiColombo during its second Mercury flyby are used as inputs for our model. Using measured ion distributions, we show that the inclusion of an electric field in the simulations generates a dawn-dusk asymmetry in both the energies of the precipitated ions and the precipitating flux. Furthermore, we demonstrate that the $\\mathbf{E} \\times \\mathbf{B}$ drift can induce significant dayside precipitation, which occurs only sporadically in the absence of an electric field.\n    "
+    },
+    "2612.10883": {
+        "title": "Inner-Outer Orbital Alignment from Gaia DR4: Only Hot Singles Show Large Mutual Inclinations with Cold Jupiters",
+        "authors": [
+            "Yuan-Zhe Dai",
+            "Songhu Wang",
+            "Gongjie Li"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.10883v1/fig_architecture.svg",
+                "caption": "Figure 1: \nOrbital architectures of our 21-system statistical sample,\ngrouped into hot singles (red), warm singles (orange),\nand compact multis (blue).\nSymbol sizes scale with planet radius; open and faded\nsymbols denote nontransiting RV planets and transit\ncandidates, respectively.\nOuter-companion bars mark orbital periods and are tilted\nby $\\Phi_{\\min}$ (Equation\u00a02), the minimum mutual inclination relative\nto the innermost transiting planet.\nThe Solar System and three excluded bright systems are\nshown for comparison; Jupiter\u2019s bar represents its true\n$6.3^{\\circ}$ mutual inclination with Mercury.\nLarge mutual inclinations ($\\Phi_{\\min}>15^{\\circ}$;\nbold labels) occur only among hot singles in this sample.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10883v1/fig2_cosi_psimin.svg",
+                "caption": "Figure 2: \nLeft (a): Distributions of $|\\cos i_{\\rm out}|$\nfor our sam$p$le and the nontransiting Gaia DR4\nfield comparison.\nThe dashed line shows the isotropic expectation.\nThe edge-on excess indicates preferential inner\u2013outer\nalignment, with hot singles extending farther from edge-on.\nRight (b): $\\Phi_{\\min}$ for hot singles,\nwarm singles, and compact multis.\nAnderson\u2013Darling permutation p values are shown\nfor the indicated group comparisons.\nLarge mutual inclinations are confined to hot singles, whose $\\Phi_{\\min}$ distribution differs significantly\nfrom that of the other two groups combined.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10883v1/fig3.jpg",
+                "caption": "Figure 3: \nComparison of the spin\u2013orbit (left) and mutual-inclination\n(right) samples in planet-to-star mass ratio versus\n$a(1-e^{2})/R_{p}$.\nOrange points indicate detected misalignment; blue points\nare consistent with alignment.\nFor gas giants, both panels adopt the same $10$\u00a0Myr\nhot-start radii [105].\nWe fit the outer (dashed) and inner (dotted) boundaries\nof the spin\u2013orbit-misaligned population, which is detected\nonly in the sub-Saturn and Jupiter mass regimes within\nthis sample.\nThese boundaries correspond to delivery pericenters of\napproximately $4.1$ and $2.2$ tidal radii, respectively.\nWithout refitting either edge, the same two boundaries,\ncopied unchanged from the obliquity sample, meticulously\ndelimit the mutually inclined population.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10883v1/fig_ecc_psimin.svg",
+                "caption": "Figure 4: \nOuter-companion eccentricity versus minimum mutual\ninclination $\\Phi_{\\min}$ for our 21-system statistical\nsample. Outer giants in warm-Jupiter and compact multiplanet systems can have\nsubstantial eccentricities while remaining consistent\nwith low mutual inclinations. The star marks Jupiter at its true mutual inclination\nwith Mercury, illustrating the Solar System\u2019s dynamically\nquiet combination of low eccentricity and low inclination.\n"
+            }
+        ],
+        "abstract": "We use Gaia DR4 epoch astrometry, combined with radial-velocity measurements where available, to constrain inner-outer orbital alignment in 21 systems with confirmed transiting inner planets. Within this sample, large mutual inclinations relative to their cold-Jupiter companions are detected only among hot singles (short-period planets that are not part of compact multiplanet systems), while warm planets and compact multiplanet systems are consistent with coplanarity with their outer companions, mirroring the broad pattern found in stellar-obliquity studies. More strikingly, these mutually inclined hot singles and spin-orbit-misaligned planets are confined to the same narrow range of delivery pericenters --- 2.2-4.1 tidal radii --- consistent with an inner limit set by tidal disruption of gas giants with dense cores and an outer limit set by efficient delivery through dynamical tides. The recurrence of both characteristic boundaries of high-eccentricity migration in two distinct geometric observables provides strong evidence that the mutually inclined and spin-orbit-misaligned populations share a common high-e origin.\n    "
+    },
+    "2612.10923": {
+        "title": "Are Planets One-dimensional? Testing the Global-Mean Approximation for Primordial Magma Ocean Evolution",
+        "authors": [
+            "Ruizhi Zhan",
+            "Harrison Nicholls",
+            "Oliver Shorttle",
+            "Daniel D. B. Koll"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.10923v1/proteus_1d.svg",
+                "caption": "Figure 1: All magma oceans solidify, bu$t$ larger initial volatile inventories prolong the magma ocean phase and produce more massive atmospheres. Panel (a) shows atmospheric mole fractions at $F_{\\rm int}=$100$0$, 100, and $10\\,\\mathrm{W\\,m^{-2}}$, and at mantle solidification ($\\Phi_{\\rm global}\\leq 0.01$). Rows correspond to different values of $\\Delta\\mathrm{IW}$, $\\mathrm{C/$\\mathrm{H}$}$, and initial mantle hydrogen inventory (H). Colours identify molecular species; Other includes $\\mathrm{O_{2}}$, $\\mathrm{NH_{3}}$, $\\mathrm{CH_{4}}$, and $\\mathrm{S_{2}}$. Labels give surface pressure $P_{\\rm s}$ and elapsed time t. Panel (b) shows the evolution of the internal heat flux $F_{\\rm int}$, magma\u2013surface temperature difference $T_{\\rm m}-T_{\\rm s}$, and global mantle melt mass fraction $\\Phi_{\\rm global}$. Colours distinguish $\\Delta\\mathrm{IW}$ and $\\mathrm{C/H}$, while solid and dashed lines denote $\\mathrm{H}=100$ and $1000$ ppmw, respectively.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10923v1/figure2_olr_and_temperature_budget.svg",
+                "caption": "Figure 2: Day\u2013night OLR contrasts remain modest throughout evolution, while the nightside thermal balance shifts from a convective\u2013radiative to a radiative\u2013dynamical balance. The four columns correspond to $F_{\\rm int}=$$100$$0$, 100, and $10\\,\\mathrm{W\\,m^{-2}}$, and the solidified stage. Panel (a) shows deviations from the global-mean OLR (left axes) and deviations normalised by $F_{\\rm ins}/4+F_{\\rm int}$ (right axes), where $F_{\\rm ins}$ is the instellation. At the solidified stage, $F_{\\rm int}$ is set to zero for normalization. OLR is area-averaged over tidally locked longitude within $5^{\\circ}$-wide latitude bands (Koll and Abbot, 2015, Appendix B), with SP and ASP denoting the substellar and antistellar points, respectively. Colours distinguish $\\Delta\\mathrm{IW}$ and $\\mathrm{C/H}$, while solid and dashed lines denote initial mantle hydrogen inventories of 100 and $1000$ ppmw, respectively. Panel (b) shows the dayside (upper row) and nightside (lower row) mean temperature tendencies for the $\\mathrm{H}=1000$ ppmw, $\\Delta\\mathrm{IW}=+4$, and $\\mathrm{C/H}=2$ sequence. Shading marks the pressure range between 10% and 90% of the cumulative hemispheric OLR contribution, integrated downward from the top of the atmosphere. Grey lines show the residual required to close the temperature tendency budget, with $\\partial T/\\partial t\\simeq 0$ in the simulations."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10923v1/figure4_analytical_model_and_1bar_ratio.svg",
+                "caption": "Figure 3: P$a$nel (a) illustrates the analytical two-column model, with upper and lower $b$oundaries a and b of the deep atmospheric layer, surface temperatures $T_{\\rm s,d}$ and $T_{\\rm s,n}$, and a common magma temperature $T_{\\rm m}$.\nThe upward heat fluxes $F_{\\rm d}$ and $F_{\\rm n}$ are determined by conduction through the CBL, surface heat exchange, and radiative diffusion.\nThe thermal conductances $G_{\\rm rad,b}$, $G_{\\rm eff}$, and $G_{\\rm m}$ are defined in the text.\nPanel (b) shows the ratio of the GCM day\u2013night temperature contrasts at $1\\,\\mathrm{bar}$ to the magma\u2013surface temperature differences in the reference PROTEUS simulations, $|T_{\\rm d}-T_{\\rm n}|/(T_{\\rm m}-T_{\\rm s})$.\nThe horizontal black line denotes unity.\nColours distinguish $\\Delta\\mathrm{IW}$ and $\\mathrm{C/H}$, while solid and dashed lines denote initial mantle hydrogen inventories of $100$ and $1000$ ppmw, respectively."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10923v1/case_iw2_m1_s1_h100_c1_honeyside48.svg",
+                "caption": "Figure 4: Increasing surface thermal resistance delays early mantle cooling and atmospheric volatile evolution but has little effect on magma ocean lifetime or atmospheric volatile inventories at solidification. Results are shown for $\\Delta\\mathrm{IW}=+2$, $\\mathrm{C/H}=1$, and an initial mantle hydrogen inventory of $$100$$ ppmw. Dark purple, magenta, orange, and yellow lines denote CBL thicknesses of $d=0.0001$, $0.01$, $0.1$, and $1\\,\\mathrm{m}$, respectively. Panels show (a) internal heat flux, (b) global mantle melt mass fraction, (c) atmospheric $\\mathrm{CO_{2}}$ partial pressure, and (d) atmospheric $\\mathrm{H_{2}O}$ partial pressure. Crosses mark the times at which $F_{\\rm int}$ decreases through $1000$, 100, and $10\\,\\mathrm{W\\,m^{-2}}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10923v1/mean_kinetic_energy_relative.svg",
+                "caption": "Figure 5: All 32 GCM simulations satisfy the dynamical convergence criterion based on mean-flow kinetic energy. Lines show 200-model-day, duration-weighted moving averages sampled daily, expressed as percentage deviations from the duration-weighted mean of the unsmoothed series over the final 500 model days. Time advances from left to right, with zero marking each simulation\u2019s last output. Panels show internal heat fluxes $F_{\\rm int}$ of $$$100$$0$, 100, and $10\\ \\mathrm{W\\,m^{-2}}$, and the solidified states. Colours distinguish $\\Delta\\mathrm{IW}$ and C/H. Solid and dashed lines denote initial mantle hydrogen inventories of 100 and $1000$ ppmw, respectively. The grey shading marks deviations within $\\pm 10\\%$ of the reference mean."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10923v1/m45_all_iw4_ch2_h100_fint_100_preal_eke.svg",
+                "caption": "Figure 6: Including transient wind fluctuations does not change the dynamical convergence assessment for the representative simulation ($\\Delta\\mathrm{IW}=+4$, $\\mathrm{C/H}=2$, $H=100$ ppmw, and $F_{\\rm int}=100\\ \\mathrm{W\\,m^{-2}}$). The blue line shows the mean-flow kinetic energy, while orange line shows the total horizontal kinetic energy from dynamical time-step (120 s) snapshots, including transient fluctuations and the cross term. Lines show 200-model-day, duration-weighted moving averages sampled daily, expressed as percentage deviations from their respective duration-weighted means over the final 500 model days. The grey shading marks deviations within $\\pm 10\\%$. Time advances from left to right, with zero marking the last output."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10923v1/m45_fint10_initialisation_comparison.svg",
+                "caption": "Figure 7: The upper-atmospheric global-mean temperature profiles are similar despite persistent sensitivity to the initial temperature at depth. Results are shown for a simulation with an internal heat flux $F_{\\rm int}=10\\,\\mathrm{W\\,m^{-2}}$. Blue and orange lines represent the original initialization and initialization at $300\\,\\mathrm{K}$, respectively. Panel (a) shows the global energy budget, defined as outgoing longwave radiation (OLR) minus absorbed stellar radiation (ASR) and the imposed internal heat flux, $\\mathrm{OLR}-\\mathrm{ASR}-F_{\\mathrm{int}}$. Negative values indicate net energy uptake by the atmosphere\u2013surface system. Panel (b) shows globally averaged, column-integrated horizontal kinetic energy calculated from output-period-mean winds. Panel (c) shows global-mean temperature\u2013pressure profiles, with close agreement in the upper atmosphere and substantial differences at depth."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10923v1/IW4_CH2_H1000_spatial_mechanisms.svg",
+                "caption": "Figure 8: The thermal balance shifts from convective\u2013radiative to radiative\u2013dynamical as the interior cools. The representative case has $\\mathrm{H}=1000$ ppmw, $\\Delta\\mathrm{IW}=+4$, and $\\mathrm{C/H}=2$. The upper row shows the early state at $F_{\\rm int}=1000\\,\\mathrm{W\\,m^{-2}}$, and the lower row shows the solidified state, evaluated at their respective peak emission pressures. Columns show temperature anomalies relative to the global mean at each pressure, convective heating, the combined horizontal and vertical dynamical temperature tendencies (dynamical), and net radiative heating (SW + LW). Fields are averaged over the final 500 model days. Colour scales are shared between rows, with ranges of $\\pm 20\\,\\mathrm{K}$ for temperature and $\\pm 50\\,\\mathrm{K\\,day^{-1}}$ for tendencies. The substellar point is at $0^{\\circ}$ longitude and the antistellar point at $\\pm 180^{\\circ}$."
+            }
+        ],
+        "abstract": "The earliest stages of rocky planets' evolution are known to shape their later habitability. Current models of these early stages, which simulate coupled atmosphere-interior evolution, typically adopt one-dimensional approaches under a global-mean approximation. However, the strong day-night asymmetry in stellar radiation on synchronously rotating planets challenges the validity of this approach. Here, we investigate whether temperately irradiated, Earth-mass planets with cloud-free atmospheres can be treated as one-dimensional using the PROTEUS evolution framework, the 3D general circulation model (GCM) Isca, and an analytical two-column framework. We select representative stages from PROTEUS simulations and perform Isca simulations, which show modest day-night differences in outgoing longwave radiation, maintained by nightside convection and an overturning circulation. The analysis suggests that radiative diffusion and surficial heat exchange damp day-night temperature contrasts, mitigating the effect of 3D atmospheric dynamics on secular thermal evolution. By varying surface thermal resistance in PROTEUS, we investigate the sensitivity of planetary evolution to perturbations in the magma-surface temperature difference, as a proxy for the potential effects of day-night surface temperature contrasts. These variations affect early mantle cooling and the timing of atmospheric water accumulation, but change magma ocean lifetimes by less than 10% and atmospheric volatile inventories at solidification by only a few percent. Our results indicate that the global-mean approximation can reasonably capture the early thermal and volatile evolution of temperate rocky planets with thick, cloud-free atmospheres. These results support the use of 1D approaches to interpret rocky worlds' histories from present-day telescope observations.\n    "
+    },
+    "2612.11076": {
+        "title": "Impact chronology of leftover planetesimals II",
+        "authors": [
+            "R. Brasser"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.11076v1/tpinit.png",
+                "caption": "Figure 1: Initial distributions in orbital space of test particles for three different terrestrial planet\nformation models (top), and cumulative distributions (bottom) of perihelion (left), inclination (middle) and semi-major\naxis (right). Updated from Brasser (2025a)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11076v1/decay.png",
+                "caption": "Figure 2: Decay for various configurations"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11076v1/tpend.png",
+                "caption": "Figure 3: Orbital distribution of remaining planetesimals after 1 Gyr from Genga; EVMJ and EVMJS are plotted after\n500 Myr because not all simulations reached 1 Gyr."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11076v1/afate.png",
+                "caption": "Figure 4: Semi-major axis at time of death with RMVS3. Major sinks are labelled."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11076v1/pimpmvem.png",
+                "caption": "Figure 5: Impact probabilities for GT, ABI and DD. Genga values are in general lower and are more\ntrustworthy because planetesimals are really stopped when the distance is equal to the sum of their radii."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11076v1/encmvem.png",
+                "caption": "Figure 6: Encounters with the terrestrial planets for GT, ABI and DD."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11076v1/decayISS.png",
+                "caption": "Figure 7: Survival function for GT, ABI and DD from Genga."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11076v1/afategtabidd.png",
+                "caption": "Figure 8: Semi-major axis at time of death with RMVS3 for GT, ABI and DD simulations. The major sinks are labelled."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11076v1/cumhurst.png",
+                "caption": "Figure 9: Cumulative distribution of the Hurst exponent for several different simulation sets. Data from Genga was used."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11076v1/survall.png",
+                "caption": "Figure 10:  Survival functions using the Kaplan-Meier estimate for all simulations combined (left panels)\nand a single simulation (right panels). The $2\\sigma$ uncertainty estimate is shaded. See text for details."
+            }
+        ],
+        "abstract": "This work attempts to quantify the fraction of planetesimals remaining (survival function) for different initial conditions of planetesimals left over from terrestrial planet formation and tie the timescale to physical aspects of the inner solar system. I ran dynamical simulations for up to 2 billion years using leftover planetesimals from the grand tack, depleted disc, and implantation models of terrestrial planet formation. I also ran additional simulations for configurations of the inner solar system with fewer planets to understand planetesimal removal mechanisms and their time scales. Most dynamical setups require two terms, suggesting that there are two scattering agents with different dynamical time scales. For Earth-crossing planetesimals with a gas giant present, the first term has a typical timescale of 7 million years (Myr) and the second one of 60 Myr, while this is increased to 30 Myr and 200 Myr when planetsimals begin only on Mars-crossing orbits. The Hurst exponent for most dynamical cases have a mean value near 0.47 with a wide range, suggesting the dynamics can be described as some form of anomalous this http URL fitted dynamical time scales are strongly dependent on whether one or more gas giants are present in the problem, because they add several nearby planetesimal sinks in the form of mean-motion and secular resonances that lead to sungrazing. These sinks drastically reduce the total energy that planetesimals need to gain or lose to be removed; the dynamical lifetime is proportionally reduced as well. At late times the survival function appears to decline as $S(t) = q-p\\ln(t)$, suggesting that some non-scattering diffusion mechanism drives loss from a meta-stable reservoir. A leftover population that only begins as Mars crossers has the best chance to reproduce the lunar and martian impact chronologies.\n    "
+    },
+    "2612.11155": {
+        "title": "Bright stars and icy mirrors redden Gaia DR4 asteroid spectra",
+        "authors": [
+            "Max Mahlke",
+            "Roberto Balossi",
+            "Benoit Carry",
+            "Marjorie Galinier",
+            "Fernando Tinaut-Ruano"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.11155v1/triple.svg",
+                "caption": "Figure 1: Gaia DR4 asteroid spectra are reddened compared to ground-based surveys.\nMedian reflectance spectra of the asteroids observed by ECAS, SMASS and S3OS2, grouped into taxonomic classes (parentheses give number of asteroids per class), normalised at 550\u2009nm: ECAS (orange squares), SMASS (blue solid line), S3OS2 (red dash-dotted line), Gaia DR3 as published (grey triangles), Gaia DR4 as published (black open circles) and corrected (this work, black filled circles)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11155v1/brightness_hst.svg",
+                "caption": "Figure 2: The DPAC solar analogue is correct for faint objects only up to 850\u2009nm.\n(Left) Bright stars lack red light. Gaia DR4 spectrum of a star divided by its HST spectrum, at 970\u2009nm (orange circles) and 1010\u2009nm (red squares), against G, for 408 stars. Values are relative to a straight line over 480\u2013850\u2009nm. Lines: medians. Filled markers: the seven stars used in (b), see text.\n(Right) Top: the published DPAC solar analogue (grey line), the Sun as Gaia would see it if it was faint, derived from the seven HST stars for confirmation of the bias (black markers), and the analogue corrected with faint solar twins observed by Gaia (red markers). Bottom: the same, divided by the published analogue. Grey band: $\\pm 1$%. The analogue is correct up to 850\u2009nm, and its flux is underestimated beyond, as confirmed by the HST stars (black markers). The correction (red line) addresses this bias."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11155v1/causes.svg",
+                "caption": "Figure 3: Ice on the optics reddens the epoch spectra.\n(Left) Throughput at 400\u2009nm relative to 550\u2009nm against time, for the two FoV. Black points: 30-day means of the epochs of asteroids brighter than G = 16.5, each relative to the median of its asteroid; light orange points: faint calibration stars; orange line: the throughput model fitted to them; dotted lines: decontaminations.\n(Right) Uncorrected epoch reflectances of (1764) Cogshall (G = 16.7, 50 epochs) and (6052) Junichi (G = 16.7, 52 epochs), split by the reddening the faint-star model predicts for each epoch: throughput at 890\u2009nm over 480\u2009nm above 1.03 (red, more reddened) or below (blue, less reddened). Thin lines: single epochs, median per band. Thick lines: mean spectrum of each group, computed like the published one."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11155v1/classes_smass.svg",
+                "caption": "Figure S1: Gaia DR4 against SMASS per class. Mean reflectance spectra per taxonomic class of all 1,607 asteroids in common between Gaia DR4 and SMASS, normalised at 550\u2009nm: SMASS (blue line), Gaia DR4 as published (open circles) and corrected (filled circles). Shaded: standard error of the mean. The number of asteroids per class is given in brackets. Classes with fewer than three asteroids are not shown."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11155v1/classes_s3os2.svg",
+                "caption": "Figure S2: Gaia DR4 against S3OS2 per class. As Figure\u00a0S1, for all 811 asteroids in common between Gaia DR4 and S3OS2."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11155v1/classes_ecas.svg",
+                "caption": "Figure S3: Gaia DR4 against ECAS per class. As Figure\u00a0S1, for all 582 asteroids in common between Gaia DR4 and ECAS."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11155v1/ccd_rows.svg",
+                "caption": "Figure S4: The seven CCD rows respond differently.\nTop and middle: the row factors of the throughput model, measured with the faint calibration stars, for the two FoV. Each line is the response of one CCD row relative to the mean over the seven rows, normalised at 550\u2009nm. BP covers the wavelengths below the gap, RP those above.\nBottom: the spread between the rows, measured on the epoch spectra of the 1,743 asteroids brighter than G = 16.5 of Figure\u00a03. For each row, we take the mean deviation of its epochs from the median spectrum of their asteroid. The spread is the RMS of these means over the seven rows, without (open circles) and with (filled circles) the row factors."
+            }
+        ],
+        "abstract": "The fourth data release (DR4) of the European Space Agency's Gaia mission provides average reflectance spectra of 100,608 asteroids. As in DR3, these spectra are reddened compared with ground-based surveys, which affects their mineralogical and taxonomic interpretation. By analysing the raw epoch spectra, also released in DR4, we identify two causes. First, the DR4 mean solar analogue is built from four bright stars (G<8), whose flux Gaia underestimates beyond 850nm. Combining Gaia and Hubble Space Telescope spectra of faint solar-type stars with a space-based solar spectrum, we measure directly how the stars differ from the Sun, and confirm this bias of the analogue: it is accurate for faint objects up to 850nm, and its flux is underestimated by up to 6% beyond. Second, the asteroid epoch spectra are only partially calibrated: they keep the loss of blue throughput caused by ice on the mirrors and the differences between the two telescopes and the detector rows, while the analogue is calibrated to a fixed reference state. We correct this bias with 155 faint solar twins whose parameters come from ground-based spectroscopy, and the second cause for every epoch with 4,000 faint stars observed similar to asteroids, modelling the throughput over time, per field of view and per detector row. The corrected spectra agree with the reference ground-based asteroid surveys. The cause of the reddening in DR4 is likely different from that in Gaia DR3. We publish the de-reddened spectra of all 100,608 asteroids and the code to reduce the epoch spectra.\n    "
+    },
+    "2612.08025": {
+        "title": "Wind Engineering in Martian Environments: A Review of Atmospheric Forcing, Low-Density Aerodynamics, Surface Structures and Fluid--Structure Interaction",
+        "authors": [
+            "Alejandro Mart\u00ednez-Cava",
+            "Sebastian Franchini"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.08025v1/review_fig1_overview.svg",
+                "caption": "Figure 1: Overview of the review: the stages of the argument, the scenarios and parameters each stage fixes, and the problems it raises, marked as open for Mars, transferable from Earth with verification, or closed or set aside. Values are those reviewed in the sections indicated."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08025v1/review_fig2_corpus_gap.svg",
+                "caption": "Figure 2: Works cited in this review by environment and fluid\u2013structure coupling, for flexible structures (membrane, inflatable, deployable, tensile) and for rigid structures and instruments. Coupled studies of flexible structures exist in terrestrial air and for Mars entry; on the Martian surface the flexible cells with two-way or unstable coupling are empty (dashed outline). Works with no structure, on the atmosphere or the flow only, are not shown."
+            }
+        ],
+        "abstract": "A sustained human presence on Mars will place structures in a wind for which terrestrial wind engineering was not calibrated: a $CO_2$ atmosphere about sixty times less dense than Earth's, in which a 30 m/s wind exerts a dynamic pressure of about 9 Pa, Reynolds numbers fall 35--40-fold and the molecular mean free path reaches the scale of thin edges and films. This review assembles the evidence on which Martian wind engineering can draw, following the chain from the atmosphere to the structure: global and mesoscale circulation, the planetary boundary layer, convective vortices and gusts, and aeolian transport; low-Reynolds-number and rarefied aerodynamics and the facilities and codes available to validate them; rigid and lightweight surface structures; and the fluid--structure interaction of flexible membranes. It then reads the corpus against the links of a design-load chain, from wind statistics to reliability targets, and tabulates what the reviewed studies supply for Mars, supply only for Earth, or leave missing. Three premises are firm: pressurization rather than wind sizes a habitat shell; surface wind is an incompressible problem at Reynolds numbers of $10^2--10^6$, with rarefaction confined to thin edges, films, sensing elements and grains; and terrestrial membrane aeroelasticity transfers as mechanism, not as magnitude. Two disconnects remain: atmospheric science does not yet deliver design-basis wind statistics, and no study joins a flexible surface structure, a Martian-density flow and two-way coupling. The review closes by listing the gaps with the measurements or computations that would close them, and by stating the question that the literature cannot settle, whether a thin atmosphere makes a light structure safe or merely different, together with the similarity analysis that answering it requires.\n    "
+    },
+    "2612.08026": {
+        "title": "Aeroelastic Similarity of Light Flexible Structures in Martian Surface Wind: Response, Failure Modes and a Path to Design Loads",
+        "authors": [
+            "Alejandro Mart\u00ednez-Cava",
+            "Sebastian Franchini"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.08026v1/article_fig1_overview.svg",
+                "caption": "Figure 1: Overview of the article and of its inputs from the companion review: the stages of the argument, the scenarios and parameters each stage fixes, and the problems it raises, marked as open for Mars, transferable from Earth with verification, or closed by a margin or set aside. Section numbers prefixed with R refer to the companion review."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08026v1/article_fig2_wind_actions.svg",
+                "caption": "Figure 2: Wind actions on Martian surface structures, after the terrestrial classification of Meseguer et al.: for each phenomenon, the incident flow (U) and the loads (F) on Mars, the structures exposed, and the status for Mars, marked as open, transferable from Earth with verification or screening, or closed by a margin. Values are those of the sections indicated; membrane values refer to the reference membrane of Section 2.1. Section numbers prefixed with R refer to the companion review."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08026v1/article_fig3_wind_to_load_chain.svg",
+                "caption": "Figure 3: Chain from a wind-speed statistic to a design wind load, and the status of each link for Mars, condensed from the link-by-link compilation of the companion review."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08026v1/article_fig4_roadmap.svg",
+                "caption": "Figure 4: Dependency graph of the five research stages. Solid arrows are prerequisites; dashed arrows mark inputs. Section numbers prefixed with R refer to the companion review."
+            }
+        ],
+        "abstract": "Light flexible structures, such as membranes, gossamer blankets, roll-out solar wings and inflatable shelters, will carry much of the area that a sustained presence on Mars requires, yet no study has coupled such a structure to a flow at Martian density. We ask whether an atmosphere sixty times thinner than Earth's makes them safe or merely different, and answer by dimensional analysis of the coupled, incompressible fluid-structure problem. The structural groups are identical on both planets, so the Martian difference lies entirely in the fluid. Air density cancels from the resonant amplitude, because forcing and aerodynamic damping both scale with it: a 60-fold weaker load yields a response only 2.3-4 times smaller as the quality factor rises from 0.91 to 14.6. A structure belongs to this regime when the atmosphere, not its material, sets its damping, a criterion that reads as wet areal mass times natural frequency below 0.88-5.73 kg Hz/m^2. Membranes, gossamer blankets, roll-out wings and the fan-fold solar arrays of Phoenix and InSight lie inside; the rigid hardware flown so far lies 13-21 times outside. Martian wind cannot fatigue a tensioned membrane in tension, because the alternating stress is the dynamic pressure times the slenderness, whereas fretting at hinges and joints survives and is 2.4 times worse than on Earth; flutter is where the thin atmosphere does buy safety. The analysis yields a transfer rule for terrestrial evidence, a classification of valid and invalid tests, four design decisions of negligible cost, an assessment of the chain from wind statistics to design loads and a research roadmap ordered by dependency. Its open question is how much, and with what sign, a Martian atmosphere damps a light structure at the reduced velocities at which it resonates.\n    "
+    },
+    "2612.08216": {
+        "title": "New Backyard Worlds: Planet 9 Discoveries and Roman Space Telescope Substellar Object Colors",
+        "authors": [
+            "Easton J. Honaker",
+            "John E. Gizis",
+            "Austin Rothermich",
+            "Adam C. Schneider",
+            "Jacqueline K. Faherty",
+            "Marc J. Kuchner",
+            "J. Davy Kirkpatrick",
+            "Aaron M. Meisner",
+            "Kelle L. Cruz",
+            "Jonathan Gagn\u00e9",
+            "Adam J. Burgasser",
+            "Daniella C. Bardalez Gagliuffi",
+            "Christian Aganze",
+            "Michaela B. Allen",
+            "Katelyn Allers",
+            "Juan Carlos Beam\u00edn",
+            "Thomas P. Bickle",
+            "Emily Calamari",
+            "Dan Caselden",
+            "Roman Gerasimov",
+            "Eileen C. Gonzales",
+            "Chih-Chun Hsu",
+            "Austin Humphreys",
+            "Preethi Karpoor",
+            "Rocio Kiman",
+            "Mark Popinchalk",
+            "Grady Robbins",
+            "Emma Softich",
+            "Genaro Su\u00e1rez",
+            "Christopher A. Theissen",
+            "Johanna M. Vos",
+            "Nikolaj Stevnbak Andersen",
+            "Paul Beaulieu",
+            "Martin Bilsing",
+            "Guillaume Colin",
+            "Tristan Leleux",
+            "Sam Deen",
+            "Alexandru Dereveanco",
+            "Christoph Franck",
+            "Jean Marc Gantier",
+            "Sam Goodman",
+            "Leopold Gramaize",
+            "Les Hamlet",
+            "Ken Hinckley",
+            "Peter Ja\u0142owiczor",
+            "Martin Kabatnik",
+            "Frank Kiwy",
+            "Tarun Kota",
+            "Hugo A. Durantini Luca",
+            "David W. Martin",
+            "William Pendrill",
+            "Tapani Plathan",
+            "Benjamin Pumphrey",
+            "Arttu Sainio",
+            "J\u00f6rg Sch\u00fcmann",
+            "Karl Selg-Mann",
+            "Andres G. Stenner",
+            "Guoyou Sun",
+            "Christopher Tanner",
+            "Vinod Thakur",
+            "Melina Thevenot",
+            "Nikita V. Voloshin",
+            "Zbigniew W\u0119dracki",
+            "Backyard Worlds",
+            "Planet 9 Collaboration"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.08216v1/BIGMAP_1204update.png",
+                "caption": "Figure 1: In the left panel, we show the CatWISE2020 positions of the 81 new discoveries (circles) and 119 additional follow-up spectra (squares), color coded by their final spectral type (see Section IV). In the right two panels, we show the distances of the sample as a function of spectral type. In the upper right panel, we show objects with parallax-derived distances while in the lower panel we show W2 magnitude-derived distances for young or field type objects lacking parallaxes."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08216v1/PMTOTS_1201.png",
+                "caption": "Figure 2: The total proper motion, $\\mu_{\\mathrm{tot}}$, of the sample is shown as a function of spectral type and color coded by object class. Subdwarfs are shown in blue, normal field objects in gray, and young objects in red. The three types of objects have different underlying age distributions, which can be seen in the object\u2019s total proper motion distributions: the youngest objects over all have the lowest total proper motions while the oldest (subdwarfs) have the highest total proper motions."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08216v1/fielddwarfs_1col.png",
+                "caption": "Figure 3: Spectral series with a representative spectrum of each spectral type found in our sample are shown in black. In blue, we show the closest NIR standard. We scale the standards as described in our spectral typing routines in Section IV. Young and subdwarf objects are discussed and shown in Section IV.1.2 & IV.1.3."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08216v1/BYWsample_stackedhist_1204.png",
+                "caption": "Figure 4: Distribution of final spectral types of the sample as a stacked histogram. Normal field dwarfs are shown in gray, young objects in red, and subdwarfs in blue, and potential binaries in orange. Counts by spectral type bin are vertically stacked in order of field dwarfs, then youth, subdwarfs, and lastly binaries (e.g. there is one L6 field dwarf and two young L6 objects in the New Spectra sample). Binary spectral types are their best single object type, see Section IV.1.4 for further commentary."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08216v1/youngspeconly_1col_orderspt.png",
+                "caption": "Figure 5: Normalized spectra of young objects discussed in Section IV.1.2. For each object, the closest low-gravity standard is shown in red and the field standard is shown in blue. Objects are ordered by spectral type and by RA within each type."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08216v1/updated_youth_masses_nolabels_2200cutoff_1201.png",
+                "caption": "Figure 6: The 11 young objects with young moving group memberships and estimated masses are shown against Sonora Diamondback evolutionary model mass tracks. All mass tracks are in Jupiter masses and labeled along the left and upper axes. Note that two objects, $0526+3918$ and $0919-1629$, overlap at (47.5 Myr, 1620 K). Individual object ages, temperatures, and masses can be found in object descriptions in Sections IV.1.2, IV.1.5, and Table 4."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08216v1/subdwarfs_1col.png",
+                "caption": "Figure 7: Normalized spectra of subdwarfs discussed in Section IV.1.3. For each object, the closest low metallicity standard is shown in red and the field standard is shown in blue. Objects are ordered by spectral type and by RA within each type."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08216v1/2251-4607_esdL7.png",
+                "caption": "Figure 8: Upper panel: Spectral comparisons of $225$1$-4607$ (CW2251, shown in blue) to different metallicity L7 dwarfs. Compared to field (green) and dwarf/subdwarf (red) L7 standards, CW2251\u2019s H and K bands are completely suppressed and the FeH absorption feature at 1 $\\mu$m is incomparable. Compared to the extreme subdwarf L7 standard (gray), CW2251 J band is similar but there is extra suppression in the H and K bands. CW2251\u2019s model-based metallicity ([M/H]$=-1.65$ dex) is indeed lower than the esdL7 standard\u2019s ([M/H]$=-1.53$, Burgasser et al. 29). Lower panel: Assuming a distance of 114 pc, we show CW2251\u2019s UVW position in blue on a Toomre diagram for a range of radial velocities based on its proper motions and estimated distance. In all cases, CW2251 is an extreme member of the Galactic halo and a strong outlier compared to GCNS comparison objects, Gaia objects within 100 pc, shown as gray points. $0115-4548$, an sdL3 also with an exceptionally high tangential velocity, is shown with red circles. Like CW2251, at all radial velocities, $0115-4548$ likely has halo origins. The local Galactic escape velocity ($v_{\\mathrm{esc}}=539^{+69}_{-34}$ km/s, Roche et al. 127) is shown with the green dotted line and shaded region corrected to the local standard of rest (LSR)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08216v1/2251Toomre_with0115_vesc_LSR.png",
+                "caption": "Figure 8: Upper panel: Spectral comparisons of $225$1$-4607$ (CW2251, shown in blue) to different metallicity L7 dwarfs. Compared to field (green) and dwarf/subdwarf (red) L7 standards, CW2251\u2019s H and K bands are completely suppressed and the FeH absorption feature at 1 $\\mu$m is incomparable. Compared to the extreme subdwarf L7 standard (gray), CW2251 J band is similar but there is extra suppression in the H and K bands. CW2251\u2019s model-based metallicity ([M/H]$=-1.65$ dex) is indeed lower than the esdL7 standard\u2019s ([M/H]$=-1.53$, Burgasser et al. 29). Lower panel: Assuming a distance of 114 pc, we show CW2251\u2019s UVW position in blue on a Toomre diagram for a range of radial velocities based on its proper motions and estimated distance. In all cases, CW2251 is an extreme member of the Galactic halo and a strong outlier compared to GCNS comparison objects, Gaia objects within 100 pc, shown as gray points. $0115-4548$, an sdL3 also with an exceptionally high tangential velocity, is shown with red circles. Like CW2251, at all radial velocities, $0115-4548$ likely has halo origins. The local Galactic escape velocity ($v_{\\mathrm{esc}}=539^{+69}_{-34}$ km/s, Roche et al. 127) is shown with the green dotted line and shaded region corrected to the local standard of rest (LSR)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08216v1/updated_binaryfits_1201.png",
+                "caption": "Figure 9: Single and binary fits for the five objects that show potential signatures of being spectral binaries. In the left panels, each object is shown with its best single object template and in the right panels against two scaled templates added together as a binary template. Each object is individually discussed in Section IV.1.4 and panel lettering A-E follows from the individual discussions."
+            }
+        ],
+        "abstract": "We present the spectroscopic follow-up of 200 ultracool and brown dwarf candidates identified by citizen scientists in the Backyard Worlds: Planet 9 collaboration, 81 of which are new discoveries. We individually discuss 25 objects showing signs of youth, 23 with indicators of low metallicity, and 5 with blended spectral binarity signatures. For the young objects, we assess their young moving group membership probabilities using BANYAN~$\\Sigma$ and estimate masses for 11 of them between $13 - 46$ M$_{\\rm Jup}$. We also present metallicity estimates for T subdwarfs. We highlight the discovery of an extreme L subdwarf, CWISE J225146.07$-$460704.9, which we type as an esdL$5\\pm2$ and is likely a member of the Galactic halo with $\\text{[M/H]}=-1.63^{+0.21}_{-0.20}$ dex and $v_\\mathrm{tan}=503^{+87}_{-67}$ km/s. We supplement our spectroscopic sample with archival near infrared spectra from the SIMPLE archive and compute Roman Space Telescope synthetic colors in the F106, F129, F158, and F213 bandpasses. From the synthetic colors, we fit color-spectral type polynomial relations for the young, field, and subdwarf objects separately. The resulting polynomials are a useful tool in characterizing and interpreting known and new brown dwarfs in early Roman observations.\n    "
+    },
+    "2612.08608": {
+        "title": "The Radial Variation of Suprathermal Particles in Stream Interaction Regions: Comparisons between Solar Orbiter, ACE, and STEREO-A",
+        "authors": [
+            "Robert C. Allen",
+            "George C. Ho",
+            "Glenn M. Mason",
+            "Athanasios Kouloumvakos",
+            "Gang Li",
+            "Rachael J. Filwett",
+            "Maher Dayeh",
+            "Malik H. Walker",
+            "Sarah K. Vines",
+            "Robert F. Wimmer-Schweingruber",
+            "Javier Rodriguez-Pacheco"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.08608v1/Example_SIR_v2.png",
+                "caption": "Figure 1: Example of an SIR observed by STEREO-A, Solar Orbiter, and ACE. (A-B) SDO/AIA synoptic maps for the two Carrington rotations that correspond to the time period of 2021 October 15-25. (C) Spacecraft locations in the Solar Ecliptic coordinate system with STEREO-A, Solar Orbiter, and ACE in blue, red, and green, respectively. Dashed curves indicate the orbit of the spacecraft for the full duration of the two Carrington rotations in A and B, with the solid curves denoting the spacecraft orbit during the 10-day period shown in rows D-H. For reference, the circles illustrate the spacecraft location on 2021 October 25, with dashed radial lines and Parker Spirals calculated using observed solar wind speeds at each spacecraft. (D1-D3) Magnetic field observations in RTN coordinates, (E1-E3) solar wind speed (in black) with the tangential solar wind flow, where measured (in red), (F1-F3) solar wind density, (G1-G3) solar wind temperature, (H1-H3) 4He spectrograms. Note that panel F3 shows both the high-quality data (in black) and the low-latency data (in red) from ACE SWEPAM to provide context to the more sparse high-quality solar wind density data. The dotted (dashed) lines in each column denote the start (stop) time of the suprathermal ion enhancements for that spacecraft."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08608v1/Overview.png",
+                "caption": "Figure 2: Three years of observations from ACE, STEREO-A, and Solar Orbiter, averaged down to 30-min resolution, showing (A-C) solar wind speed colored by magnetic polarity (blue is positive $B_{R}$, red is negative $B_{R}$, and black indicates time without public magnetic field data at time of publication), and (D-F) 1-hr averaged suprathermal 4He flux. Data resolution was reduced solely for the purpose of displaying three years of observations. Grey vertical bars denote the 33 intervals of SIR-associated suprathermal ion flux increases at Solar Orbiter that corresponded to suprathermal flux increases at ACE and STEREO-A, meeting all criteria defined in the text. Note, the apparent gap in STEREO-A observation from mid-June through early July 2022 is an artifact from time-shifting."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08608v1/Stamp_new.png",
+                "caption": "Figure 3: Normalized fluence decrease ($J_{obs}/J_{1~au}$) as a function of Solar Orbiter radial distance for different bins of rigidity for 4He (top and middle rows), O, and Fe (bottom row). Comparisons between Solar Orbiter and ACE are shown as black squares, while those between Solar Orbiter and STEREO-A are shown as blue triangles. Events with an observed shock at 1\u00a0au are circled in red. Power-law fits are shown with the dashed black line for each rigidity bin, and the expected slope from Fisk & Lee [13], assuming a shock beyond 1\u00a0au, is shown in red."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08608v1/Summary_fig_v2_new.png",
+                "caption": "Figure 4: (A) Power-law exponents of normalized fluence versus radial separation from the fits in Figure\u00a03 as a function of rigidity (blue, green, and red points for 4He, O, and Fe, respectively), including the power-law exponent of normalized peak proton intensity versus radial separation from observations in Van Hollebeke et\u00a0al. [45] at less than 1\u00a0au (black point). The dashed line is the power-law fit through all data points shown. The solid curves are the expected values derived from the Fisk & Lee [13] formulation for each species noted. (B) Same as in panel A, but as a function of particle velocity. The solid black curve shows the expected values of power-law exponents as function of particle velocity from Fisk & Lee [13], which does not include species-dependent terms."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08608v1/Summary_spectra_new.png",
+                "caption": "Figure 5: Comparison of the spectral modulation from Fisk & Lee [13] (in red) with the empirically-derived spectra in this study (in blue) for shocks at various radial distances when viewed from 1\u00a0au."
+            }
+        ],
+        "abstract": "With the launch of Solar Orbiter, the intensity and composition of suprathermal particles have been sampled within the inner heliosphere at distances between $\\sim$0.3 and 1 au. This includes a multitude of observations of suprathermal ions associated with stream interaction regions (SIRs) measured by the Solar Orbiter Energetic Particle Detector, with corresponding observations at 1 au from the Ultra-Low-Energy Isotope Spectrometer on the Advanced Composition Explorer mission and the Suprathermal Ion Telescope on the Solar-Terrestrial Relations Observatory-Ahead spacecraft. Comparing observations between these spacecraft enables a statistical view of the radial variations of SIR-associated suprathermal particles, allowing for greater insight into energetic particle transport within the inner heliosphere. The observed radial trends agree well with that found by M. A. I. Van Hollebeke et al. but indicate a smaller modulation of particle spectra due to transport than predicted by L. A. Fisk & M. A. Lee. This possible difference between the observed empirical relationship and theoretical formulation may arise from either sub-Parker spiral topology in the rarefaction region and/or a velocity-dependent, rather than rigidity or explicit species-dependent, diffusion treatment in L. A. Fisk & M. A. Lee.\n    "
+    },
+    "2612.08861": {
+        "title": "Mission and Feasibility Study of Space-Based Surveillance using MOST: Multi-Observer Star-trackers",
+        "authors": [
+            "Sithija Ranaraja",
+            "Sean Keyuan Yeo",
+            "Ankit Srivastava",
+            "Shu Ting Goh",
+            "Bharadwaj Veeravalli",
+            "Sheral Crescent Tissera"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.08861v1/figures/fig_mixed16_scene.png",
+                "caption": "Fig. 1: Sixteen-satellite constellation adopted as the operating point, with eight near-equatorial and eight SSO observers near 500\u2009km, each carrying three horizontally pointed\nstar-tracker cameras. Gray points show the RSO catalog, and the globe is illuminated at the simulated epoch."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08861v1/fig_head_placement_bw.svg",
+                "caption": "Fig. 2: Three-head star-tracker configuration in the LVLH frame, with ram, xt45, and xt135 boresights at $0^{\\circ}$, $45^{\\circ}$, and $135^{\\circ}$ in the local horizontal plane."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08861v1/figures/fig_oh_noise_pair.png",
+                "caption": "Fig. 3: Simulated star-tracker frame shown at white points of 360\u2009e- (left) and 32,000\u2009e- (right). The red box marks a clearly detected RSO streak, while the yellow box marks a fainter streak near the noise floor."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08861v1/figures/fig_coverage_floor.png",
+                "caption": "Fig. 4: Geometric coverage limit. (a) Minimum altitude reached by the\n$15.2^{\\circ}$ square FOV from a 500\u2009km observer. (b) RSO observability by\naltitude: all objects above 419\u2009km are observed, while 1,083 are lost\ngeometrically and only 41 photometrically."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08861v1/figures/fig_scaling_metrics.png",
+                "caption": "Fig. 5: SDP-confirmed coverage and co-detection versus\nconstellation size for the mixed near-equatorial/SSO architecture. Coverage\nsaturates before the pairwise ($\\geq 2$) and triple ($\\geq 3$) co-detections."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08861v1/figures/fig_cadence_chain.png",
+                "caption": "Fig. 6: Re-observation cadence for the mixed constellation at 16 and 80\nsatellites, showing the fraction of detected RSOs satisfying the 3, 5, and\n7\u2009h cadence criteria over the 24\u2009h simulation period."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08861v1/figures/fig_cadence_detected24h.png",
+                "caption": "Fig. 7: SDP-detected RSOs versus mixed-constellation size, showing\n24\u2009h detection and sustained 3, 5, and 7\u2009h re-observation cadences.\nDetection saturates near 12\u201316 satellites while cadence continues to improve."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08861v1/figures/fig_sync_scaling.png",
+                "caption": "Fig. 8: SDP-confirmed co-detections by $\\geq 2$ (a) and $\\geq 3$ (b)\nsatellites versus constellation size. Mixed-plane configurations produce\nthe most triple co-detections: at 40 satellites, 399 objects for the mixed\nlayout versus 63 for the SSO ring and none for the near-equatorial ring."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08861v1/figures/fig_range_vs_mag_bysize.png",
+                "caption": "Fig. 9: Apparent visual magnitude versus slant range by object size: (a) brightest\nsunlit in-FOV observation over the 16-satellite mixed configuration and (b)\nbrightest SDP detection over all feeds of each scenario. Median trends\nare shown by size, with the $V=6$ analysis threshold indicated."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.08861v1/figures/fig_phase_mag.png",
+                "caption": "Fig. 10: Solar phase-angle geometry for the 3\u2009m RSO scenario: (a) phase-angle\ndistributions by orbit and (b) corresponding apparent visual magnitude. Smaller\nphase angles produce brighter observations under the adopted photometric\nmodel, and the near-equatorial ring samples these favorable angles more\nfrequently."
+            }
+        ],
+        "abstract": "Space-based surveillance enables persistent, wide-area monitoring of space objects, unaffected by weather, atmospheric effects, and ground-based viewing constraints. Using sensors already on operational spacecraft, such as dual-purpose multi-head star trackers, space-based surveillance systems (SBSS) can support resident space object (RSO) catalog maintenance. Motivated by Singapore's near-equatorial orbits (NEqOs) and the widespread use of sun-synchronous orbits (SSOs) for Earth observation, we evaluate a mixed NEqO SSO SBSS architecture through image-level simulations using the orbits of 10,592 Starlink satellites as representative RSO trajectories. The RSOs are initially modeled as 3m-diameter spheres to approximate the Starlink main-body size. The same orbital information is subsequently used to simulate RSO sizes down to 1cm, enabling a consistent comparison of SBSS detection performance across target sizes. With no known commercial or open-source equivalent, we develop the Multi-Observer Star-Tracker (MOST) simulation framework, modeling RSO brightness with mixed diffuse-specular reflectance and using a single pipeline for concurrent attitude determination and RSO tracking. We analyze geometric, photometric, and detection metrics to quantify mission performance and sensor requirements. Our analysis shows that a 16-satellite constellation in SSO, NEqO, or a combination of both achieves 89% catalog coverage within 24 h, saturating at the geometric ceiling. We also detail the trade-off between observer count and surveillance performance, orbital-plane effects on RSO detectability, and operational feasibility, including the potential value of SBSS-derived state updates.\n    "
+    },
+    "2612.10087": {
+        "title": "Reversing the Roles of Signal and Noise: Modeling Noise in Astronomical Images without Paired Data",
+        "authors": [
+            "Drew Tufto",
+            "Daniel Muthukrishna"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.10087v1/beam_overview.png",
+                "caption": "Figure 1: BEAM overview.\nBEAM addresses two complementary tasks for structured noise modeling. The forecasting model uses physical metadata to predict the coarse noise structure before observation. The cleaning model refines a noise estimate from an observed mixture of signal and noise, using a likelihood learned from clean signal examples rather than isolated noise observations."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10087v1/trio.png",
+                "caption": "Figure 2: Stray light contamination in TESS full-frame images. Left: a clean image with Earth and Moon below the sunshade. Middle: a contaminated image with moderate stray light. Right: a contaminated image showing large-scale stray light structure overlapping with astrophysical sources. All images are taken from the same orbit but have drastically different noise structures."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10087v1/beam_tess.png",
+                "caption": "Figure 3: BEAM training pipelines. Both models are trained on data derived from observed TESS full-frame images. Forecasting (left): median filtering and background subtraction produce approximate stray light targets, which are paired with Earth/Moon orbital parameters to train a conditional flow model $p_{t}(X\\mid\\theta)$. Cleaning (right): $256\\times 256$ patches are extracted from frames where the Earth and Moon are below the sunshade and used to train an unconditional score model on the clean signal distribution."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10087v1/forecast.png",
+                "caption": "Figure 4: Stray light prediction across light severity. Columns show the BEAM prediction, CNN prediction, and approximate target for held-out test images spanning different contamination levels. The rightmost column shows the Nebuliser estimate for the same FFI obtained after observation. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10087v1/ecdf_more.png",
+                "caption": "Figure 5: Quantitative comparison of learned forecasting methods. Plot (a) shows prediction error on the held-out test set for BEAM and baseline methods. Curves farther left indicate lower error. Plot (b) shows the shape error between each model\u2019s output and the ground truth. Points below the dotted line indicate samples where BEAM\u2019s generation has lower shape error than the CNN output of the same geometry. Plot (c) plots the median power spectrum of each method, along with the $16$th-$84$th percentiles."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10087v1/atlas.png",
+                "caption": "Figure 6: 3I/ATLAS stray light forecast. Left: BEAM\u2019s forecast of the stray-light pattern for a representative configuration in the 3I/ATLAS window, produced from geometric metadata alone before the observations. Right: the full-frame image acquired at that geometry, with the comet\u2019s track and position marked. The forecast matches the acquired image in shape and intensity, and the pointing was chosen so that the comet avoided the predicted contamination at the top left."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10087v1/tglc_precision_glare.png",
+                "caption": "Figure 7: Per-method photometric precision and bias. We bin the 1,651 stars seen from our test set images by brightness (TESS Magnitude). For each of the stars, we run TGLC photometry with annulus subtraction and plot the median absolute deviation (MAD) and the residual flux for each method, reporting separate (median) curves for estimates from contaminated frames and clean frames. The MAD values are indistinguishable between methods on clean frames, and clean frame bias is $0$ by construction for all methods. Photometry conducted on BEAM images yields the lowest scatter, with comparable bias to Nebuliser. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10087v1/cleaned_est.png",
+                "caption": "Figure 8: Examples of cleaned images.\nRepresentative test frames after correction. Nebuliser over-subtracts in some regions and leaves stray-light residuals in others, especially toward the bottom of each frame"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10087v1/preprocessing.png",
+                "caption": "Figure 9: Preprocessing pipeline. $X_{0}$: original $4096\\times 4096$ FFI. $X_{\\mathrm{MF}}$: median-filtered downsample. $X_{\\mathrm{BG}}$: per-orbit background image computed from below-sunshade frames. $X_{\\mathrm{BGS}}$: background-subtracted image. $X_{\\mathrm{proc}}$: final exposure-scaled target used for training."
+            }
+        ],
+        "abstract": "Many scientific instruments produce structured noise that contaminates the signal of interest and cannot be observed in isolation, ruling out standard supervised denoising. We propose BEAM (Background Estimation via Additive Modeling), a generative framework for modeling complex noise in these settings. As ground truth noise observations are unavailable, BEAM learns a generative model of the clean signal and uses it to score candidate noise estimates by how plausible the underlying signal looks. Score matching on signal data gives the gradient of this likelihood, which drives Langevin dynamics that refine a coarse classical estimate of the noise into a more accurate one. We further show that when metadata governing the noise is known in advance, a separate conditional flow model predicts the noise from that metadata alone, enabling pre-observation forecasting of the noise. We instantiate BEAM on stray light in NASA's Transiting Exoplanet Survey Satellite (TESS), where contamination from the Earth and Moon obscures stellar signals. BEAM produces cleaner stray light estimates than the filtering tool used in current TESS pipelines. Using only spacecraft-Earth-Moon geometry, BEAM also forecasts the stray-light pattern across the TESS observing window for the interstellar comet 3I/ATLAS before the observations were taken; the forecast informed the pointing used by the mission. These results support prospective scheduling of time-critical observations and a path to recovering faint signals that current pipelines discard.\n    "
+    },
+    "2612.10405": {
+        "title": "A 17 yr Dimming of the Sun-like Star YZ Cephei in a Century of Harvard Photographic Plates",
+        "authors": [
+            "Brian Liu"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.10405v1/fig1_cones.png",
+                "caption": "Figure 1: The 9,000 search cones in Galactic coordinates. The horizontal axis is Galactic longitude, increasing to the left, and the vertical axis is Galactic latitude, both in degrees. Each gray point is one cone, and the orange star marks the cone that contains YZ Cep. Cones are absent from the lower right corner and sparse in the lower left corner, where parts of the field lie south of $\\delta=-25\\arcdeg$. See Section\u00a0II."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10405v1/fig2_completeness.svg",
+                "caption": "Figure 2: Fraction of injected dimmings that reached the review list. The horizontal axis is the injected duration in years, on a logarithmic scale, and the vertical axis is the percentage recovered. Open gray symbols show the search pipeline, filled blue symbols show the corrected pipeline, and symbol shape gives the injected depth. Points that share a duration are shifted for clarity, the 1.2 mag points by $-10\\%$ and the 2.5 mag points by $+10\\%$ in duration. Error bars are 68% binomial intervals. Those for the three short-event points, based on 42,877 injections each, are smaller than the symbols. The shaded band spans 16.35\u201317.20 yr, the duration of the YZ Cep dimming without and with its tail (Section\u00a0V.2.1). See Sections\u00a0IV.4 and V.1."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10405v1/fig3_dasch.png",
+                "caption": "Figure 3: DASCH light curve of YZ Cep. In both panels the horizontal axis is the year and the vertical axis is the DASCH $B$ magnitude, with brighter values at the top. (a) All 1,682 clean detections. (b) Clean detections from 1919 to 1946 (dots) and season medians for 1924\u20131940 (squares; Section\u00a0IV.5). In both panels, the dashed line marks the normal brightness, $B=12.064$, the darker shading spans the first faint detection (1924.55) to the main recovery (1940.90), and the lighter shading marks the tail through 1941.75. Two ticks at the top of panel (b) mark the last normal clean detection (1923 December 15) and the first faint one (1924 July 20), 218 days apart. See Section\u00a0V.2.1."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10405v1/fig4_archives.png",
+                "caption": "Figure 4: The dimming in three plate archives. The horizontal axis is the year and the vertical axis is the brightness below normal in magnitudes, with fainter values lower. Squares are DASCH season medians for the years with at least five clean detections, with individual clean detections in gray, relative to the DASCH normal brightness. Circles are measurements with the Hamburg Lippert Astrograph (open circles have errors larger than 0.30 mag) and triangles are measurements with two other Hamburg telescopes in 1929, all drawn open, both relative to the Lippert normal level. The 1922 October and 1941 October 24 Lippert plates define that level (Section\u00a0IV.5), so they lie near zero by construction. Hexagons are measurements on Bamberg Northern Sky Patrol plates with at least 20 comparison stars, relative to those stars (Section\u00a0IV.5). The open hexagon is fainter than the estimated faint limit of its plate. Other APPLAUSE plates are not shown. Diamonds are the W. Osborn & O.\u00a0F. Mills [71] estimates from the two Yerkes plates compared by F.\u00a0E. Ross [77] (1904 September, by Barnard, and 1925 November 8), relative to the 1904 plate. The dashed line marks normal brightness, and the shading spans 1924.55\u20131940.90. See Section\u00a0V.2.3."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10405v1/fig5_controls.png",
+                "caption": "Figure 5: Same-plate test. In both panels the horizontal axis is the year and the vertical axis is in magnitudes, with fainter values lower. (a) YZ Cep minus the median residual of the color-matched comparison stars on the same plate (at least three of the 13 per plate), for detections that pass the first flag set, relative to its median outside the dimming. (b) The median residual of the comparison stars on the same plates. Dashed lines mark zero, and the shading spans 1924.55\u20131940.90. See Section\u00a0V.2.4."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10405v1/fig6_age.svg",
+                "caption": "Figure 6: Age posterior of YZ Cep. The horizontal axis is age in Gyr and the vertical axis is the posterior probability density. Thin colored lines show the four PARSEC fits: Gaia DR3 parallax with single-star light (dark blue) or with a coeval companion (light blue), and Gaia DR2 parallax with single-star light (vermilion) or with a companion (orange). The dotted gray line and the dashed purple line show the equal-weight combinations of the four PARSEC fits and of the four MIST fits. The individual MIST fits are not drawn, and the MIST grid spans 4\u201313 Gyr. The thick black line shows the adopted equal-weight combination of all eight fits. All curves are smoothed with a Gaussian kernel. The dashed vertical line and the shading mark the median (9.0 Gyr) and the 68% interval (7.0\u201311.0 Gyr). See Sections\u00a0IV.7 and V.3."
+            }
+        ],
+        "abstract": "We report a 17 yr, 1.1 mag dimming event of the G0 dwarf YZ Cephei (YZ Cep), which we found in a search of a century of photographic plates. Years-long stellar occultations reveal circumstellar structure, but modern time-domain surveys span one to three decades and miss occultations that ended before they began. We searched the Digital Access to a Sky Century @ Harvard (DASCH) light curves of 218,695 stars with 10 < B < 13.5 in 9,000 random fields within 10 deg of the Galactic plane. The corrected pipeline placed 43%-59% of injected 1.0-2.5 mag, 12-20 yr dimmings on its list for visual review. YZ Cep, at a distance of 255 pc, was the only star that survived vetting and review. It was faint in every season from 1924 through 1940, by a median 1.10 mag in B on plates deep enough to detect it throughout. The dimming lasted 16.4-17.2 yr. Plates from Hamburg and Bamberg Observatories and the 1925 Yerkes plate of its discovery also show the dimming, and on 339 of 341 DASCH plates from the dimming YZ Cep is fainter than color-matched comparison stars on the same plate. Plate pairs taken 1-4 days apart during the dimming differ by 0.7-1.4 mag. The star's lithium line, H-alpha absorption, X-ray non-detection, and isochrone age of 9.0 Gyr (68% interval 7.0-11.0 Gyr) argue against youth. It has a warm infrared excess and dims irregularly in modern data. One event implies a rate of (1.3-1.7)x10^-5 such dimmings per star per century.\n    "
+    },
+    "2612.10558": {
+        "title": "Numerical Simulation of a High-contrast Imaging Coronagraph Based on Pupil Apodization and Phase Corrections",
+        "authors": [
+            "Xiang-Peng Chen",
+            "Jiang-Pei Dou",
+            "Zhong-Hua Lv",
+            "Long-Lu Wang"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.10558v1/ms2026-0184fig1_a.png",
+                "caption": "(a) "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10558v1/ms2026-0184fig1_b.png",
+                "caption": "(b) "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10558v1/ms2026-0184fig2.png",
+                "caption": "Figure 2: Schematic diagram of the coronagraph with a circular step-transmission apodization scheme."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10558v1/ms2026-0184fig3_a.png",
+                "caption": "Figure 3: Results of pupil apodization optimization. (a) The amplitude distribution diagram of the step-transmission apodization scheme. (b) The transmittance curve along the diameter direction. (c) The PSF image on the focal plane modulated by the step-transmission apodization scheme. (d) Contrast curve of the PSF in a complete circular $4-16\\,\\lambda/D$ optimization range, the black line represent clear pupil while the red line refer to pupil apodization optimization. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10558v1/ms2026-0184fig3_b.png",
+                "caption": "Figure 3: Results of pupil apodization optimization. (a) The amplitude distribution diagram of the step-transmission apodization scheme. (b) The transmittance curve along the diameter direction. (c) The PSF image on the focal plane modulated by the step-transmission apodization scheme. (d) Contrast curve of the PSF in a complete circular $4-16\\,\\lambda/D$ optimization range, the black line represent clear pupil while the red line refer to pupil apodization optimization. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10558v1/ms2026-0184fig3_c.png",
+                "caption": "Figure 3: Results of pupil apodization optimization. (a) The amplitude distribution diagram of the step-transmission apodization scheme. (b) The transmittance curve along the diameter direction. (c) The PSF image on the focal plane modulated by the step-transmission apodization scheme. (d) Contrast curve of the PSF in a complete circular $4-16\\,\\lambda/D$ optimization range, the black line represent clear pupil while the red line refer to pupil apodization optimization. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10558v1/ms2026-0184fig3_d.png",
+                "caption": "Figure 3: Results of pupil apodization optimization. (a) The amplitude distribution diagram of the step-transmission apodization scheme. (b) The transmittance curve along the diameter direction. (c) The PSF image on the focal plane modulated by the step-transmission apodization scheme. (d) Contrast curve of the PSF in a complete circular $4-16\\,\\lambda/D$ optimization range, the black line represent clear pupil while the red line refer to pupil apodization optimization. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10558v1/ms2026-0184fig4_a.png",
+                "caption": "Figure 4: Monochromatic results. (a) DM phase distribution map, (b) and the corresponding PSF image on the focal plane in the $4-9\\,\\lambda/D$ optimization range. (c) DM phase distribution map, (d) and the corresponding PSF image on the focal plane in the half of $4-16\\,\\lambda/D$ optimization range."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10558v1/ms2026-0184fig4_b.png",
+                "caption": "Figure 4: Monochromatic results. (a) DM phase distribution map, (b) and the corresponding PSF image on the focal plane in the $4-9\\,\\lambda/D$ optimization range. (c) DM phase distribution map, (d) and the corresponding PSF image on the focal plane in the half of $4-16\\,\\lambda/D$ optimization range."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.10558v1/ms2026-0184fig4_c.png",
+                "caption": "Figure 4: Monochromatic results. (a) DM phase distribution map, (b) and the corresponding PSF image on the focal plane in the $4-9\\,\\lambda/D$ optimization range. (c) DM phase distribution map, (d) and the corresponding PSF image on the focal plane in the half of $4-16\\,\\lambda/D$ optimization range."
+            }
+        ],
+        "abstract": "A high-contrast imaging coronagraph plays a significant role in the direct detection of exoplanets. We propose a robust technique based on pupil apodization and phase corrections for high-contrast imaging of Earth mass to Jupiter mass planets and achieve contrast on the order of 10^-9 with a 5% wavelength bandwidth and wave front aberrations from actual coronagraph. We employ a 48-ring circular step-transmission apodized pupil for pupil apodization. By constraining the difference in neighboring band transmittance to make the transmittance curve smooth, we overcome the manufacturing process difficulties caused by the sharp transmittance jumps in traditional schemes, thereby ensuring processing accuracy. The wave front phase correction is achieved by using a 32 by 32 deformable mirror. Pupil apodization and phase correction are optimized by using the sequential quadratic programming algorithm to minimize energy within the working area in the focal plane. The average imaging contrast reaches the order of 10^-9 under ideal monochromatic conditions, which degrades to 10^-4 due to 5% bandwidth and wave front aberrations. After optimization, it can be restored to 10^-9. This technique validates the feasibility and robustness for achieving high contrast under practical engineering conditions, supporting its potential application for future research on the detection and characterization of Earth-like exoplanets.\n    "
+    },
+    "2612.11278": {
+        "title": "Enhanced dynamical modeling of low-energy science orbits in the Saturnian multi-moon system",
+        "authors": [
+            "Chiara Pozzi",
+            "Mauro Pontani",
+            "Alessandro Beolchi",
+            "Hadi Susanto",
+            "Elena Fantino"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.11278v1/Image_Reference_Frames2.svg",
+                "caption": "Figure 1: Barycentric reference frames: (a) fixed-axes,\n(b) synodic, and (c) synodic pulsating."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11278v1/Oblate_Primaries_picture.svg",
+                "caption": "Figure 2: Barycentric inertial reference frame and schematic\nrepresentation of two oblate, homogeneous spheroids with axes of maximum inertia parallel to each other. Not to scale."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11278v1/Poincare_sections.png",
+                "caption": "Figure 3: Representation of the Poincar\u00e9 sections used in the analysis."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11278v1/RegionAB.png",
+                "caption": "Figure 4: Representative heteroclinic connection in $M_{c}$ for the Saturn-Enceladus system."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11278v1/multiple_shooting_pic_2.svg",
+                "caption": "Figure 5: Schematic representation of the fixed-arc multiple-shooting discretization."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11278v1/PoincareHalo2.png",
+                "caption": "Figure 6: Schematic representation of initial nodes and Poincar\u00e9 boundedness disks around the reference halo crossings. Not to scale."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11278v1/MimasHaloL1.png",
+                "caption": "(a) Corrected halo-like bounded trajectory around $L_{1}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11278v1/MimasHaloL2.png",
+                "caption": "(b) Corrected halo-like bounded trajectory around $L_{2}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11278v1/MimasTraj.png",
+                "caption": "(a) Type A - Saturn-Mimas system."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11278v1/EncTraj.png",
+                "caption": "(b) Type B - Saturn-Enceladus system."
+            }
+        ],
+        "abstract": "This work develops low-energy trajectories for exploring Saturn's five Inner Large Moons, bridging the gap between simplified three-body models and high-fidelity ephemeris dynamics. Trajectories computed in a planet-moon Circular Restricted Three-Body Problem (CR3BP) can deviate substantially when propagated in an N-body model. To reduce these deviations and the potential need for corrective maneuvers, the study introduces an intermediate dynamical model. Starting from solutions in J2-perturbed CR3BPs, the analysis examines sensitivity to lunar orbital eccentricity and the gravitational influence of additional bodies. Variations in the distance between Saturn and each moon, driven by orbital eccentricity, are identified as a significant source of trajectory deviation. The intermediate model therefore uses a J2-perturbed Elliptic Restricted Three-Body Problem extended to include third-body effects. A multiple-shooting approach transitions reference solutions into this model, producing bounded halo-like trajectories and dynamically continuous, low-energy connections between them. Intended as science orbits within a multi-moon tour, the refined trajectories are assessed against their original counterparts for surface coverage, polar access, and other mission-relevant observational measures. The methodology is applicable to low-energy trajectory design in other multi-moon and multi-body systems.\n    "
+    },
+    "2612.11562": {
+        "title": "Capturing many-body electronic correlations in the equations of state of iron at Earth's mantle conditions",
+        "authors": [
+            "Ina Park",
+            "Junjie Jiang",
+            "Yang Sun",
+            "Samuele Giuli",
+            "Jae-Mo Lihm",
+            "Olivier Gingras",
+            "Renata M. Wentzcovitch"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.11562v1/Figure1.svg",
+                "caption": "Figure 1: Helmholtz free energy and compression curve of hcp-Fe at room temperature. a. Helmholtz free energy $F(V)$ relative to its minimum, obtained from DFT (triangle), DFT+phonon (inverted triangle), DFT+GA (cross), and DFT+GA+phonon (plus). Lines are BM3 fits (see main text), and colored dashed vertical lines mark the fitted equilibrium volume $V_{0}$. The grey box indicates the range of experimental $V_{0}$ in Table\u00a01\u00a0[51, 9, 11].\nb. Compression curves $P(V)$ obtained from the fits in a, compared with experimental data (open circles)\u00a0[33, 10, 9, 11, 40]. Inset: pressure difference $\\Delta P(V)=P_{\\rm X}(V)-P_{\\rm DFT+GA+phonon}(V)$ where X denotes DFT, DFT+phonon, DFT+GA, or experiments."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11562v1/Figure2.svg",
+                "caption": "Figure 2: Equations of states of hcp-Fe and fcc-Fe at higher temperatures. a, e. Compression curve $P(V)$ at $$T=1300$$ K, obtained from DFT, DFT+phonon, DFT+GA, and DFT+GA+phonon. Open circles are experimental data from the references \u00a0[51] for hcp-Fe at 1300 K and \u00a0[49] for fcc-Fe at 1273 K. The lower panels show the pressure difference $\\Delta P(V)$ defined in the caption of Figure\u00a01. b, f. Isothermal bulk modulus $B_{T}(P)$ at T=1300 K, compared with experimental equations of states. For hcp-Fe, Yamazaki\u00a0[51] with BM3 and Vinet forms, Dewaele\u00a0[9], and Fei\u00a0[11] are shown, and for fcc-Fe, Tsujino\u00a0[49], Sakamaki\u00a0[41], Campbell\u00a0[6], and Komabayashi\u00a0[24] are shown. Temperature-dependent c, g. isothermal bulk modulus $B_{T}(T)$ and d, h. volume $V(T)$ at $P=20$\u00a0GPa.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11562v1/Figure3.svg",
+                "caption": "Figure 3: fcc\u2013hcp transition of Fe.\na. Gibbs free-energy difference $G_{\\mathrm{fcc}}-G_{\\mathrm{hcp}}$ at $T=1300$\u00a0K from DFT, DFT+phonon, DFT+GA, and DFT+GA+phonon. Positive values mean hcp is stable.\nThe grey box marks the experimental transition pressure at 1300\u00a0K, 28.9\u201333.8\u00a0GPa, taken from the experimental boundaries in b.\u00a0[51, 26, 23, 24, 42]. DFT+GA+phonon gives $P_{\\mathrm{tr}}=25.5$\u00a0GPa.\nb. Calculated fcc\u2013hcp phase transition pressures $P_{\\mathrm{tr}}(T)$ at $T=900$, 1100, 1300, and 1500\u00a0K from DFT+phonon (inverted triangle) and DFT+GA+phonon (circle), compared with experiments (grey lines)\u00a0[51, 26, 23, 24, 42, 50].\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11562v1/FigureS_PV.svg",
+                "caption": "Figure S1: Compression curves $P(V)$ of hcp (a\u2013d)and fcc-Fe (e\u2013h) at $T=900$, 1100, 1300 and 1500\u00a0K,\nobtained from BM3 fits of DFT, DFT+phonon, DFT+GA, and DFT+GA+phonon free energies.\nOpen circles are experimental data for hcp Fe at 900, 1100, 1300, and 1500\u00a0K\u00a0[51] and for fcc Fe at 873, 1073, 1273, and 1473\u00a0K\u00a0[49].\nThe lower panels show $\\Delta P(V)=P_{$X$}(V)-P_{\\mathrm{DFT+GA+phonon}}(V)$, where X denotes\nDFT, DFT+phonon, DFT+GA, or experiment, and the solid line marks DFT+GA+phonon."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.11562v1/FigureS_FV.svg",
+                "caption": "Figure S2: \nHelmholtz free energy curves $F(V)$ of hcp-Fe (solid line) and fcc-Fe (dashed line) at $T=1300$\u00a0K, obtained from BM3 fits of (a) DFT, DFT+phonon, (b) DFT+GA, and DFT+GA+phonon calculations.\nBlack short-dashed line and circles mark the common tangent line for fcc\u2013hcp phase transition, with the estimated transition pressure $P_{\\rm tr}$ written as the inset text.\n"
+            }
+        ],
+        "abstract": "Predicting the equations of state of iron at Earth's mantle conditions is a central unsolved question of first-principles geophysics calculations. While density functional theory (DFT) is successful in reproducing experimental observations at Earth's core conditions, its predictions for the mantle remain unsatisfactory. The discrepancy is believed to originate from electronic correlation effects that are lacking in DFT, since the localized character of the iron $d$-electrons becomes more important at lower pressures. In this work, we explored a computationally efficient approach that corrects DFT by capturing most of the missing correlations generated by the iron $d$-electrons: the union of DFT and the Gutzwiller approximation (DFT+GA) at finite temperature. Combining the electronic free energies obtained from charge-self-consistent DFT+GA with quasi-harmonic phonon contributions, we obtain the equations of state for both the hcp and fcc phases of iron in substantially better agreement with experiments. Electronic correlations also stabilize fcc iron relative to hcp iron and noticeably improve the predicted fcc-hcp transition pressure compared with DFT calculations including phonon contributions, while quantitative differences remain in the temperature dependence of the phase boundary. These results reinforce the importance of strong electronic correlation effects at planetary interior conditions and establish DFT+GA as a useful computational approach for investigating these systems.\n    "
+    }
+}
