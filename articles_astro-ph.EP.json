@@ -1,1 +1,479 @@
-{}
+{
+    "2612.45667": {
+        "title": "Methane Dissociation Facilitates Magnetic Field Generation in Ice Giants",
+        "authors": [
+            "G. Tabak",
+            "T.-A. Suer",
+            "J. R. Rygg",
+            "M. Millot",
+            "T. R. Boehly",
+            "P. M. Celliers",
+            "N. Dasenbrock-Gammon",
+            "J. H. Eggert",
+            "S. Hamel",
+            "R. Jeanloz",
+            "Y.-J. Kim",
+            "K. Miyanishi",
+            "D. Murayama",
+            "T. Ogawa",
+            "N. Ozaki",
+            "T. Sano",
+            "E. G. Blackman",
+            "G. W. Collins"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.45667v1/PT_Nov2026_twoplanets_rev2.png",
+                "caption": "Figure 1: Temperature-pressure (T vs. P) diagram for methane. The present data are shown in circles, color-coded to the initial density. Prior gas gun data at lower temperatures [71] are plotted with diamonds. The Hugoniot curves were constructed for the initial densities 0.42 and 0.56 g/cm3 based on the quantum corrections to the equation of state (EOS) model of Sherman, et al. [77] (dashed). The insulator-to-conductor transition, as constrained by the reflectivity measurements, is shown by the color plot and several representative contours based on the global model described in Methods. While conductivity gradually rises with increasing pressure or increasing density as in other warm dense fluids [52, 12, 8], as temperature increases along an isobar the density decreases, and these competing effects result in the observed shapes of the conductivity contours. Based on these results, methane dissociates into a conducting fluid deep inside giant planets \u2013 two end-member internal profiles for Uranus, U1 and the thermal boundary layer (TBL) (U15-III) model, are shown [66])."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45667v1/cond-R-combined_Nov2026_nomix_rev2.png",
+                "caption": "Figure 2: (a): The reflectivity of shocked methane (circles) rapidly rises and saturates between 4,000-10,000 K, revealing the insulator-to-conductor transition. The curves of Hugoniot reflectivity vs. temperature (for initial densities 0.42 and 0.56 g/cm3) are based on the thermally activated global model described in the text.\n(b) DC Conductivity of shock-compressed methane as inferred from the global model (solid curves) and individual Drude models, both fit to the measured reflectivity. The dotted curves show the DC conductivity of pure H2 at the pressure-temperature conditions of the corresponding methane Hugoniot. At the lowest temperatures studied, CH4 is less conducting than pure hydrogen, consistent with a gradual dissociation process where some of the hydrogen is trapped in polymeric states."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45667v1/U1_TBL_Pi_sigma2.png",
+                "caption": "Figure 3: Interior structure and electrical conductivity along cold (U1) and hot ($T$BL) Uranus profiles.\na,b, Slices through U1 (a; and the thermal boundary layer (TBL) model U15-III (b; Nettelmann et al. 2016), to scale in fractional planetary radius $R_{p}$.\nIn U1, CH4 dissociation in a fluid shell above superionic ice (lilac) and can drive a thin-shell dynamo within the blue shaded region.\nIn TBL, a $\\sim$4,700\u00a0K jump across the boundary layer (tan, $\\sim$0.78\u00a0$R_{p}$) leaves a fully fluid, dissociated H2O\u2013NH3\u2013CH4 interior; brackets mark the dominant conductor.\nc,d,\u00a0Electrical conductivity of CH4 (this study, solid), NH3 (dashed)[36] and H2O (dotted) [58] along U1 (c) and TBL (d); shading matches a,b, grey bands with diamonds mark superionic solids, and grey axes give T (top) and $P$ (bottom).\nCH4 conductivity dominates the U1 shell below $\\sim$0.66\u00a0$R_{p}$ ($\\sim$$5\\times 10^{5}$\u00a0S\u00a0m-1); in TBL, NH3 dominates below the boundary layer ($>10^{5}$\u00a0S\u00a0m-1) until CH4 overtakes it below $\\sim$0.59\u00a0$R_{p}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45667v1/Uranus_Rm_4panel2.png",
+                "caption": "Figure 4: Magnetic Reynolds number $Rm(r)=v_{\\mathrm{conv}}\\min(L,L_{\\sigma})\\sigma\\mu_{0}$\n(fluid $v_{\\mathrm{conv}}=8$ x $$1$0^{-3}~\\mathrm{m\\,s^{-1}}$) along the U1 and TBL profiles. (a-b): the three ices separately\u2014CH4 (blue),\nNH3 (red), H2O (green); bands span the length scales $L=0.1\\,R_{p}$\nand $L_{\\sigma}=|\\mathrm{d}\\ln\\sigma/\\mathrm{d}r|^{-1}$. (c-d): the\nmixed-ice conductivity for solar (purple) and methane-rich (orange)\ncompositions, over pure CH4 (dashed). Solar ice mix from Bethkenhagen et al., (2017) based on Asplund et al., (2009) is CH4 0.31; NH3 0.08; H2O 0.61 and methane-rich end-member based on\nMalamud 2024 is CH4 0.60; H2O 0.40. Background shading marks the\ndynamo regime ($Rm<1$ diffusive, 1\u2013$100$ transitional, $>100$\nvigorous); shaded lines mark regions with superionic solids, which host no dynamo regardless of $Rm$ (ammonia forms a superionic\nshell in U1, with fluid above and below). The dotted lines enclosing light blue shading demark regions where methane could be generating a dynamo.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45667v1/ch4_dac_diagram_with_sop_24_May_TNR.png",
+                "caption": "Figure 5: (a): Diamond-anvil cell target assembly. The drive lasers hit the outer side of the diamond anvil on the left, driving a shock wave through the diamond anvil, quartz plate, and sample chamber, while the optical diagnostics probe the experiment through the transparent anvil on the right.\n(b): VISAR and SOP streak camera images for Omega 60 shot 64356, and the resulting lineouts of shock velocity, VISAR fringe amplitude (used to determine the reflectivity) and self-emission. The VISAR image is acquired across the spatial extent of the quartz as shown by the dashed rectangle. The self-emission is similarly collected over the spatial extent of the target and imaged onto the slit of a second streak camera as a function of time, showing the evolution of temperature at the shock front as the shock passes through the target."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45667v1/sample_data_combined.png",
+                "caption": "Figure 5: (a): Diamond-anvil cell target assembly. The drive lasers hit the outer side of the diamond anvil on the left, driving a shock wave through the diamond anvil, quartz plate, and sample chamber, while the optical diagnostics probe the experiment through the transparent anvil on the right.\n(b): VISAR and SOP streak camera images for Omega 60 shot 64356, and the resulting lineouts of shock velocity, VISAR fringe amplitude (used to determine the reflectivity) and self-emission. The VISAR image is acquired across the spatial extent of the quartz as shown by the dashed rectangle. The self-emission is similarly collected over the spatial extent of the target and imaged onto the slit of a second streak camera as a function of time, showing the evolution of temperature at the shock front as the shock passes through the target."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45667v1/R_T_Nov2026_withmix_rev.png",
+                "caption": "Figure 6: The reflectivity of shocked methane (circles, color-coded to initial density as in Fig. 2) to shock data on water-ethanol mixtures (dashed) and the water-ethanol-ammonia synthetic planetary mixture (SPM) (solid) [32], which experience the metallization transition at higher temperatures, indicating that methane is the dominating conducting species inside planets. Reflectivity calculations on shocked ammonia [36] and measurements on shocked water [58] support this conclusion."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45667v1/pure_H2_R_model_Jun2026.png",
+                "caption": "Figure 7: Pure hydrogen shock reflectivity data (points) [52, 8] and the global conductivity model developed in this work, evaluated along two representative Hugoniot curves. The Hugoniot curves were computed based on the hydrogen EOS of Chabrier, et al. [14]."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45667v1/nh3_fit.png",
+                "caption": "Figure 8: Ammonia DFT conductivity calculations of Refs. [72, 36], and the thermally activated fit described in the text."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45667v1/nh3_fit_closeup.png",
+                "caption": "Figure 8: Ammonia DFT conductivity calculations of Refs. [72, 36], and the thermally activated fit described in the text."
+            }
+        ],
+        "abstract": "The multipolar magnetic fields of Uranus and Neptune are thought to be generated within a thin convecting shell of electrically conducting fluid, yet the identity of the conductor remains unresolved. Conductivity has been attributed largely to ionic transport in water and ammonia. Yet at ice-giant interior conditions, most conductive phases are superionic solids, whereas dynamo action requires bulk fluid motion. Methane is expected to be a major component of ice-giant interiors; here we report optical reflectivity and temperature measurements of shock-compressed methane spanning the pressure-temperature conditions of the ice-giant interiors, from which we derive its electrical conductivity. We observe an insulator-to-conductor transition at 70-150 GPa and 4,000-10,000 K, with the conductivity rising to metallic-like levels of several ~1e5 S/m - higher than that of the superionic ices, and carried by a fluid. This conductivity arises because methane dissociates, and electrons from the liberated hydrogen conduct. These results establish hydrocarbon dissociation as a dynamo-viable source of high electrical conductivity in ice giants, consistent with phase-separation models, and identify the conductivity of methane and other hydrocarbons as a key input for interior and dynamo models.\n    "
+    },
+    "2612.45760": {
+        "title": "Constraining dust composition through resolved polarized, scattering phase functions of debris disks using irregularly shaped grains: a glitterin application of HR 4796A",
+        "authors": [
+            "Zhe-Yu Daniel Lin",
+            "Alycia J. Weinberger",
+            "Jay K. Kueny",
+            "Gorden Videen"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.45760v1/Z11_N12_ang.svg",
+                "caption": "Figure $1$: \nThe angular dependence of the phase function and polarization fraction across sizes and refractive index. Top row: $Z_{11}$ nor$m$alized at $\\theta=90^{\\circ}$ (or simply $Z_{11}^{*}$ in the main text). Bottom row: the polarization $N_{12}\\equiv-Z_{12}/Z_{11}$. Each column corresponds to different $x_{\\text{enc}}$. Each panel compares the results for different refractive index m, including $1.5+0.01i$ (green), $1.5+i$ (orange), and $$$3+i$$$ (blue).\nWhen $x_{\\text{enc}}=0.1$ or 1, neither $Z_{11}^{*}$ (panels a and b) nor $N_{12}$ (panels e and f) depend on the composition much. When $x_{\\text{enc}}=10$, the $Z_{11}^{*}$ for $m=1.5+0.01i$ is clearly more forward scattering in the $30^{\\circ}$ to $150^{\\circ}$ range with a steep backscattering increase in $\\theta>160^{\\circ}$ (panel c). In contrast, $Z_{11}^{*}$ of the $$m=1.5+i$$ and 3+i cases in the $\\theta>90^{\\circ}$ region appears flatter. The $N_{12}$ is also clearly different, where the peaks of the more absorptive cases shift towards $\\theta<90^{\\circ}$, while the peak of $m=1.5+0.01i$ case shift towards $\\theta>90^{\\circ}$ (panel g). When $x_{\\text{enc}}=35$, $Z_{11}^{*}$ of $m=1.5+0.01i$ maintains its forward-scattering profile, while the other two show a minimum at $\\theta\\sim 70^{\\circ}$ with a slow, rising slope for $\\theta>70^{\\circ}$ (panel d). For $N_{12}$ with $x_{\\text{enc}}=35$, the location of the peak for $m=1.5+0.01i$ remains in the backscattering half, like $x_{\\text{enc}}=10$, while the peak magnitude is even more subdued. The peaks for m=1.5+i and 3+i also remain in the forward-scattering half, while the magnitudes increase to $\\sim 0.75$ (panel h).\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45760v1/xenc_zeta.svg",
+                "caption": "Figure 2: \nThe phase function and $$m$$aximum polarization fraction depends on $x_{\\text{enc}}$ differently for different m.\nPanel a: $Z_{11}$ at $\\theta=90^{\\circ}$ as a function of $x_{\\text{enc}}$ for different m matching Fig.\u00a01. The value is normalized by $\\pi r_{\\text{pja}}^{2}$ for easier visualization and the units are in ster-1.\nPanel b: The slope of the phase function $q_{11}$ (Eq.\u00a09). Panel c: The maximum of $N_{12}$ along $\\theta$ denoted as $q_{12}$ (Eq.\u00a010).\nFor all panels, $x_{\\text{enc}}$ beyond the limit of the original training data is shown in dashed lines to assess reliability of extrapolation.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45760v1/figures/nk_zeta.png",
+                "caption": "Figure 3: \nA broad exploratio$$$$n$$$$ in n and $$$$k$$$$ showing different phase functions and polarization fraction in specific regimes.\nTop panels: the values of $q_{11}$ that characterize the slope of $Z_{11}$ near side scattering (Eq.\u00a09), as a function of n and k. The contour marks where $q_{11}=0$.\nBottom panels: the values of $q_{12}$ that are the peak of $N_{12}$ (Eq.\u00a010), as a function of n and k. The contour is where $q_{12}=0.5$. The columns from the left to right correspond to different grain sizes, $x_{\\text{enc}}=10$, 20, and 40.\nIn each panel, we show the representative n and k for silicates, carbon, and iron at 1\u00a0$\\mu$m. Water ice has $k\\sim 2\\times 10^{-6}$, which is beyond this plot and is thus represented by an upper limit.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45760v1/Z11_m.svg",
+                "caption": "Figure 4: \nThe phase function acts as a size filter with the largest grains do$m$inating the forward scattering, intermediate-size grains dominating side scattering, and the smallest grains contributing little for a standard power-law size distribution.\nPanels a, b, and c show $Z_{11}$ at various $\\theta$ as a function of $x_{\\text{enc}}$ assuming $\\lambda=1$\u00a0$\\mu$m. Each panel adopts a different m. $Z_{11}$ scales with grain size differently at different $\\theta$.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45760v1/S11_avg.svg",
+                "caption": "Figure 5: The effects of a size distribution on the phase functions observed. Top panels: The black curves represent $Z_{11}$ integrated over a size distribution with a minimum and maximum $x_{\\text{enc}}=0.1$ and 100, respectively. The colored curves represent individual $Z_{11}n(r)rd\\ln r$ at various $x_{\\text{enc}}$ with $d\\ln r=0.07$. The units are in cm-2 ster-1 by adopting $\\lambda=1$\u00a0$\\mu$m, $n_{c}=10^{9}$\u00a0cm-4, and $r_{c}=10$\u00a0$\\mu$m. The columns differ in composition.\nBottom panels: The $S_{11}$ as a function of $x_{\\text{enc}}$ at various $\\theta$. Each profile is normalized by its own peak, which shows the range in $x_{\\text{enc}}$ that contributes most to the scattered light at a given $\\theta$. The dashed lines mark where the $x_{\\text{enc}}$ is greater than the original training data of glitterin.\nThe colored vertical lines corresponds to the expected peak contributing grain size estimated from Eq.\u00a015 based on Fraunhofer diffraction and are the same for each panel.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45760v1/xmin_Z11_N12.svg",
+                "caption": "Figure 6: \nRemoving small grains impacts both the phase function and polarization fraction.\nTop panels: The scattering cross-section integrated over the size distribution $\\int Z_{11}n_{d}(r)dr$ in units of cm2 ster-1, as a function of scattering angle. Each differs by the minimum grain size parameterized by $x_{\\text{min}}$ shown in the legend.\nBottom panels: The resulting polarization fraction after incorporating a size distribution.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45760v1/figures/post_corner.png",
+                "caption": "Figure 7: \nThe posterior probability distribution from emcee. The best-fit complex refractive index is $n=2.2^{+0.2}_{-0.2}$ and $k=3.30^{+0.06}_{-0.07}$. The best-fit minimum grain size is $r_{\\text{min}}=9.1^{+0.5}_{-0.5}$\u00a0$\\mu$m defined by $r_{\\text{enc}}$. For reference, $r_{\\text{vol}}=5.6^{+0.3}_{-0.3}$\u00a0$\\mu$m and $r_{\\text{pja}}=7.1^{+0.4}_{-0.4}$\u00a0$\\mu$m for the best-fit $r_{\\text{min}}$.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45760v1/comparison.svg",
+                "caption": "Figure 8: \nObservations compared to the best-fit model angular profiles showing a remarkable match. Panels a, b, and c: the phase functions $Z_{11}^{*}$ at $i^{\\prime}$-band, $z^{\\prime}$-band, and $K_{1}$-band, respectively. Panel d: the polarization at $K_{1}$-band. The black line and shaded gray regions are the data and their $1\\sigma$ uncertainties. The green lines are the corresponding models extended to show the full $\\theta$ range.\nThe overall $\\chi^{2}_{u}=1.3$.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45760v1/figures/nk_2d.png",
+                "caption": "Figure 9: \nThe 2D distributio$$n$$ of the reduced chi-squared $\\chi^{2}_{u}$ for each dataset by varying n and $k$, while fixing $r_{\\text{min}}=9.1$\u00a0$\\mu$m. Panels a through d compare the models against measured phase functions at $\\lambda=762$\u00a0nm, $\\lambda=909$\u00a0nm, $\\lambda=2.05$\u00a0$\\mu$m, and polarization at $\\lambda=2.05$\u00a0$\\mu$m, respectively. All datasets show a minimum that is narrow in $k\\sim 3$, but wide in n.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45760v1/mc_mixing_dy.png",
+                "caption": "Figure 10: \nThe corner plot showing the distribution of accepted volume fractions (in units of percent) following the Bruggeman mixing rule solved for each composition. The diagonal shows the marginalized distribution and the titles show its median, while the range shows the minimum and maximum values accepted. "
+            }
+        ],
+        "abstract": "The dust scattering phase function and its polarization of the debris disk around HR~4796A have been difficult to explain using spherical grains. We utilize glitterin, which is a neural network trained on scattering of irregularly shaped grains and systematically analyze the effects of the complex refractive index (n+ik) and size distribution. We model the phase functions Z11* at i'-band (lambda=762 nm) and z'-band (lambda=909 nm) observed with the Magellan extreme adaptive optics instrument (MagAO-X). We also incorporate the phase function at K1-band (2.05 um) and its linear polarization fraction N12 observed with the Gemini Planet Imager (GPI). We find that material with k~3 can simultaneously explain the peculiar shape of Z11* and the large, 50%, forwardly peaked N12. The results favor iron with a comparable k at lambda=1 um and we assess that radiation pressure is unable to remove the small iron particles due to its larger specific weight. We find that iron is capable of reproducing the red slope seen in scattered light. However, iron is inefficient in emission and requires a separate dust population to simultaneously explain the scattered light and emission at millimeter wavelengths. The frequently observed \"universal phase function\" of dust scattering likely originates from the abundance of small grains and material of small k, like water ice and silicates, in debris disks around late-type stars or other astrophysical environments.\n    "
+    },
+    "2612.45960": {
+        "title": "One companion too many? Reassessing Albireo Ad and the radial-velocity-inferred mass of Ac",
+        "authors": [
+            "Byeong-Cheol Lee",
+            "Myeong-Gu Park",
+            "Artie P. Hatzes",
+            "Huan-Yu Teng",
+            "Shenghong Gu",
+            "Yeon-Ho Choi",
+            "Beomdu Lim",
+            "Gazinur Galazutdinov",
+            "Jae-Rim Koo",
+            "Tae-Yang Bang",
+            "Hyeong-Ill Oh",
+            "Sang-Hee Kim",
+            "David Mkrtichian",
+            "Gennady Valyavin"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.45960v1/f1.svg",
+                "caption": "Figure 1: Top: RV variations of the standard star $\\tau$ Ceti ($\\sigma=7.5\\penalty\\ \\mathrm{m\\,s^{-1}}$). Middle: Albireo Aa RVs from BOES (red) and NRES (blue), with the fitted long-period model (solid curve). Bottom: Post-fit residuals ($\\mathrm{rms}=33.7\\penalty\\ \\mathrm{m\\,s^{-1}}$)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45960v1/f2.svg",
+                "caption": "Figure 2: Albireo Aa RVs over 1981\u20132026. Top: CORAVEL, BOES, NRES, and TIGRE/HEROS measurements with the fitted long-period model (solid curve; residual scatter $174.7\\penalty\\ \\mathrm{m\\,s^{-1}}$). Middle: Residual GLS periodogram, with the reported 371-day period (vertical red line) and 1% FAP threshold (horizontal line). No peak near 371 d exceeds this threshold. Bottom: Empirically detrended CORAVEL, BOES, and NRES RVs folded at $P=371.2$ d, compared with the HEROS data and reference model (solid curve) using its phase convention. The colors and symbols match those in the top panel. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45960v1/f3.svg",
+                "caption": "Figure 3: \nGLS periodograms of spectroscopic activity diagnostics for Albireo Aa. Panel (a): Mean GLS power for BVC (solid curve) and BVS (dashed curve) from three absorption lines near 6065, 6142, and 6162\u2009\u00c5. Panels (b) and (c): Periodograms of EW (solid curves) and line-depth (dashed curves) variations for Na\u2009I D1 and H$\\alpha$, respectively. The horizontal dotted lines indicate the adopted 1% FAP thresholds and the vertical red line marks the reported 371-day RV period.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45960v1/f4.png",
+                "caption": "Figure C.1: \nGLS periodograms and combined RV measurements of Albireo Aa spanning 1898\u20132026.\nThe upper panel shows the GLS periodograms before (red) and after (blue) subtraction of the long-period model; the peak near $44\\,495$ d ($\\approx 122$ yr) is removed, and no residual peak near 371 d exceeds the 1% FAP threshold.\nThe black curve denotes the spectral window.\nThe middle panel shows the BOES, NRES, Lick, TIGRE/HEROS, CORAVEL, and LARC measurements after removal of the fitted velocity offsets, together with the best-fitting long-period model ($P\\approx 121$ yr).\nThe bottom panel shows the post-fit residuals, with an rms scatter of $392.6\\penalty\\ \\mathrm{m\\,s^{-1}}$."
+            }
+        ],
+        "abstract": "Albireo Ad has been proposed as the origin of a 371-day radial velocity (RV) signal with a semi-amplitude of 341 m s$^{-1}$ in Albireo Aa. We reassessed this signal using independent observations from the Bohyunsan Observatory Echelle Spectrograph and the Network of Robotic Echelle Spectrographs spanning 2003--2026. After subtraction of the Aa--Ac orbital contribution, no significant periodicity is recovered near 371 d, and the residual rms is 33.7 m s$^{-1}$. Line-bisector, Na I D$_1$, and H$\\alpha$ diagnostics show no corresponding periodicity. These results cast serious doubt on the persistence of the reported Keplerian signal. Combining our observations with historical RVs spanning 1898--2026 yields $P=121.20^{+3.59}_{-3.44}$ yr, $K_{\\mathrm{Aa}}=2.080^{+0.286}_{-0.279}$ km s$^{-1}$, and $e=0.203^{+0.043}_{-0.042}$. The semi-amplitude is approximately 29 percent smaller than the published joint RV--astrometric value. For fixed values of $M_{\\mathrm{Aa}}=5.2$ $M_\\odot$ and $i=156.15^\\circ$, the RV mass function gives a conditional estimate of $M_{\\mathrm{Ac}}=3.55^{+0.76}_{-0.67}$ $M_\\odot$. This value is closer to the evolutionary estimate of 2.7 $M_\\odot$ than to the earlier dynamical value of 5.23 $M_\\odot$. The conditional estimate reduces the RV-inferred mass excess under the adopted assumptions. The astrometric evidence for an additional unseen companion to Ac must be reassessed through a new joint RV--astrometric analysis.\n    "
+    },
+    "2612.46212": {
+        "title": "A pair of inflated super-Earths librating near the 5:4 mean motion resonance in the TOI-4647 system",
+        "authors": [
+            "Jiaei Tian",
+            "Jiajun Zhu",
+            "Su Wang",
+            "Mu-Tian Wang",
+            "Yao Dong",
+            "Gang Bao",
+            "Douglas N. C. Lin",
+            "Jianghui Ji"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46212v1/lightcurve.png",
+                "caption": "Figure 1: Lightcurve fit for TOI-4647.01 (left panels) and TOI-4647.02 (right panels).\nThe top panels show the detrended light curves for each individual transit event.\nThe middle panels show the best-fit transit model overlaid on the detrended light curves.\nThe bottom panels show the residuals after subtracting the best-fit transit model."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46212v1/ttv_fit.png",
+                "caption": "Figure 2: The overplot of best fit model (the highest opacity curve) and 1000 samples (the lower opacity curve) from TTV fitting posterior distribution.\nData points marked with black error bars represent observed data and curve represent fitting model."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46212v1/res_arg.png",
+                "caption": "Figure 3: The dynamical state of posterior solution with different mass priors.\n(a) The posterior solutions of TOI-4647 for the logarithmic Gaussian (green) and uniform (purple) mass priors, which overlap, together with Kepler-1705 and the 3:2 pair K2-19 b\u2013c, which is mapped with the coefficients of its own resonance; each is labelled in the panel.\nThe resonance regime is shown in grey.\nThe stable equilibrium points 1 and 2 are denoted by the black solid and dot-dashed lines, respectively, while the unstable equilibrium point 3 is indicated by the black dashed line.\nThe red solid curve represents the separatrix of the resonance.\n(b) The evolution of $\\phi_{b}$ and $\\phi_{c}$ in a typical posterior solution evolution during 10Myr.\n(c) The integrated orbit of typical posterior solution of TOI-4647 on the action-angle phase space at $\\delta$ = -0.79 during 10Myr.\nThe black solid lines represent the contours of the Hamiltonian (Equation 9), corresponding to the dynamical trajectories in the phase space.\nThe red plus signs denote the stable equilibrium points of the Hamiltonian.\n(d) The resonance arguments $\\psi=5\\lambda_{c}-4\\lambda_{b}-\\hat{\\varpi}$ evolution of 100 random samples from TTV MCMC fitting posterior distribution during 10Myr.\nThe shaded regions indicate the 68% and 95% credible intervals of the posterior samples.\n(e) The arguments $\\Delta\\varpi=\\varpi_{c}-\\varpi_{b}$ evolution, as in (d).\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46212v1/migration.png",
+                "caption": "Figure 4: The evolution of planets in TOI-4647 system.\nThe left column shows the evolution of the system during the orbital migration process, and the middle column shows the evolution after the dissipation of the protoplanetary disk with tidal damping, integrated for 400 Myr.\nThe right column shows the continuation from the end state of tidal damping, with the same tides still included, after an outer $10\\,M_{\\oplus}$ companion at 48 d is added; the grey band marks the first 50 kyr, during which the companion\u2019s mass is raised.\nThe top panels show the period ratio $P_{c}/P_{b}$; the inset zooms in on the short intervals during which the pair is temporarily trapped near the 2:1 (dashed line) and 4:3 (dotted line) commensurabilities.\nThe blue and dark orange curves represent the inner and outer planets, respectively.\nThe bottom three panels show the classical resonant angles $\\phi_{b}$ and $\\phi_{c}$ (Equation\u00a0(6)) and the composite angle $\\psi$ (Equation\u00a0(7)), with $\\phi_{b}$ wrapped about $0^{\\circ}$ and $\\phi_{c}$ and $\\psi$ about $180^{\\circ}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46212v1/mass_radii.png",
+                "caption": "Figure 5: Mass-radius diagram for planets selected from the NASA Exoplanet Archive with mass and radius precisions better than 50%.\nTOI-4647 b and c are represented by green circles.\nFor comparison, other systems with planets in or near 5:4 MMRs are plotted: Kepler-11 b and c (light blue circles), Kepler-307 c (purple circle), and Kepler-37 d (light orange circle).\nNote that for Kepler-37 d, only a upper mass limit is available.\nThe graph was created using the open-source code mr-plotter.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46212v1/SDE.png",
+                "caption": "Figure S1: The signal detection efficiency power diagram of TLS with detrended PDCSAP light curve of TOI-4647.\n$Upper$ is TOI-4647.01 (b). $Bottom$ is TOI-4647.02 (c)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46212v1/Detrended_lightcurve.png",
+                "caption": "Figure S2: The detrended PDCSAP light curve of TOI-4647, with the predicted transit windows (highlighted) for TOI-4647.01 (blue) and TOI-4647.02 (dark orange).\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46212v1/GP_Correlation_coefficient.png",
+                "caption": "Figure S3: (a) The distribution of the Monte $C$arlo simulation for correlation coefficient C.\n(b) The correlation coefficient distribution of data points generated randomly using Gaussian noise corresponding the uncertainty.\n(c) Correlation coefficient distribution after randomly removing two data points.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46212v1/upper_mass.png",
+                "caption": "Figure S4: The upper planetary mass limit for system stability.\n$Left$ is the rough grid detection of unstable mass with unit of $1.0M_{\\oplus}$.\n$Right$ is the dense grid detection of unstable mass with unit of $0.01M_{\\oplus}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46212v1/resonance_distribution.png",
+                "caption": "Figure S5: Distribution of confirmed planetary period ratios (only neighboring pairs are included).\n"
+            }
+        ],
+        "abstract": "We report the discovery of two super-Earths orbiting the Sun-like star TOI-4647 (TIC 303204165), which form the first planet pair near the 5:4 mean motion resonance (MMR) identified by the Transiting Exoplanet Survey Satellite (TESS). The orbital periods of two super-Earths are 8.83 and 11.07 days, respectively. Multi-sector photometry from TESS reveals significant and robustly anti-correlated transit timing variations (TTVs), providing strong evidence of mutual gravitational perturbations and enabling dynamical mass measurements of $M_b = 2.53^{+0.56}_{-0.52}\\,M_{\\oplus}$ and $M_c = 3.97^{+0.92}_{-0.85}\\,M_{\\oplus}$. Dynamical modeling further indicates small but significant non-zero free eccentricities of two super-Earths. Although the conventional resonant angles derived from the first fundamental model exhibit circulation, a composite resonant angle associated with the second fundamental model of MMR librates robustly about an off-origin center. Given the relative youth of the system ($\\sim400$ Myr), the remarkably low bulk densities of both planets suggest primordial hydrogen-dominated envelopes. These properties favor a formation scenario in which two planets formed beyond the snow line and subsequently migrated inward to their current positions. TOI-4647 therefore provides a rare opportunity to probe the dynamical evolution of compact planetary systems near MMR configuration and to shed light on their migration and atmospheric evolution history.\n    "
+    },
+    "2612.46671": {
+        "title": "Prospects for Planet Mass Function from the 2016-2019 KMTNet Sample",
+        "authors": [
+            "Andrew Gould"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46671v1/muk.svg",
+                "caption": "Figure 1: Left Panel: Expected lens-source contrast ratio (in $\\Delta K_{0}$\nmagnitudes) versus lens-source relative proper motion, $\\mu_{\\rm rel}$,\nfor the complete sample of prime (circles) and subprime (stars) 2016\u20132019\nKMTNet AnomalyFinder planets. Measured (red), Bayesian (blue), and\nlower-limit (cyan) $\\mu_{\\rm rel}$ are indicated by color. Right Panel:\n$\\Delta K_{0}$ versus angular separation expected in 2030. The\ndetection \u201cenvelope\u201d (derived by Ryu et al. 57) is delineated\nfor 2030 observation from Keck (black) and EELT\n(magenta). Giant-star sources are superposed by crosses, including green\nfor lower-branch giants and black for others."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46671v1/cmd.svg",
+                "caption": "Figure 2: Color-magnitude diagram for all planetary events shown\nin Figure\u00a01. Point types are the same as that figure,\nbut the color scheme is different: $\\log $$q$$<-3$ (red) and\n$\\log q>-3$ (blue). In the Subprime fields (stars), there are 2.5 times\nmore high-q planets (blue) than low-q planets (red).\n"
+            }
+        ],
+        "abstract": "I systematically evaluate the prospects for measuring the microlensing planet mass function by obtaining host masses for the great majority of the 88 planets in the 2016--2019 KMTNet AnomalyFinder sample with dwarf and sub-giant source stars, using the Batista et al. (2015) method of separately imaging the host and source in late-time adaptive optics (AO) observations. Because the planet/host mass ratios are generally well-determined for this sample, the host-mass measurements directly yield the planet masses. I show that only $\\sim 7$ of these 88 planets will be very difficult or impossible to measure on reasonable timescales. Of the remaining 81, 70 can be measured with Keck, leaving only 11 that will require observations with the European Extremely Large Telescope (EELT), with expected first light circa 2030.\n    "
+    },
+    "2612.45864": {
+        "title": "Periodically modulated thermal convection associated with Stokes layer instability",
+        "authors": [
+            "K. Hori"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.45864v1/timeseries_C1a_s6-9_paper.png",
+                "caption": "Figure 1: Baseline thermal convection\nfor $Ra=10^{8},Pr=7.1$, $\\Gamma=3$, and $a_{\\textrm{\\scriptsize b}}=0$. From top to bottom, time-evolution of the global Nusselt number $Nu$, bottom Nusselt number ${Nu}_{\\textrm{\\scriptsize b}}$, kinetic energy, velocity $u_{\\textrm{\\scriptsize b}}$ imposed at the bottom plate,\nand a spatial pattern of velocity (arrows) and temperature (colours) fields in a snapshot.\nIn the two top panels temporally mean values are indicated by the horizontal dashed lines.\n "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45864v1/RB_0078.png",
+                "caption": "Figure 1: Baseline thermal convection\nfor $Ra=10^{8},Pr=7.1$, $\\Gamma=3$, and $a_{\\textrm{\\scriptsize b}}=0$. From top to bottom, time-evolution of the global Nusselt number $Nu$, bottom Nusselt number ${Nu}_{\\textrm{\\scriptsize b}}$, kinetic energy, velocity $u_{\\textrm{\\scriptsize b}}$ imposed at the bottom plate,\nand a spatial pattern of velocity (arrows) and temperature (colours) fields in a snapshot.\nIn the two top panels temporally mean values are indicated by the horizontal dashed lines.\n "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45864v1/timeseries_CC2a_CFr-2a_s10-15_paper.png",
+                "caption": "Figure 2: Similarly to Fig.\u00a01 but for periodically modulated convection for $a_{\\textrm{\\scriptsize b}}=1$ and $\\omega_{\\textrm{\\scriptsize b}}=10^{-2}$, i.e. $Re_{\\textrm{\\scriptsize S}}/Wo=866$.  "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45864v1/RBforced_0066.png",
+                "caption": "Figure 2: Similarly to Fig.\u00a01 but for periodically modulated convection for $a_{\\textrm{\\scriptsize b}}=1$ and $\\omega_{\\textrm{\\scriptsize b}}=10^{-2}$, i.e. $Re_{\\textrm{\\scriptsize S}}/Wo=866$.  "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45864v1/conv_profiles_BLs.png",
+                "caption": "Figure 3: Forcing angular frequency $\\omega_{\\textrm{\\scriptsize b}}$ versus (a) three diagnostic definitions of Nusselt numbers and\n(b) boundary layer thicknesses. For $a_{\\textrm{\\scriptsize b}}=1$, $Ra=10^{8}$, and $Pr=7.1$, i.e. $Re_{\\textrm{\\scriptsize S}}=3753$.\n "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45864v1/conv_modulated_amp1_Pr7_high.png",
+                "caption": "Figure 4: Normalised Nusselt number ${Nu}_{\\textrm{\\scriptsize b}}/{Nu}_{0}$ for $a_{\\textrm{\\scriptsize b}}=1$.\nAs a function of (a) forcing frequency $\\omega_{\\textrm{\\scriptsize b}}$ and\n(b) $Wo/Ra^{1/3}$, for $Pr=7.1$ and varying $Ra$.\nDifferent symbols, curves, and colours represent cases for different $Ra$ values.\nBlack filled symbols in panel\u00a0a indicate Liu et\u00a0al. [1]\u2019s LBM data for comparison.\n "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45864v1/conv_liu_revised3.png",
+                "caption": "Figure 5: Normalised Nusselt number ${Nu}_{\\textrm{\\scriptsize b}}/{Nu}_{0}$ for $\\omega_{\\textrm{\\scriptsize b}}=1$.\n(a) As a function of forcing amplitude $a_{\\textrm{\\scriptsize b}}$\nfor $Ra=10^{8}$, $Pr=7.1$, i.e. $Wo=43$, and $\\Gamma=3$ (table\u00a0II of Liu et\u00a0al. [1]).\nBlack asterisks represent our spectral simulation data.\nVertical blue lines indicate values $Re_{\\Delta}(\\omega_{\\textrm{\\scriptsize b}}/2)^{1/2}(Pr/Ra)^{1/4}$ for Stoke layer transitions: see the legend for the meanings.\n(b) As a function of $Re_{\\textrm{\\scriptsize S}}/Wo$ in logarithmic scales, where all available data for varying $Ra$, $Pr$, and $\\Gamma$ (including table\u00a01 of Liu et\u00a0al. [23]) are plotted: see the legend for the meaning of the symbols.\nThe blue vertical dashed lines indicated the threshold $Re_{\\Delta,\\textrm{\\scriptsize C}}$ for the purely hydrodynamic instability of the Stoke layer [2, 33].\n "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45864v1/conv_liu_revised99.png",
+                "caption": "Figure 5: Normalised Nusselt number ${Nu}_{\\textrm{\\scriptsize b}}/{Nu}_{0}$ for $\\omega_{\\textrm{\\scriptsize b}}=1$.\n(a) As a function of forcing amplitude $a_{\\textrm{\\scriptsize b}}$\nfor $Ra=10^{8}$, $Pr=7.1$, i.e. $Wo=43$, and $\\Gamma=3$ (table\u00a0II of Liu et\u00a0al. [1]).\nBlack asterisks represent our spectral simulation data.\nVertical blue lines indicate values $Re_{\\Delta}(\\omega_{\\textrm{\\scriptsize b}}/2)^{1/2}(Pr/Ra)^{1/4}$ for Stoke layer transitions: see the legend for the meanings.\n(b) As a function of $Re_{\\textrm{\\scriptsize S}}/Wo$ in logarithmic scales, where all available data for varying $Ra$, $Pr$, and $\\Gamma$ (including table\u00a01 of Liu et\u00a0al. [23]) are plotted: see the legend for the meaning of the symbols.\nThe blue vertical dashed lines indicated the threshold $Re_{\\Delta,\\textrm{\\scriptsize C}}$ for the purely hydrodynamic instability of the Stoke layer [2, 33].\n "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45864v1/conv_liu_revised.png",
+                "caption": "Figure 6: Dimensionless critical amplitude $a_{\\textrm{\\scriptsize c}}$ for $\\omega_{\\textrm{\\scriptsize b}}=1$. As a function of (a) $Ra$, for $Pr=7.1$ and $\\Gamma=3$ [cf. Figure\u00a08b in Liu et\u00a0al. [1]], and (b) $Pr$ for $Ra=10^{8}$ and $\\Gamma=2$ [23].\nBlue dashed lines in both panels shows the prediction (eq.\u00a010) by the Stokes layer instability criterion.\nFor comparison, the black solid line in panel\u00a0a indicates a scaling law proposed by the previous study,\nwhere the prefactor is tentatively set to 433.5 here for visualisation without physical justification.\n "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45864v1/conv_liu_revised2.png",
+                "caption": "Figure 6: Dimensionless critical amplitude $a_{\\textrm{\\scriptsize c}}$ for $\\omega_{\\textrm{\\scriptsize b}}=1$. As a function of (a) $Ra$, for $Pr=7.1$ and $\\Gamma=3$ [cf. Figure\u00a08b in Liu et\u00a0al. [1]], and (b) $Pr$ for $Ra=10^{8}$ and $\\Gamma=2$ [23].\nBlue dashed lines in both panels shows the prediction (eq.\u00a010) by the Stokes layer instability criterion.\nFor comparison, the black solid line in panel\u00a0a indicates a scaling law proposed by the previous study,\nwhere the prefactor is tentatively set to 433.5 here for visualisation without physical justification.\n "
+            }
+        ],
+        "abstract": "Unsteady boundary shear can fundamentally alter turbulent heat transport by thermal convection, yet the governing mechanisms remain an open question. Here we identify the physical mechanisms governing primary transitions in convective heat transport --specifically whether the Nusselt number is suppressed or enhanced relative to the unforced Rayleigh-B\u00e9nard convection case. Our analysis combines two data sources of published and new numerical simulations of two-dimensional thermal convection imposed by a periodically oscillating zonal flow, with the Rayleigh and Prandtl numbers ranging $10^6 \\le Ra \\le 10^8$ and $0.2 \\le Pr \\le 7$, respectively. We find that heat transport is suppressed as the forcing frequency decreases, falling below even the steadily sheared convection case. The maximum forcing frequency capable of interacting with convection scales as the Womersley number $Wo \\sim Ra^{1/3} Pr^{0}$, governed by a balance between the nested Stokes and thermal boundary layers, where $Wo$ represents the domain height relative to the Stokes layer thickness. Furthermore, the sudden transition from heat-transport suppression to enhancement, as previously observed by Liu et al.(2023), is shown to occur when the shear Reynolds number based on the forcing amplitude exceeds a threshold, $Re_S = Wo \\; Re_{\\Delta , C}$, dictated by the global hydrodynamic instability condition $Re_{\\Delta , C}$ of the Stokes layer itself (Blennerhassett & Bassom, 2002). These scaling laws provide a physical foundation for understanding forced convective systems and dynamical shear coupling in geophysical and astrophysical fluids, including Jupiter's interior.\n    "
+    },
+    "2612.45973": {
+        "title": "Orbital Harmonics and Phase-Dependent Spectral Blending in the Eccentric Binary $\u03c7$ Draconis",
+        "authors": [
+            "Byeong-Cheol Lee",
+            "Gazinur Galazutdinov",
+            "Gennady Valyavin",
+            "Myeong-Gu Park",
+            "Beomdu Lim",
+            "Heon-Young Chang",
+            "Shenghong Gu",
+            "Jae-Rim Koo"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.45973v1/f1.svg",
+                "caption": "Figure 1: GLS periodograms of the $\\chi$\u00a0Dra RV\nmeasurements. Panel (a) shows the periodogram of the original RVs.\nPanels (b)\u2013(d) show the periodograms after sequential subtraction\nof sinusoidal components at 280.5, 140.2, and 93.5\u00a0d, respectively.\nPanel (e) shows the spectral-window function. The horizontal dashed\nlines indicate the 1% FAP level.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45973v1/f2.svg",
+                "caption": "Figure 2: RV measurements and best-fitting Keplerian model for\n$\\chi$ Dra. The upper panel shows the BOES and NRES measurements,\nwith the solid curve representing the best-fitting model with an orbital period of approximately 280.5\u00a0d. The lower panel shows the post-fit RV residuals."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45973v1/f3.svg",
+                "caption": "Figure 3: Phase-folded RV measurements of $\\chi$\u00a0Dra at\n280.5, 140.2, 93.5, and 70.8\u00a0d. The upper-left panel shows the\nbest-fitting eccentric Keplerian binary model. The remaining\npanels show the successive sinusoidal pre-whitening phase-folded\nto the corresponding harmonic periods, with solid curves\nrepresenting sinusoidal fits for visualization. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45973v1/f4.png",
+                "caption": "Figure 4: Ca II H spectral region for $\\chi$ Dra. The dotted lines are individual\nspectra and the red solid line is the mean spectrum.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45973v1/f5.svg",
+                "caption": "Figure 5: GLS periodograms of the H\u03b1 activity diagnostics\nfor $\\chi$\u00a0Dra. Panels (a)\u2013(c) show the successive periodograms\nof the EW measurements, and panels (d)\u2013(f) show those of the line\ndepths. The labels $f_{1}$, $f-f_{1}$, and $f-f_{1}-f_{2}$ denote the\noriginal and successively pre-whitened data sets.\nThe horizontal dashed line in each panel denotes the 1% FAP level. The vertical red lines mark periods of 70.8, 93.5, 140.2,\nand 280.5\u00a0d."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45973v1/f6.svg",
+                "caption": "Figure 6: GLS periodograms of the H\u03b2 activity diagnostics\nfor $\\chi$\u00a0Dra. Panels (a)\u2013(c) show the successive periodograms\nof the EW measurements, and panels (d)\u2013(f) show those of the line\ndepths. The labels $f_{1}$, $f-f_{1}$, and $f-f_{1}-f_{2}$ denote the\noriginal and successively pre-whitened data sets.\nThe horizontal dashed line in each panel denotes the 1% FAP level. The vertical red lines mark periods of 70.8, 93.5, 140.2,\nand 280.5\u00a0d."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45973v1/f7.svg",
+                "caption": "Figure 7: GLS periodograms of the photometric and\nline-bisector measurements of $\\chi$\u00a0Dra: (a) HIPPARCOS\nphotometry, (b) ASAS-SN photometry, (c) BVC, and (d) BVS.\nThe vertical red lines mark periods of\n140.2, and 280.5 d. The horizontal dashed lines indicate\nthe 1% FAP level."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45973v1/f8.svg",
+                "caption": "Figure 8: Example orbital evolution of the binary-plus-planet\nconfiguration consisting of $\\chi$\u00a0Dra A, $\\chi$ Dra B, and a\nputative 140-d planet. Panel (a) shows the trajectories in the\norbital plane, while panels (b) and (c) show the evolution of the\nsemimajor axes and eccentricities, respectively. The integration\nbecomes unstable after approximately two years, when the\nputative planetary orbit configuration becomes unstable."
+            }
+        ],
+        "abstract": "We present a long-term spectroscopic study of the eccentric double-lined binary $\\chi$ Draconis using high-resolution BOES and NRES observations. Generalized Lomb-Scargle analyses of the radial velocities reveal significant periodicities at 280.5, 140.2, 93.5, and 70.8 d. The dominant signal corresponds to the known binary orbit, while the shorter periods closely match $P_{\\mathrm{bin}}/2$, $P_{\\mathrm{bin}}/3$, and $P_{\\mathrm{bin}}/4$. These shorter-period signals disappear below the 1% false-alarm probability threshold after subtraction of the complete eccentric Keplerian model, indicating that they are orbital harmonics rather than independent Keplerian signals. Similar periodicities recur in the bisector velocity span, bisector velocity curvature, line depth, equivalent width, and chromospheric diagnostics. The common harmonic pattern is best explained by the combination of the non-sinusoidal eccentric orbital motion and orbital-phase-dependent blending of the primary and secondary spectra. We conclude that periodicities in spectroscopic diagnostics of eccentric SB2 systems should be interpreted only after accounting for the complete eccentric binary orbit and phase-dependent spectral blending.\n    "
+    },
+    "2612.46467": {
+        "title": "Thorium Abundances in Planet-Hosting Stars",
+        "authors": [
+            "Anupma Choudhary",
+            "Pallavi Saraf",
+            "C. Swastik",
+            "B. S. Kushvah",
+            "Maheswar Gopinathan"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46467v1/HD16417_normalization.png",
+                "caption": "Figure 1: Final products of the normalisation for HD\u00a016417. The top panel presents the original (non-normalised) spectrum, and the bottom panel shows the normalised spectrum, with the continuum level marked by the horizontal red line."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46467v1/HDHD25171.png",
+                "caption": "Figure 2: \nSpectral synthesis of the Th\u2009II 4019.129\u2009\u00c5 line for two representative planet-hosting stars. The upper panels correspond to HD\u200925171, while the lower panels correspond to HD\u2009192310. The left panels compare the observed spectrum with a grid of synthetic spectra computed for different $[\\mathrm{Th}/\\mathrm{Fe}]$ values, whereas the right panels show the best-fitting synthetic spectra.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46467v1/HD25171.png",
+                "caption": "Figure 2: \nSpectral synthesis of the Th\u2009II 4019.129\u2009\u00c5 line for two representative planet-hosting stars. The upper panels correspond to HD\u200925171, while the lower panels correspond to HD\u2009192310. The left panels compare the observed spectrum with a grid of synthetic spectra computed for different $[\\mathrm{Th}/\\mathrm{Fe}]$ values, whereas the right panels show the best-fitting synthetic spectra.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46467v1/HDHD192310.png",
+                "caption": "Figure 2: \nSpectral synthesis of the Th\u2009II 4019.129\u2009\u00c5 line for two representative planet-hosting stars. The upper panels correspond to HD\u200925171, while the lower panels correspond to HD\u2009192310. The left panels compare the observed spectrum with a grid of synthetic spectra computed for different $[\\mathrm{Th}/\\mathrm{Fe}]$ values, whereas the right panels show the best-fitting synthetic spectra.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46467v1/HD192310.png",
+                "caption": "Figure 2: \nSpectral synthesis of the Th\u2009II 4019.129\u2009\u00c5 line for two representative planet-hosting stars. The upper panels correspond to HD\u200925171, while the lower panels correspond to HD\u2009192310. The left panels compare the observed spectrum with a grid of synthetic spectra computed for different $[\\mathrm{Th}/\\mathrm{Fe}]$ values, whereas the right panels show the best-fitting synthetic spectra.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46467v1/ThX_vs_FeH_shaded.png",
+                "caption": "Figure 3: Abundance ratios [Th/X] as a function of metallicity [Fe/H] for $X=\\{\\mathrm{Fe},\\mathrm{Cr},\\mathrm{Mg},\\mathrm{Si}\\}$.\nThe pink diamond points correspond to individual planet-hosting FGK stars, and the solid black line shows the best-fit trend obtained using Huber regression, while the shaded regions indicate the $1\\sigma$ uncertainties. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46467v1/Histogram_Thorium_only_split_by_mass_peak_normalized.png",
+                "caption": "Figure 4: \nLeft : Histogram plot of $[\\mathrm{Th}/\\mathrm{Fe}]$ for low-mass ($M_{p}<0.3\\,M_{J}$) and giant-planet ($M_{p}\\geq 0.3\\,M_{J}$) host stars.\nRight: Cumulative distribution functions of $[\\mathrm{Th}/\\mathrm{Fe}]$ for low-mass and giant-planet host stars.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46467v1/CDF_Th_over_Fe.png",
+                "caption": "Figure 4: \nLeft : Histogram plot of $[\\mathrm{Th}/\\mathrm{Fe}]$ for low-mass ($M_{p}<0.3\\,M_{J}$) and giant-planet ($M_{p}\\geq 0.3\\,M_{J}$) host stars.\nRight: Cumulative distribution functions of $[\\mathrm{Th}/\\mathrm{Fe}]$ for low-mass and giant-planet host stars.\n"
+            }
+        ],
+        "abstract": "To understand the formation and composition of planetary systems, it is essential to study the chemical abundance of heavy elements in their host stars, particularly thorium ($\\mathrm{Th}$), a long-lived radioactive actinides and a major source of radiogenic heating that goverens the long-term evolution of planets. In this study, we have estimated $\\mathrm{Th}$ abundances for planet-hosting stars from the HARPS-GTO planet search program \\textbf{in} FGK dwarf stars through comprehensive spectral synthesis of $\\mathrm{Th\\,II}\\ (4019.129\\,\\text\u00c5)$ spectral line. We had performed continuum normalisation and radial velocity corrections to the high resolution spectra $(R \\approx 115{,}000)$, and performed LTE spectral synthesis using TSFitPy and MARCS stellar atmosphere models. We find that with an increase in $[\\mathrm{Fe}/\\mathrm{H}]$, $[\\mathrm{Th}/\\mathrm{Fe}]$ decreases, which indicates that younger stars have lower $[\\mathrm{Th}/\\mathrm{Fe}]$ compared to older stars. We also find that giant-planet-hosting stars have lower $\\mathrm{Th}$ abundance. This behaviour is consistent with the evolution of $\\alpha$-elements, suggesting that thorium primarily traces Galactic chemical evolution rather than playing a significant role in rapid planetary core formation. This study provides new observational constraints on the evolution of $r$-process elements in the Galactic disk and highlights thorium as a complementary chemical tracer connecting stellar nucleosynthesis with planetary composition.\n    "
+    },
+    "2612.46865": {
+        "title": "Empirical Chromaticity Templates for Gaia DR4 Epoch Astrometry: Calibration, Binary-Orbit Validation, and Software",
+        "authors": [
+            "You Wu",
+            "Jiao Li",
+            "Chao Liu"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46865v1/fig1_timeseries.svg",
+                "caption": "Figure 1: Single-star chromatic field-of-view AL residuals in $$G$$aia DR4.\n(a)\u00a0Granule-stacked $\\Delta a(t)=\\langle r\\rangle_{\\mathrm{FoV2}}-\\langle r\\rangle_{\\mathrm{FoV1}}$ across G02\u2013G32 (G01 omitted) for plotted subsets of the $5897$-star time-series exploratory sample ($1152$ M\u00a0dwarfs, $1265$ blue stars, $620$ red giants, $714$ core AFGK; $1\\sigma$ standard error, SE; legend $u_{\\mathrm{eff}}$ in $\\mu\\mathrm{m}^{-1}$), overlaid for comparison with the all-sky $\\Delta a(\\tau=0)$ template curves constructed in Section\u00a0III.2. The isolated G29 excursion in the predominantly LMC/SMC red-giant subset ($+85.4\\pm 8.6\\,\\mu\\mathrm{as}$) reflects a local scanning-law drop in transit count ($n=366$ versus $1530$\u2013$1650$ in neighboring granules). Vertical guides mark key mission events (Section\u00a0II.1); light shading highlights G05 and gray marks Decontamination\u00a0#5.\n(b)\u00a0Late-mission $\\Delta a$ (G26\u2013G31) versus G for plotted subsets of the $8150$-star magnitude-profile sample (Section\u00a0II.2); horizontal bars span G bins and shading separates astrometric-field (AF) gated WC0 ($G<12$), ungated WC0, and WC1."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46865v1/fig_intragranule_sawtooth.svg",
+                "caption": "Figure 2: Early-mission (G02\u2013G06) intra-granule sawtooth ramps and Decontamination\u00a0#5 reset for M\u00a0dwarfs ($N=1152$) and core AFGK controls ($N=714$) in the time-series sample.\n(a)\u00a0Differential $\\Delta a$ in $\\sim 10\\,\\mathrm{d}$ intra-granule bins ($1\\sigma$ SE), compared with dashed gray granule means (open circles, matching Figure\u00a01(a)) and the solid template curve at $u_{\\mathrm{ref}}=1.31\\,\\mu\\mathrm{m}^{-1}$ (Section\u00a0III.2; $m=1$ slopes); shading marks G04 and Decontamination\u00a0#5.\n(b)\u00a0Corresponding M-dwarf $\\mathrm{FoV1}$/$\\mathrm{FoV2}$ decomposition overlaid with the template curves (dashed), showing mirror-image drifts crossing zero inside G04 and resetting synchronously in G06."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46865v1/fig_sky_distribution.png",
+                "caption": "Figure 3: A$l$l-sky Galactic Mollweide distributions of the training and validation cohorts ($l=0^{\\circ}$ at center, l increasing left; dashed: $b=0^{\\circ}$). (a)\u00a0M\u00a0dwarfs: $3448$ training stars ($147$ HEALPix L2 cells; $$45$$ blank L2 cells) and $127$ L4/L5-disjoint blind SB1s ($20$ inside the 45 blank L2 cells). (b)\u00a0Extreme-blue stars: $2805$ training stars ($154$ L2 cells, $80.2\\%$ of the sky), $31$ L4/L5-disjoint blind singles, and $91$ post-hoc in-domain blue binaries (zero training-ID overlap). Sky positions for the red blind SB1s and blue training stars use the HEALPix L12 pixel centers ($\\sim 0.014^{\\circ}$) encoded in source_id."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46865v1/fig2_blind_holdouts.svg",
+                "caption": "Figure 4: Sky-disjoint blind validation of the all-sky templates under static\u2009$\\to$\u2009corrected (five-fold temporal-group CV; Table\u00a02).\n(a)\u00a0Held-out $\\Delta\\mathrm{RMS}$ versus summed $\\Delta\\chi^{2}$ (symlog horizontal axis) for the $126$ paired M-dwarf SB1s (excluding one unconverged static WC0 system marked by the legend asterisk): primary WC1 (orange circles), WC0 (blue squares), separate gated $G<12$ systems (gold diamonds), and WC0+WC1 median (black cross). Inset: WC0+WC1 held-out rms across raw, static, and corrected (clipped at $172\\,\\mu\\mathrm{as}$, omitting five high-rms outliers per model; medians include all systems).\n(b)\u00a0Same for the $31$ extreme-blue singles (black cross marks the holdout median), with inset showing full-series five-parameter $\\mathrm{gof}$ across raw, static, and corrected (vertical dashed line: $\\mathrm{gof}=4$)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46865v1/fig3_colour_domain.png",
+                "caption": "Figure 5: Blue color support, empirical domain boundary, and binary template amplitudes. (a)\u00a0Blue training singles, blind singles, and post-hoc in-domain Orbital binaries in $G_{\\mathrm{BP}}-G_{\\mathrm{RP}}$\u2013$u_{\\mathrm{eff}}$ space, with the default blue applicability domain shaded ($1.79\\lequ_{\\mathrm{eff}}\\leq 1.89\\,\\mu\\mathrm{m}^{-1}$, $G_{\\mathrm{BP}}-G_{\\mathrm{RP}}<-0.10$), contrasted against $35$ redder R. Culpan et\u00a0al. [3] spectroscopic sdB binaries ($u_{\\mathrm{eff}}\\leq 1.784\\,\\mu\\mathrm{m}^{-1}$) lying redward of the $u_{\\mathrm{eff}}=1.79\\,\\mu\\mathrm{m}^{-1}$ boundary. (b)\u00a0Free single-parameter template amplitudes $\\alpha$ fitted to the $91$ in-domain extreme-blue binaries across $1.79\\lequ_{\\mathrm{eff}}\\leq 1.89\\,\\mu\\mathrm{m}^{-1}$, with the horizontal solid line marking the median ($0.984$) close to $\\alpha=1$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46865v1/fig4_selection.svg",
+                "caption": "Figure 6: Quality-cut transfers under official NSS masks ($\\mathrm{$\\mathrm{gof}$}_{\\mathrm{corr}}$ versus $\\mathrm{gof}_{\\mathrm{raw}}$) for both in-domain binary cohorts, colored by outcome under $\\mathrm{gof}<4$ and $\\mathrm{sig}>10$ (dashed: $\\mathrm{gof}=4$; dotted: equality; green shading: recovery quadrant).\n(a)\u00a0$42$ independent in-domain M-dwarf Orbital binaries.\n(b)\u00a0$91$ post-hoc in-domain extreme-blue Orbital binaries, with the two Figure\u00a07 case-study systems annotated. In each panel, the lone exit (orange diamond) improves in gof but drops below $\\mathrm{sig}=10$ upon refitting; in panel\u00a0(b), one Stay fail system likewise crosses below $\\mathrm{gof}=4$ ($4.06\\to 3.58$) while falling below $\\mathrm{sig}=10$, leaving $11$ systems at $\\mathrm{gof}_{\\mathrm{corr}}\\geq 4$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46865v1/fig5_case_studies.svg",
+                "caption": "Figure 7: Per-transit orbital residuals for two extreme-blue binaries before (raw) and after (corrected) template subtraction. (a,c)\u00a0PG\u00a02223+143 (catalog ) before and after correction, respectively. (b,d)\u00a0LAMOST\u00a0J044847.21$-$040016.9 (catalog ) before and after correction. The first system loses its FoV split and reaches $\\mathrm{gof}=1.77$; the second loses the chromatic split but retains non-chromatic excursions and remains above the $\\mathrm{gof}=4$ threshold."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46865v1/fig6_orbit_scaling.svg",
+                "caption": "Figure 8: Observed orbital parameter shifts in published DR4 binaries and $$12$$-parameter injection\u2013recovery on bright single stars.\n(a,b)\u00a0Eccentricity shift $|\\Delta e|$ and fractional mass-function shift $|\\Delta f_{\\mathrm{ph}}|/f_{\\mathrm{ph}}$ versus uncorrected $a_{0,\\mathrm{raw}}$ across the $133$ in-domain binaries refitted under official masks (annotated with Spearman $\\rho$). Black diamonds show binned medians and interquartile ranges across $[250,500)$, $[500,1000)$, $[1000,3000)$, and $\\geq 3000\\,\\mu\\mathrm{as}$; the outlier at $a_{0,\\mathrm{raw}}=884\\,\\mu\\mathrm{as}$ is the lone exit in Figure\u00a06(a), where the refit hits the $3000\\,\\mathrm{d}$ period ceiling.\n(c,d)\u00a0Median recovery errors $|e_{\\mathrm{fit}}-e_{\\mathrm{true}}|$ and $|a_{0,\\mathrm{fit}}-a_{0,\\mathrm{true}}|/a_{0,\\mathrm{true}}$ versus injected $a_{0,\\mathrm{true}}\\in[100,1200]\\,\\mu\\mathrm{as}$ for corrected (solid lines, filled symbols) and raw (dashed lines, open symbols) seeded 12-parameter fits with Gaia NSS jitter propagation on $$76$$ sky-disjoint M-dwarf and 76 Galactic-field extreme-blue single stars ($G\\leq 14.5$; $152$ trials per tier each). Amber shading marks the sub-catalog regime ($<250\\,\\mu\\mathrm{as}$)."
+            }
+        ],
+        "abstract": "In Gaia Data Release 4 epoch astrometry, extreme-color stars show time-evolving, sign-reversing along-scan offsets of 100-230 $\\mu$as between the two fields of view, whereas AFGK controls stay flat (4.40 $\\mu$as rms). Shared within each transit yet varying across $\\sim 62$ d calibration granules, they escape transit-error rescaling and resist static-color fits. Because DR4 binary models omit them, these offsets degrade orbits and distort goodness-of-fit ($\\mathrm{gof}$) selection: at $13 \\le G < 16$, $\\mathrm{gof} < 4$ rejects 38.8% of M-dwarf and 55.9% of hot-subdwarf orbits versus 2.4% for AFGK binaries. From all-sky samples of 3448 M-dwarf and 2805 extreme-blue single stars, we build two 32-granule templates linear in reception-time phase and effective wavenumber $u_{\\mathrm{eff}}$. Applied without per-star free parameters to sky-disjoint holdouts, both beat uncorrected and static-color fits, cutting median rms by 28% for M-dwarf binaries (34% at $G < 13$) and 11% for extreme-blue singles (halving median $\\mathrm{gof}$). Across 133 official-mask in-domain binaries, subtraction reduces median orbital rms and uncertainties by 14%-16%, more than halves median $\\mathrm{gof}$, and rescues most $\\mathrm{gof} \\ge 4$ rejections without hiding anomalies. In 150 $\\mu$as bright-star injections ($G \\le 14.5$), template subtraction lowers median fractional semimajor-axis error from 16.6% to 11.7% for M dwarfs and from 23.0% to 14.2% for extreme-blue stars while curbing spurious eccentricity. We release both templates, refitted M-dwarf and extreme-blue binary catalogs, a reproducibility archive, and the MIT-licensed gaia_chromaticity (v1.0.1) package as a chromaticity-corrected baseline for binary orbits and sub-milliarcsecond companion searches.\n    "
+    },
+    "2612.47172": {
+        "title": "TESS Eclipsing Binary Stars. II. 50,000+ Eclipsing Binaries in Full-Frame Images from Sectors 1--26",
+        "authors": [
+            "Tilak Pawar",
+            "Marcin Wrona",
+            "Veselin B. Kostov",
+            "Elisa V. Quintana",
+            "Andrej Prsa"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.47172v1/fig_coverage.png",
+                "caption": "Figure 1: TESS coverage of the catalog in the searched Sectors 1\u201326. (a) Each object with a position, in ecliptic\ncoordinates, colored by the number of Sectors 1\u201326 in which it was observed. Gray marks sky that these sectors did not\nobserve, and the dashed line is the Galactic plane. (b) The distribution of that number.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47172v1/fig_arbiter_simple.png",
+                "caption": "Figure 2: Checks of the periods. Top, the 200\u2009s odd/even test. (a) TIC\u00a0239629308 folded at 3.600\u2009days, with alternate eclipses in two colors. The\neven eclipses are shallower, so the true period is twice this. (b) The share of synthetic half periods caught against the\ndepth ratio of the two eclipses at the true period, with $2\\sigma$ intervals. The lower left gives how often correct truth\nperiods were doubled. Bottom, our periods against literature periods for the previously cataloged target-favored systems, on the\npairs of Table\u00a01. (c) All\nobject\u2013catalog pairs, with the ratios 1, 2, 1/2, 3 and 1/3 marked. (d) The distribution of $P_{\\rm ours}/P_{\\rm lit}$ for each\ncatalog, with the shares at 1, 2 and 1/2.  "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47172v1/fig_literature_periods.png",
+                "caption": "Figure 2: Checks of the periods. Top, the 200\u2009s odd/even test. (a) TIC\u00a0239629308 folded at 3.600\u2009days, with alternate eclipses in two colors. The\neven eclipses are shallower, so the true period is twice this. (b) The share of synthetic half periods caught against the\ndepth ratio of the two eclipses at the true period, with $2\\sigma$ intervals. The lower left gives how often correct truth\nperiods were doubled. Bottom, our periods against literature periods for the previously cataloged target-favored systems, on the\npairs of Table\u00a01. (c) All\nobject\u2013catalog pairs, with the ratios 1, 2, 1/2, 3 and 1/3 marked. (d) The distribution of $P_{\\rm ours}/P_{\\rm lit}$ for each\ncatalog, with the shares at 1, 2 and 1/2.  "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47172v1/fig_impostor.png",
+                "caption": "Figure 3: Eclipse signal seen in several targets. Each row is one host (star). $T$he top row is the bright TIC\u00a081702112, and the bottom row is TIC\u00a0270844716, a less certain host with two family members inside the same pixel. (a, d): The difference image, with Gaia DR3\nstars (gray circles) and the other targets that show the same eclipse (blue circles). The light lost in eclipse lies\non the host. (b, e): The positions of these targets relative to the\nhost, with their T and $p_{\\rm blend}$. Family members other than the host are not catalog\nrows of their own, but they are scored in the same way, which is how the host is chosen (Section\u00a0IV.2.1).\n(c, f): Their light curves folded on the host\u2019s period, with each primary eclipse at\nphase 0, offset for clarity and labeled with the distance from the host. In each row only the host is\ntarget-favored.  "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47172v1/fig_loc_known.svg",
+                "caption": "Figure 4: Validation and limits. Top, the accuracy of $p_{\\rm blend}$ on known stars. (a) The\nmeasured blend fraction against the stated $p_{\\rm blend}$ for cataloged EBs, with the dashed line where the two are equal. (b) The share of blends\ncaught against the distance of the eclipsing star from the target. Bottom, the angular limit. (c) How well the centroid and the eclipse map, each used alone, rank blends above hosts. The ranking is measured as the chance that a blend scores higher than a host (the area under the receiver operating characteristic curve) and is shown for eclipses injected into real TESS pixels and for real\nbinaries, in separation bins with at least 20 blends. For the eclipse map, the ranking uses the strength of its fit rather than its final answer. The limit of about 6\u2033 is dash-dotted. (d) The distance of the nearest Gaia neighbor of every\ncatalog object, leaving out the target\u2019s own Gaia source within 1.05\u2033.  "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47172v1/fig_angular_limit.svg",
+                "caption": "Figure 4: Validation and limits. Top, the accuracy of $p_{\\rm blend}$ on known stars. (a) The\nmeasured blend fraction against the stated $p_{\\rm blend}$ for cataloged EBs, with the dashed line where the two are equal. (b) The share of blends\ncaught against the distance of the eclipsing star from the target. Bottom, the angular limit. (c) How well the centroid and the eclipse map, each used alone, rank blends above hosts. The ranking is measured as the chance that a blend scores higher than a host (the area under the receiver operating characteristic curve) and is shown for eclipses injected into real TESS pixels and for real\nbinaries, in separation bins with at least 20 blends. For the eclipse map, the ranking uses the strength of its fit rather than its final answer. The limit of about 6\u2033 is dash-dotted. (d) The distance of the nearest Gaia neighbor of every\ncatalog object, leaving out the target\u2019s own Gaia source within 1.05\u2033.  "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47172v1/fig_example_fit.png",
+                "caption": "Figure 5: $T$op, the binary TIC\u00a080480402 fitted in three ways, with the polyfit and the toy model on its light curve and the pixel fit on its target-only pixel light curve. Residuals are shown below each fit, and the lower row enlarges\nthe two eclipses. The $e\\cos\\omega$ error shown is the formal one. The pixel fit gives the depths of the target-only light curve, and scaling them to the target\u2019s own flux, from a fit of the stars in the mean image, gives the undiluted depths. Bottom, the effect of the neighbors\u2019 light on the\nprimary depth. (a) The ratio of the pixel-fit depth (free of that light) to the aperture depth, plotted against T with medians and quartiles. (b) Both depths over the 2\u2009minute depths of Pr\u0161a et al. [85], for the objects of Table\u00a02.\nThe shaded band marks $\\pm 20\\%$.  "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47172v1/fig_dilution.png",
+                "caption": "Figure 5: $T$op, the binary TIC\u00a080480402 fitted in three ways, with the polyfit and the toy model on its light curve and the pixel fit on its target-only pixel light curve. Residuals are shown below each fit, and the lower row enlarges\nthe two eclipses. The $e\\cos\\omega$ error shown is the formal one. The pixel fit gives the depths of the target-only light curve, and scaling them to the target\u2019s own flux, from a fit of the stars in the mean image, gives the undiluted depths. Bottom, the effect of the neighbors\u2019 light on the\nprimary depth. (a) The ratio of the pixel-fit depth (free of that light) to the aperture depth, plotted against T with medians and quartiles. (b) Both depths over the 2\u2009minute depths of Pr\u0161a et al. [85], for the objects of Table\u00a02.\nThe shaded band marks $\\pm 20\\%$.  "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47172v1/fig_morph_period.png",
+                "caption": "Figure 6: Morphology and period. Top, morphology against orbital period for (a) the target-favored catalog objects, (b)\nthe 2\u2009minute TESS EBs [85] and (c) the Kepler EBs [52], with the share at morphology $\\geq 0.7$\nin each and a dotted line at the short-period limit of contact binaries, about 0.22\u2009days [90]. Bottom, (d) the period distribution of the target-favored objects, with the sector length marked in both\npanels, and (e) the same distribution, normalized and compared with the 2\u2009minute TESS EBs and the Kepler EBs at $T\\leq 15$.\n "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47172v1/fig_period.svg",
+                "caption": "Figure 6: Morphology and period. Top, morphology against orbital period for (a) the target-favored catalog objects, (b)\nthe 2\u2009minute TESS EBs [85] and (c) the Kepler EBs [52], with the share at morphology $\\geq 0.7$\nin each and a dotted line at the short-period limit of contact binaries, about 0.22\u2009days [90]. Bottom, (d) the period distribution of the target-favored objects, with the sector length marked in both\npanels, and (e) the same distribution, normalized and compared with the 2\u2009minute TESS EBs and the Kepler EBs at $T\\leq 15$.\n "
+            }
+        ],
+        "abstract": "We present a catalog of eclipsing binaries detected in the full-frame images (FFIs) of Sectors 1--26 of the Transiting Exoplanet Survey Satellite (TESS). Candidates from a quasi-periodic eclipse search of FFI light curves to a TESS magnitude T~15 were triaged and vetted, and we determine ephemerides for those with periods up to 13 days. For each object we estimate the probability that its eclipse comes from the named star using pixel level tests, with a probability below 1% or above 99% for nearly 90% of objects. The eclipse is more likely than not on the named star for more than 50,000 objects, 12,400 of them new as EBs. We provide eclipse parameters, heuristic errors calibrated on injected binaries and a morphology score, and describe the statistical properties of the catalog, its completeness, and its agreement with earlier catalogs. The catalog accompanies this paper, and the light curves and pixel products will be made available as a MAST High-Level Science Product and on the Villanova TESS EB website, this https URL or this https URL.\n    "
+    }
+}

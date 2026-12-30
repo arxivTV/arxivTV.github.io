@@ -1,1 +1,660 @@
-{}
+{
+    "2612.45485": {
+        "title": "Correcting underestimated surface densities of molecular clouds derived from $Herschel$ images by single-temperature fitting",
+        "authors": [
+            "Alexander Men'shchikov"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.45485v1/fig_geometry.svg",
+                "caption": "Fig$u$re 1: Geometry of the dust attenuation in different structures. Upper: The radiation that heats a dust grain (black point)\narrives from every direction after crossing very different columns. The rays are thicker where less material has been crossed. Most\nenergy arrives along the normal in the midplane of a layer, and no direction is favored at the center of a sphere. A cylindrical\nfilament resembles a layer along its axis and a sphere across the axis. Lower left: The effective attenuating column\n$\\Sigma_{\\rm A}$ of Eq. (4) against the fractional depth u along the line of sight normal to a uniform layer (solid\ncurves) and along the diameter of a uniform sphere (dashed curves), for $\\Sigma=10^{21}$, $10^{22}$, and $10^{23}$\u2009cm-2. The\ndotted curves show the column $\\Sigma_{\\rm min}=\\min\\,(u,1-u)\\,\\Sigma$ along the shortest path to the surface. The thin vertical\nline marks the midplane of the layer and the center of the sphere. Lower right: The dust temperature that follows from\n$\\Sigma_{\\rm A}$ through Eq. (5). The dotted line marks the floor temperature $T_{\\rm min}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45485v1/fig_shielding.png",
+                "caption": "Figure 2: Dust temperature against the effective attenuating column $\\Sigma_{\\rm A}$ in the radiative transfer models. The gray\nscale (logarithmic, four orders of magnitude) shows the mass-weighted distribution of the radial shells of the $2086$ models of\ncores, with every model given the same total weight. The green line and the magenta band are the weighted median and the 16th to\n84th percentiles of the temperature in bins of $0.2$\u2009dex in $\\Sigma_{\\rm A}$. The blue circles are the $45$ radii of each of the\n$7$ cylinders. The red dashed line is the relation of Eq. (5); the dotted lines mark its parameters $T_{\\rm min}$,\n$T_{\\rm max}$, and $\\Sigma_{\\star}$ (white circle)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45485v1/fig_method.svg",
+                "caption": "Figure 3: Flowchart of the method. The first group is the calibration, which is done once and yields the temperature relation of\nEq. (5). The second is the calculation of Sect. 4.1, repeated for a grid of true surface densities $\\Sigma$,\nwhich yields the table of the correction factor against the fitted surface density $\\Sigma_{\\rm F}$. Its last two steps calibrate\nthe low surface densities on a radiative transfer model of a diffuse cloud (Sect. 4.3) and adapt the factor to the\nradiation field of the cloud (Sect. 4.4). The third group is what is then done to an image, at any resolution."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45485v1/fig_relation.svg",
+                "caption": "Figure 4: Correction $$$f$$$actor f as a function of the fitted surface density $\\Sigma_{\\rm F}$. The curves show the factor at $G_{0}=$10$$ for three uniform structures (layer, cylinder, and sphere) and for the average of the sphere and the layer. The dotted curve\nshows f when $\\Sigma_{\\rm A}$ is replaced with $\\Sigma_{\\rm min}$ along the shortest path (Sect. 3.1), which\noverestimates the correction factor by up to $55$% above $10^{22}$\u2009cm-2. The magenta curves are the adopted relations for\n$G_{0}=5$, 10, and $33$ (Eq. (9)), calibrated on a radiative transfer model of a diffuse cloud below\n$10^{22}$\u2009cm-2 (Sect. 4.3) and with f held at its maximum above ${\\sim}4{\\times}10^{22}$\u2009cm-2\n(Sect. 4.1)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45485v1/fig_fieldfactor.svg",
+                "caption": "Fi$g$ure 5: Field factor $g(\\Sigma_{\\rm F},G_{0})$ of Eq. ($9$) as a function of the fitted surface density $\\Sigma_{\\rm F}$. The curves correspond to the 9 field strengths $G_{0}$ of the model grid, from the weakest to the strongest. Above\n$7.1{\\times}10^{22}$\u2009cm-2 (dotted line), g is held constant."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45485v1/fig_grid_validation.svg",
+                "caption": "Figure 6: Test of the correction method on the radiative transfer models of embedded cores. The median relative error of the surface\ndensity (Sect. 5.1) over the $1815$ models is shown as a function of the distance from the core center, for the\nuncorrected images of hires ($\\mathcal{D}_{13.5}$), the same images corrected with $\\mathcal{F}_{13.5}$ or $\\mathcal{F}_{36.3}$,\nand those corrected within hires ($\\mathcal{D}_{13.5{\\rm C}}$, Sect. 4.5). The dashed line marks $O/2$ for $O=13.5{\\arcsec}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45485v1/fig_cylinders.svg",
+                "caption": "Figure $7$: Test of the correction method on the isolated cylindrical filaments. The images were reconstructed by hires at $O=13.5{\\arcsec}$ and then corrected. Left: The profile across the cylinder with $3{\\times}10^{22}$\u2009cm-2 on its axis,\ntrue (convolved to the beam), uncorrected, and corrected. Right: The relative error of the corrected surface density across\nall 7 cylinders, labeled by their surface density $\\Sigma_{0}$ on the axis. Each profile is the median over the middle part of\nthe cylinder."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45485v1/fig_simsky6.png",
+                "caption": "Figure 8: Simulated star-forming region, composed of radiative transfer models of a cloud, $7$ filaments, and $96$ cores.\nUpper: The true surface density $\\mathcal{D}$ at $O=13.5{\\arcsec}$, the relative error of the corrected surface density\n$\\mathcal{F}_{13.5}\\mathcal{D}_{13.5}$, and the same for a region that contains the cloud alone. Lower: The relative error across\neach filament, as the median over the outer rows of the region, where the cloud is tenuous, and over its central rows, where the\ncloud is dense. The profiles, with the cores masked, are labeled by the surface density $\\Sigma_{0}$ on the axis of each filament,\nand the dashed curves show the cloud alone at the same positions."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45485v1/fig_aquila.png",
+                "caption": "Figure 9: Dense area of Aquila at $O=13.5{\\arcsec}$, corrected for the radiation field $G_{0}=33$. The images show the\nsurface densities before and after the correction (on a common scale), the effective correction factors, and the corrected dust\ntemperatures (Sect. 6)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45485v1/fig_cube3d_half.png",
+                "caption": "Figure 10: Radiative transfer model of the cloud. Left: Composite view, seen from the side of the observer. The front face is\nthe surface density map $\\Sigma(x,y)$ of the lower half of the mapped area, without the margins, oriented as in\nFig. 8. The upper and right faces are slices along the line of sight through the middle row and the rightmost\ncolumn of the map, showing the dust temperatures $T(x,z)$ and $T(y,z)$. Right: The slice through the middle row, showing the\nnumber density $n_{\\rm H_{2}}(x,z)$, the dust temperature $T_{\\rm RT}(x,z)$ of the model, and the difference $T_{\\rm RT}-T_{\\rm L}$\nfrom the temperature of the uniform layer with the same $\\Sigma$ in each column."
+            }
+        ],
+        "abstract": "Surface densities $\\Sigma$ of molecular clouds are derived by fitting one modified blackbody to each pixel of far-infrared images. In dense structures, the fitted temperature is dominated by the warmer material along the line of sight, and $\\Sigma$ is underestimated by more than a factor of 2 in the densest material. This paper presents a correction method calibrated on radiative transfer models. A single relation between the dust temperature and the effective column that shields the dust from the interstellar radiation field reproduces the temperatures of 2086 models of embedded Bonnor-Ebert spheres and 7 cylindrical filaments with a scatter of 2.4%. The correction factor is an explicit function of the derived $\\Sigma$, depends only slightly on the shapes of structures, and is adapted to radiation field strengths $G_0 =$ 0.98-483. The method applies to any $\\Sigma$ image derived by single-temperature fitting, at any angular resolution, and also gives corrected dust temperatures. Applied within the $hires$ method, it largely removes the broadening of structures caused by the single-temperature fits at coarser resolutions. Tests on 1815 additional models of cores, the filaments, and a simulated star-forming region show that the correction raises the median core mass from 0.61 to 0.96, the filament linear densities from 0.60-0.96 to 0.93-1.01, and the total $\\Sigma$ of the region from 0.66 to 0.92 of the truth. Core masses can thus be measured in corrected images, instead of fitting their integrated fluxes. In a dense area of the Aquila cloud, the correction raises the total $\\Sigma$ by a factor of 1.89. For the adopted dust properties and known field strengths, the errors relative to the models are ${\\sim}$20% in diffuse material and ${\\sim}$25% in dense structures. For real clouds, the uncertainties are ${\\sim}$30% and ${\\sim}$50%.\n    "
+    },
+    "2612.46037": {
+        "title": "From Dusk till Dawn: Gas Supply to a Single Supermassive Protostar during Fragmentation in a Fuzzy Dark Matter Core",
+        "authors": [
+            "Tak-Pong Woo"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46037v1/thermal.svg",
+                "caption": "Figure 1: Reference cloud with and without molecular cooling. Both runs use the same prescribed density history. Panels (a)\u2013(c) give the temperature, the ratio of radiative cooling time to dynamical time, and the thermal Jeans mass. Horizontal lines mark $t_{\\rm cool}=t_{\\rm dyn}$ and $M_{J}=M_{g}$. With molecules, rapid cooling begins before the cloud first exceeds its Jeans mass."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46037v1/virial.svg",
+                "caption": "Figure 2: First contraction from 64 pc at a common initial inward speed in two fixed dark potentials. Panel (a) uses the trial profile and panel (b) the isolated ground state. Circles mark arrival at 8.21 pc and squares the first minimum in radius. Each integration ends at the first of these events. The gray curve in (a) gives the prescribed contraction for both cooling laws. The nonradiative control retains the atomic composition."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46037v1/support.svg",
+                "caption": "Figure 3: Response to pressure support on the scale of a perturbation at fixed molecular temperature history. Panel (a) gives the direct rate at full capture and panel (b) the final effective Jeans mass. Horizontal lines mark the target rate and the maximum mass allowed by the size limit for the Inner orbit at a density contrast of 250 (Section\u00a0VI). In the shaded interval the direct rate falls short of the target and even the smallest fragment exceeds the size limit."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46037v1/shell.svg",
+                "caption": "Figure 4: Direct gas supply from a constant pulse and an infalling shell of equal mass and duration. All parcels have the same transit time and $p_{\\rm ref}$. (a) Capture rate without returns. The vertical line marks the onset of accretion at 1.35 Myr. (b) Cumulative deficit since onset for unlimited capacity. The peak gives the required initial reserve. The horizontal line marks $10^{4}\\,M_{\\odot}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46037v1/lobe.svg",
+                "caption": "Figure 5: Clump sizes and tidal limits without a central point mass. (a) Clump radii at formation for two density contrasts in the Inner model. The three limits are the radial saddle distance $r_{J}$, the equal-volume radius $r_{V}=V^{1/3}r_{J}$, and the polar radius $r_{z}$. Of 1280 samples per case, only those satisfying the local cuts at formation appear here. (b) $D$uration at or above the target rate under the volume criterion for eight multiples of each reference contrast in Table\u00a0VI.2. Each point uses 2560 samples. The line marks the required duration D."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46037v1/power.svg",
+                "caption": "Figure 6: Gas supply during stellar growth for accretion beginning at $s=0.50$ Myr. (a) Mean rates in 5 kyr bins for the Inner radial ($\\delta=250$) and volume ($\\delta=750$) models. The torque models require orbital work to replace all energy dissipated at fixed temperature. (b) Cumulative demand minus cumulative arrivals, less the running minimum of that difference. The peak sets the lower bound on capacity. The two radial curves in (b) coincide. Horizontal lines mark the target rate in (a) and a capacity of $10^{4}\\,M_{\\odot}$ in (b). Both panels assume full capture and a passive, lossless reservoir."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46037v1/wave.svg",
+                "caption": "Figure 7: Gas transit through two cores of equal mass. (a) Dark matter half-mass radius through the first cloud compression in each run, with and without the gas term in the wave equation. (b) Time since the first direct arrival as a function of entry time for $\\mu=0$ with gas gravity. The dotted diagonal corresponds to a constant transit time. Only the reference cloud contributes to the gas potential. The inlet radius is 64 pc in all runs."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46037v1/clock.svg",
+                "caption": "Figure 8: Arrival rates an$d$ mass bounds for the imposed pulse with $p=p_{\\rm ref}$ and $\\mu=0$. Only transit times vary. (a) Direct rates until shutoff for the evolving cores and a static field. (b) Upper bounds on direct plus returned mass in any interval of length d, for yield $f_{0}$ and any delay distribution common to all entries. The black dashed line gives the demand $m_{\\star}d$. Continuous feeding is impossible if the bound plus the mass in reserve at the start of the interval falls below this line. Meeting this test alone cannot establish continuity."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46037v1/shock.svg",
+                "caption": "Figure 9: Shock orientation and arrival time in two independent $s$hell calculations. (a) At an incident speed of 54 km s-1 and a dispersion of 2 km s-1 per component, equal masses encounter oppositely tilted fronts. The solid curve gives the specific kinetic energy relative to the common mean. The dashed and dash-dotted curves give the contributions from dispersion within each group and from differences between group means. All three curves use the incident fluctuation energy as the unit. The solid curve reaches unity at $3.15^{\\circ}$. (b) The star begins accreting at $s=1.35$ Myr with a full $10^{4}\\,M_{\\odot}$ reservoir. For full capture and no return, a delay of 7.61 kyr uses up the reserve if applied only to arrivals due at or after s. Shifting all arrivals and the start together leaves the required reserve unchanged."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46037v1/reserve.svg",
+                "caption": "Figure 10: Two tests of the shell supply for $s=1.35$ Myr, $D=1.65$ Myr and no return. (a) Gas remaining in an initially full $10^{4}\\,M_{\\odot}$ reservoir at full capture. The labels give the fraction converted to other stars per free-fall time. Dots mark exhaustion. (b) Capacity required without star formation or leakage. The horizontal line marks $10^{4}\\,M_{\\odot}$. The dot marks the minimum capture fraction at this capacity."
+            }
+        ],
+        "abstract": "We calculate the gas reserve needed to sustain accretion onto a single protostar at $0.10 M_{\\odot}$ yr$^{-1}$ for 1.65 Myr as its parent cloud fragments. For a prescribed supply and lossless storage, the cumulative mass captured must cover the mass accreted at every stage. If excess gas can be diverted, the largest deficit over any interval of accretion sets the minimum storage capacity. We apply these conditions to $9 \\times 10^5 M_{\\odot}$ of gas entering a trial fuzzy dark matter core at 64 pc over 3 Myr. The adopted particle mass lies below recent Lyman-$\\alpha$ limits for pure fuzzy dark matter. We prescribe a transit time of 1 Myr from 8.21 to 0.1 pc. During slow contraction, about 29% of the gas bypasses fragments. For full capture, no return from fragments and accretion starting 1.35 Myr after the first direct arrival, the required reserve falls from about $2.1 \\times 10^4 M_{\\odot}$ for constant inflow to $9.2 \\times 10^3 M_{\\odot}$ for a shell with a rising mass flux. If other stars consume 0.1% of the gas per free-fall time in a uniform $10^4 M_{\\odot}$ reservoir of radius 0.1 pc, the reservoir must capture nearly all the shell gas that bypasses fragments. In one case close to this capture threshold, the allowed starting times span only a few thousand years. The actual capture fraction and transport to the stellar surface remain uncertain.\n    "
+    },
+    "2612.46156": {
+        "title": "Ultraviolet Color-Excess Conversion from GALEX NUV to CSST NUV and u Bands",
+        "authors": [
+            "Haoyang Niu",
+            "Jianping Shu",
+            "Mingxu Sun",
+            "Wenyuan Cui",
+            "Yuhui Chen",
+            "Jizhao Lv",
+            "Dejiang Wang",
+            "Xi Wang",
+            "Bingbing Wu",
+            "Yitong Du"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46156v1/ms2026-0493fig1.png",
+                "caption": "Fig$u$re 1: Filter transmission curves for GALEX $NUV$ (blue), Gaia BP (green), Gaia RP (black), CSST $NUV$ (red), and CSST u (pink)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46156v1/ms2026-0493fig2a.png",
+                "caption": "Fig$u$re 2: Variation of effective wavelengths in the GALEX $NUV$, CSST $NUV$, and CSST u bands with $T_{\\rm eff}$ (upper panel) and $E(G_{\\rm BP}-G_{\\rm RP})$ (lower panel). The color bar in the upper panel represents $E(G_{\\rm BP}-G_{\\rm RP})$, and that in the lower panel represents $T_{\\rm eff}$. Each data point is the median effective wavelength within bins of $T_{\\rm eff}$ (500 K interval) and $E(G_{\\rm BP}-G_{\\rm RP})$ (0.1 mag interval)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46156v1/ms2026-0493fig2b.png",
+                "caption": "Fig$u$re 2: Variation of effective wavelengths in the GALEX $NUV$, CSST $NUV$, and CSST u bands with $T_{\\rm eff}$ (upper panel) and $E(G_{\\rm BP}-G_{\\rm RP})$ (lower panel). The color bar in the upper panel represents $E(G_{\\rm BP}-G_{\\rm RP})$, and that in the lower panel represents $T_{\\rm eff}$. Each data point is the median effective wavelength within bins of $T_{\\rm eff}$ (500 K interval) and $E(G_{\\rm BP}-G_{\\rm RP})$ (0.1 mag interval)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46156v1/ms2026-0493fig3a.png",
+                "caption": "Figure 3: Variation of the color-excess ratios $k_{NUV}$ and $k_{u}$ with $T_{\\rm eff}$ (upper panel) and $E(G_{\\rm BP}-G_{\\rm RP})$ (lower panel). The color bar in the upper panel represents $E(G_{\\rm BP}-G_{\\rm RP})$, and that in the lower panel represents $T_{\\rm eff}$. Each data point is the median color-excess ratio within bins of $T_{\\rm eff}$ (500 K interval) and $E(G_{\\rm BP}-G_{\\rm RP})$ (0.1 mag interval)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46156v1/ms2026-0493fig3b.png",
+                "caption": "Figure 3: Variation of the color-excess ratios $k_{NUV}$ and $k_{u}$ with $T_{\\rm eff}$ (upper panel) and $E(G_{\\rm BP}-G_{\\rm RP})$ (lower panel). The color bar in the upper panel represents $E(G_{\\rm BP}-G_{\\rm RP})$, and that in the lower panel represents $T_{\\rm eff}$. Each data point is the median color-excess ratio within bins of $T_{\\rm eff}$ (500 K interval) and $E(G_{\\rm BP}-G_{\\rm RP})$ (0.1 mag interval)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46156v1/ms2026-0493fig4.png",
+                "caption": "Figure 4: Relationship between the converted CSST color excesses ($E(NUV-G_{\\rm BP})_{\\rm CSST}$ and $E(u-G_{\\rm BP})_{\\rm CSST}$) and the original GALEX $NUV$ color excess $E(NUV-G_{\\rm BP})_{\\rm GALEX}$. The red dots represent the median values within bins of 0.2 mag in $E(NUV-G_{\\rm BP})_{\\rm GALEX}$, and the blue lines show the best-fit linear relations, with fitting functions $y=0.66x-0.02$ and $y=0.42x-0.03$, respectively."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46156v1/ms2026-0493fig5.png",
+                "caption": "Figure 5: Distributions of the uncertainties in the original GALEX $NUV$ color excesses $\\sigma_{E(NUV-G_{\\rm BP})_{\\rm GALEX}}$ (left) and the converted CSST color excesses $\\sigma_{E(NUV-G_{\\rm BP})_{\\rm CSST}}$ (middle) and $\\sigma_{E(u-G_{\\rm BP})_{\\rm CSST}}$ (right). The median values are indicated in the upper right corners of each panel."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46156v1/ms2026-0493fig6.png",
+                "caption": "Figure 6: Variation of $E({NUV}-G_{\\rm BP})_{\\rm CSST}$ (left) and $E(u-G_{\\rm BP})_{\\rm CSST}$ (right) with effective temperature $T_{\\rm eff}$, for different values of $R_{\\rm V}$ (1, 3, 7) and $E(G_{\\rm BP}-G_{\\rm RP})$ (0.1, 1, 2 mag), with $E({NUV}-G_{\\rm BP})_{\\rm GALEX}$ fixed at 1 mag, $\\rm[Fe/H]$=0 and ${\\rm log}\\,g$=4. Different colors indicate different $R_{\\rm V}$, and different marker symbols indicate different $E(G_{\\rm BP}-G_{\\rm RP})$, as shown in the legend."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46156v1/ms2026-0493fig7a.png",
+                "caption": "Figure 7: All-sky two-dimensional color-excess maps with $N_{\\rm side}=128$, corresponding to a resolution of approximately $0.458^{\\circ}$. From top to bottom, the panels show the color-excess maps for $E({NUV}-G_{\\rm BP})_{\\rm CSST}$, $E(u-G_{\\rm BP})_{\\rm CSST}$, and $E({NUV}-G_{\\rm BP})_{\\rm GALEX}$. The color represents the median color excess within each HEALPix pixel, with negative values set to zero. Blank pixels indicate regions with fewer than three stars."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46156v1/ms2026-0493fig7b.png",
+                "caption": "Figure 7: All-sky two-dimensional color-excess maps with $N_{\\rm side}=128$, corresponding to a resolution of approximately $0.458^{\\circ}$. From top to bottom, the panels show the color-excess maps for $E({NUV}-G_{\\rm BP})_{\\rm CSST}$, $E(u-G_{\\rm BP})_{\\rm CSST}$, and $E({NUV}-G_{\\rm BP})_{\\rm GALEX}$. The color represents the median color excess within each HEALPix pixel, with negative values set to zero. Blank pixels indicate regions with fewer than three stars."
+            }
+        ],
+        "abstract": "This study establishes ultraviolet (UV) color-excess conversion relations from the GALEX near-ultraviolet ($NUV$) band to the $NUV$ and $u$ bands of the China Space Station Telescope (CSST), and applies these relations to the GALEX $NUV$ color-excess data published by Yang et al. (2025). This dataset is currently one of the largest UV color-excess catalogs available and has been extensively validated. Unlike purely simulated approaches, these observed data provide empirical UV extinction information from real stellar sightlines. Furthermore, we calculate the color-excess coefficient as a function of stellar parameters and line-of-sight extinction, accounting for effective-wavelength shifts in broadband photometry. Based on these theoretical color-excess coefficients, we convert the GALEX $NUV$ color-excess data into UV color-excess information for the CSST $NUV$ and $u$ bands. This study ultimately obtains UV color-excess estimates for 11,158,600 stellar records in the CSST $NUV$ and $u$ bands, with typical propagated uncertainties of approximately 0.133 mag and 0.086 mag, respectively, and constructs high-resolution UV color-excess maps based on these data. This work provides an empirical UV extinction reference for future CSST observations of GALEX-matched sources and a dynamic color-excess conversion framework that can also support estimates for other photometric bands.\n    "
+    },
+    "2612.46976": {
+        "title": "Radio and Far-Infrared Properties of Two Green Pea Galaxies: qIR in Local Analogues of High-z Star-Forming Galaxies",
+        "authors": [
+            "Omkar Bait",
+            "Biny Sebastian",
+            "Eric J. Murphy",
+            "Brian Mason"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46976v1/sed_fits_J0749/sed_J0749_fiducial_flat.png",
+                "caption": "Figure 1: Radio SED of J0749+33 ($z=0.273$) with the SFG-thin decomposition (flat priors). Black circles are detections and the downward triangle is the $3\\sigma$ VLASS upper limit. The blue curve and shaded band show the total model (median and $16-84$ percentile); the red dash-dotted curve shows the non-thermal synchrotron component; and the green dashed curve with hatched band shows the thermal free-free component ($16-84$ percentile; the thermal term is constrained only as an upper limit). The lower panel shows the residuals normalized by the measurement uncertainties."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46976v1/sed_fits_J0749/corner_prior_flat.png",
+                "caption": "Figure 2: Posterior distribution for the SFG-thin model of J0749+33 (Equation 1) with flat (uniform) priors on S${}_{\\mathrm{1GHz}}^{\\mathrm{th}}$, S${}_{\\mathrm{1GHz}}^{\\mathrm{nth}}$, and $\\alpha_{\\mathrm{nth}}$. Contours and dashed lines mark the $16$th, $50$th, and $84$th percentiles. The non-thermal index is well constrained ($-0.77^{+0.05}_{-0.08}$) and the thermal amplitude is consistent with zero (only a $3\\sigma$ upper limit, $S_{\\mathrm{1GHz}}^{\\mathrm{th}}{}<160~\\mu$Jy); the only notable covariance is the expected mild S${}_{\\mathrm{1GHz}}^{\\mathrm{th}}$\u2013S${}_{\\mathrm{1GHz}}^{\\mathrm{nth}}$ anticorrelation."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46976v1/sed_fits_J0749/sed_J0926_FFA.png",
+                "caption": "Figure 3: Radio SED of J0926+44 ($z=0.181$). Black circles are detections and the downward triangle the $3\\sigma$ VLASS upper limit. The purple curve and band show the free-free absorption model (a canonical $\\alpha_{\\mathrm{nth}}{}=-0.8$ synchrotron with a turnover at $u_{\\mathrm{t}}{}\\approx 0.16$\u00a0GHz); the blue dashed curve shows the optically thin SFG-thin fit ($\\alpha_{\\mathrm{nth}}{}=-0.53$). The lower panel shows the residuals normalized by the measurement uncertainties for both models (FFA, circles; SFG-thin, squares; offset slightly in frequency for clarity). The two are statistically indistinguishable ($\\Delta$AIC$\\,\\approx 0.4$) with the present data."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46976v1/sed_fits_J0749/corner_J0926_FFA.png",
+                "caption": "Figure 4: Posterior distribution for the free-free absorption (FF$A$) model of J0926+44 (Section III.1.4): non-thermal amplitude A, thermal amplitude $B$, and turnover frequency $u_{\\mathrm{t}}{}$ (GHz), with a Gaussian prior on the thermal amplitude from the SFR-based free-free calibration. Contours and dashed lines mark the $16$th, $50$th, and $84$th percentiles."
+            }
+        ],
+        "abstract": "Green pea galaxies (GPs) are among the closest analogues of the compact star-forming galaxies that reionized the Universe, yet their radio continuum properties remain poorly characterized. Existing studies report a stacked radio deficit and a general radio suppression, but rely on indirect star-formation calibrations and lack a detailed radio spectral decomposition leading to a gap in the physical mechanisms driving this deficit. We present a well-sampled ($0.15-10$~GHz) radio spectral energy distribution (rc-SED) of the bright GP J0749+33 ($z=0.273$), built from new uGMRT Band-3 ($0.40$~GHz) and Band-5 ($1.25$~GHz) imaging together with LOFAR, legacy GMRT, VLASS, and archival VLA C- and X-band observations. A Bayesian thermal/non-thermal decomposition shows the rc-SED is well described by a single synchrotron power law with a canonical index, $\\alpha_\\mathrm{nth} = -0.77^{+0.05}_{-0.08}$, and a low thermal fraction ($\\lesssim 25\\%$ at $1$~GHz; $3\\sigma$). We derive an equipartition magnetic field of $\\sim60~\\mu$G, an order of magnitude above the Milky Way, and a radio-based star-formation rate (SFR $\\sim100~M_\\odot\\,\\mathrm{yr^{-1}}$) nearly twice the optical--UV value, indicating that the dust-free radio recovers obscured star formation. Combining the decomposed radio luminosity with a directly measured far-infrared luminosity yields $q_\\mathrm{TIR} \\approx 2.6$, the first direct far-infrared--radio correlation measurement for a green pea, placing J0749+33 on the local correlation and ruling out both an AGN-powered radio excess and large radio deficit. A second GP, J0926+44, is also star-formation-powered, its flatter spectrum consistent with either a flat synchrotron slope or low-frequency free-free absorption. Our study suggests that in local analogues of reionization-era galaxies with moderate to high-SFR the radio luminosity remains a reliable dust-free SFR tracer.\n    "
+    },
+    "2612.46992": {
+        "title": "Three-dimensional dust density map of the Milky Way from Gaia DR4 XP reddenings",
+        "authors": [
+            "Bingqiu Chen",
+            "Haibo Yuan",
+            "Jian Gao"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46992v1/fig01.svg",
+                "caption": "Figure 1: Reddening residuals for stars in the sky regions held out for calibration validation. Orange open squares show the original XP residuals and blue filled circles the calibrated residuals. The residual $\\Delta E_{\\rm W}$ is the XP reddening minus the star-pair reddening of Wang et al. (2025b). The four columns are binned by effective temperature, surface gravity, global metallicity, and $G$ magnitude, respectively. The upper row shows the median residual and the lower row shows the robust scatter NMAD, both in mmag. Each column is binned independently, and only bins with at least 1000 stars are shown. The abscissa of each point is the bin center, except for bins open on one side, where the median stellar parameter in the bin is used."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46992v1/fig02.png",
+                "caption": "Figure 2: All-sky dust density in six consecutive distance intervals from the Sun to 5\u2009kpc, shown in Mollweide projection. The mean differential reddening $\\rho$ in each direction is the difference between the cumulative reddenings at the two ends of the interval divided by the path length. The six panels share the same logarithmic color scale."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46992v1/fig03.png",
+                "caption": "Figure 3: All-sky cumulative reddening $E(B-V)$ integrated along the sightline from the Sun to different heliocentric distances, shown in the left column, and its conditional standard deviation $\\sigma_{E,\\rm map}$, shown in the right column, both in mag. The upper limit of the integration distance is given at the left of each row and corresponds to the outer edge of the shell. The panels in each column share the same logarithmic color scale. The Mollweide projection is the same as in Fig. 2."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46992v1/fig04.svg",
+                "caption": "Figure 4: Reddening as a function of heliocentric distance along six sightlines in Galactic coordinates $(\\ell,b)$. The red curves and light red shading show our cumulative reddening and its conditional standard deviation in the $N_{\\rm side}=1024$ pixel containing the sightline. The orange profiles below each panel show the corresponding differential reddening. Dotted vertical lines in panels (a)\u2013(c) mark the centers of the densest shells. Solid blue curves show the profiles of Wang et al. (2025b) for the pixel containing each sightline, up to the maximum valid distance in that pixel. Open green circles and green steps mark the sampled values and curves of the fitted profiles from the GSED (Zhang et al., 2026a) for a search radius of $3.44^{\\prime}$. Filled circles show the calibrated XP reddenings of the inversion training stars in the six $N_{\\rm side}=256$ pixels, plotted at their posterior mean distances. Black, dark gray, and light gray mark stars in the central $N_{\\rm side}=1024$ pixel, the rest of its $N_{\\rm side}=512$ parent, and the remainder of the $N_{\\rm side}=256$ pixel, respectively. The logarithmic distance axis extends to the model boundary at 12\u2009kpc. Gray shading marks distances beyond the 5\u2009kpc range analyzed here."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46992v1/fig05.png",
+                "caption": "Figure 5: Orthographic projections of the dust around the Sun. The differential reddening within $0.05\\leq s\\leq 5$\u2009kpc and $|$Z$|\\leq 1.6$\u2009kpc is integrated along Z in panel (a), $Y$ in panel (b), and $X$ in panel (c). Colors show the integrated reddening along each projection axis, and the upper limit of the color scale in each panel is the 99.9th percentile of the valid values. The edge-on views are enlarged around the Galactic plane. The star symbol marks the position of the Sun."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46992v1/fig06.png",
+                "caption": "Figure 6: Local structures of Taurus, Ophiuchus, and Orion A. The three columns show three fields of $8^{\\circ}\\times 8^{\\circ}$. The first and second rows show the reddening increment $\\Delta E_{\\rm los}$ within the labeled distance intervals from this work and from Edenhofer et al. (2024), respectively. Both rows use our reddening scale (Sect. 5.2.1). The white line segments in the first row are physical scale bars."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46992v1/fig07.svg",
+                "caption": "Figure 7: Distribution of the reddening residuals for the all-sky final test sample. The residual $\\delta_{i}$ is the calibrated stellar reddening minus the map prediction averaged over the stellar distance posterior. The black solid line shows all test stars, and the gray vertical dotted line marks zero residual. The same stars are grouped by the individual reddening error $\\sigma_{E}$, shown as blue dashed and orange dash-dotted lines, and by the calibrated observed reddening $E_{\\rm cal}$, shown as green dotted and purple solid lines. Each curve is normalized by the total number of stars in the group and the bin width of 0.005\u2009mag."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46992v1/fig08.png",
+                "caption": "Figure 8: Support depth and angular window supported by background stars. Panel (a) shows the outer radius of the most distant shell that passes the background-star test at $N_{\\rm side}=256$. Gray marks directions in which no shell tested at this scale reaches the threshold. Panel (b) shows the characteristic angular size of the smallest window that passes the background-star test at 5\u2009kpc, expressed in arcminutes. The all-sky maps are in Mollweide projection with the Galactic center in the middle."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46992v1/fig09.svg",
+                "caption": "Figure 9: Recovery of simulate$d$ filaments and cloud layers as a function of distance. (a) Median recovered transverse FWHM for each input filament width. Points with fewer than five valid fits in nine trials are omitted. (b) Median fraction of the input ridge-to-background reddening contrast recovered in all nine trials. Symbols are as in panel (a). (c) Radial FWHM of an isolated layer. The blue line and shading show the median and full range of nine trials. The dashed line gives the input FWHM of $0.0235d$. (d) Smallest tested separation, expressed as a percentage of the central distance d, at which at least five of nine trials distinguish two peaks (open circles) or locate both within $0.025d$ of their input distances (diamonds). Labels give the separation for two distinct peaks. Lines connect the first qualifying values at the sampled distances. At 5\u2009kpc, no tested separation meets the location criterion in a majority of trials."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46992v1/fig10.png",
+                "caption": "Figure 10: Face-on views of the Galactic disk within 5\u2009kpc of the Sun. Panel (a) shows our density field averaged over height. Panel (b) shows the density of Wang et al. (2025b), restricted to the valid distance range of each sightline. Panel (c) shows the combined map of Bayestar19 and the DECaPS (Green et al., 2019; Zucker et al., 2025). The first three panels cover $|Z|<100$\u2009pc. Panel (d) shows the LR map of Zhang et al. (2026b), for which only the two-dimensional result within $|Z|<25$\u2009pc is available. The star symbol marks the Sun. The color scale shows the differential reddening $\\rho$ averaged over height. The dashed circles have radii of 1 and 3\u2009kpc. Gray marks areas that have no valid data or are not shown."
+            }
+        ],
+        "abstract": "The three-dimensional (3D) distribution of interstellar dust is fundamental to studies of star formation, Galactic structure, and the correction of stellar extinction. We use Gaia DR4 parallaxes and XP reddenings to construct a 3D dust density map and study dust structures within 5 kpc of the Sun. We calibrate the Gaia DR4 XP reddenings against LAMOST star-pair measurements, accounting for systematic variations with stellar parameters and apparent magnitude. Using the calibrated reddenings and parallaxes of about 504 million stars, we reconstruct the 3D dust density distribution on a grid extending to 12 kpc from the Sun. We use a multiscale Bayesian model that accounts for uncertainties in both stellar distances and reddenings. Our all-sky maps of dust density and cumulative reddening use a 3.44' angular grid and 512 radial shells centered on the Sun. The first shell spans 0 - 50 pc, and the remaining 511 are logarithmically spaced from 50 pc to 12 kpc. The repository for the maps and query tool is this https URL. Within 5 kpc, dense clouds trace kiloparsec-scale lanes separated by low-density cavities. Our dust density map clearly resolves filamentary structures in nearby molecular clouds. For the 3.05 million stars in the final test sample, stellar reddenings exceed map predictions by a median of only 0.94 mmag. For 2.80 million stars within 1.25 kpc, our map shows the closest agreement with spectroscopic star-pair reddenings among the five maps compared, with a normalized median absolute deviation of only 24 mmag. The all-sky 3D maps, conditional uncertainties, and query interface presented here provide a uniform resource for extinction correction, studies of Galactic dust lanes and spiral arms, and tests of stellar feedback.\n    "
+    },
+    "2612.47004": {
+        "title": "BEES: Ionization and gas dynamics around z~6 quasars with the JWST NIRSpec Integral Field Unit",
+        "authors": [
+            "Yuzo Ishikawa",
+            "Anna-Christina Eilers",
+            "Dominika Durovcikova",
+            "Minghao Yue",
+            "Fabrizio Arrigoni Battaia",
+            "Rebekka Bieri",
+            "Laura Blecha"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.47004v1/BEES_aperspect_qso_v2c.png",
+                "caption": "Figure 1: We compare the observed NIRSpec spectra of the five quasars extracted from circular apertures with radius $0.1^{\\prime\\prime}$ to set the quasar template for q3dfit. We also show the $1\\sigma$ errors for each spectrum. Of the sample, J2229$$$$$+$$$$$1457 shows the prominent narrow line emission features. The gap around $4.1~\\rm{\\mu}m$ in the J0100+2802 spectra corresponds to the detector gap between NRS1 and NRS2. Although both the high-resolution G395H and medium-resolution G395M observations are equally deep, the G395H data (J0100+2802) exhibit higher noise per pixel, primarily due to the finer spectral sampling which reduces the SNR per channel relative to the lower resolution data (J1335+3533, J158$-$14, J2100$-$1715, and J2229+1457)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47004v1/J2229+1457_aperspect_c38-r36_v3c.png",
+                "caption": "Figure 2: We show sample spectral fits from select spaxels for J2229$+$1457 (top) and J158$-$14 (bottom). The top panel in each spectrum compares the data and models. The bottom panel shows the $(\\rm data-model)$ residuals. The observed spectra are shown as black solid lines, and the best fit q3dfit model in red solid line. The continuum (quasar PSF + host) components are shown as blue solid lines, and the emission line components (${\\rm H\\alpha}$, ${\\rm H\\beta}$, [O\u00a0iii], [N\u00a0ii], [S\u00a0ii], [O\u00a0i] if detected) are shown as solid teal lines and are labeled where appropriate. The polynomial host continuum is too faint to be considered in the final fit. We indicate the selected spaxel in the ${\\rm H\\alpha}$ map insert (right panel)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47004v1/J158-14_aperspect_c23-r25_v3c.png",
+                "caption": "Figure 2: We show sample spectral fits from select spaxels for J2229$+$1457 (top) and J158$-$14 (bottom). The top panel in each spectrum compares the data and models. The bottom panel shows the $(\\rm data-model)$ residuals. The observed spectra are shown as black solid lines, and the best fit q3dfit model in red solid line. The continuum (quasar PSF + host) components are shown as blue solid lines, and the emission line components (${\\rm H\\alpha}$, ${\\rm H\\beta}$, [O\u00a0iii], [N\u00a0ii], [S\u00a0ii], [O\u00a0i] if detected) are shown as solid teal lines and are labeled where appropriate. The polynomial host continuum is too faint to be considered in the final fit. We indicate the selected spaxel in the ${\\rm H\\alpha}$ map insert (right panel)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47004v1/J1335+3533_aperspect_c27-r22_v3c.png",
+                "caption": "Figure 3: We show sample spectral fits from select spaxels for J1335$$$+$$$3533 (top) and J0100+2802 (bottom). For J0100+2802, we zoom into the narrow emission lines, which are redshifted relative to the quasar. The figure labels are the same as Figure 2."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47004v1/J0100+2802_aperspect_c43-r30_v3c.png",
+                "caption": "Figure 3: We show sample spectral fits from select spaxels for J1335$$$+$$$3533 (top) and J0100+2802 (bottom). For J0100+2802, we zoom into the narrow emission lines, which are redshifted relative to the quasar. The figure labels are the same as Figure 2."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47004v1/J2229+1457_q3dmap_HaO3_nc1_050mas_v3b.png",
+                "caption": "Figure 4: We show the moment maps for the ${\\rm H\\alpha}$ and [O\u00a0iii] emission in J2229$+$1457, binned at 50 mas resolution, fulfilling our detection criteria (see Section III.1). The integrated intensity maps are shown in log-scale for ${\\rm H\\alpha}$ (top left) and [O\u00a0iii] (bottom left). Since the narrow line kinematics are mostly consistent, we show the [O\u00a0iii] velocity maps: the velocity offset (top right) and velocity dispersion (bottom right) maps are shown in linear scale. The cyan star indicates the location of the central quasar. The gray outer border indicates the NIRSpec detector edge. We obtain identical results with the coarsely binned 100 mas data. We indicate the q3dfit-derived PSF size with a $r\\approx 0.15^{\\prime\\prime}$ circle."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47004v1/J158-14_q3dmap_HaO3_nc1_100mas_v3c.png",
+                "caption": "Figure 5: The ${\\rm H\\alpha}$ (top row) and [O\u00a0iii] (bottom row) moment maps for J158$-$14 binned at 100 mas resolution. The two circular apertures indicate the regions from which the spectra are extracted to illustrate the observed velocity gradient. The corresponding [OIII] spectra are shown in the accompanying panels, highlighting the velocity offset between the two regions. The vertical dashed lines indicate the wavelengths corresponding to the systemic redshift of the quasar. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47004v1/J1335+3533_q3dmap_HaO3_nc1_100mas_v3b.png",
+                "caption": "Figure 6: The ${\\rm H\\alpha}$ (top row) and [O\u00a0iii] (bottom row) moment maps for J1335$+$3533 binned at 100 mas resolution."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47004v1/J0100+2802_q3dmap_HaO3_nc1_100mas_v3c.png",
+                "caption": "Figure 7: The ${\\rm H\\alpha}$ (top row) and [O\u00a0iii] (bottom row) moment maps for J0100$+$2802 binned at 100 mas resolution. Two redshifted narrow line emitters are identified, as labeled. The black contours show the archival ALMA [CII] emission [79] integrated over velocities from $+110$ to $+240\\rm~km~s^{-1}$ relative to the systemic velocity with $1\\sigma$ contours."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47004v1/J2229+1457_optIonRatio_050mas_v3b.png",
+                "caption": "Figure 8: We show the spatially-resolved BPT and VO87 diagrams for J2229$+$1457: [O\u00a0iii]/$\\rm H\\beta$ vs.\u00a0[N\u00a0ii]/$\\rm H\\alpha$ (top left), [O\u00a0iii]/$\\rm H\\beta$ vs.\u00a0[S\u00a0ii]/$\\rm H\\alpha$ (top center), and [O\u00a0iii]/$\\rm H\\beta$ vs.\u00a0[O\u00a0i]/$\\rm H\\alpha$ (top right). We show three lines separating ionization due to star formation (blue gradient) and AGN photoionization (red gradient): the $z=3.5$ [48] model in solid black line, the [47] model in dashed gray line, and the maximal theoretical and empirical starburst boundary line [45] in dash-dot gray at $z\\sim 0$. We also show the spatial distribution of the line ratio (bottom row) color-coded by the red/blue BPT and VO87 delineations in the top panel. The light gray background outlines the regions of the ${\\rm H\\alpha}$ emission, but insufficient [N\u00a0ii] emission. The dark gray regions indicate areas with weak ${\\rm H\\beta}$ emission, but sufficient [O\u00a0iii] and [N\u00a0ii] detection, indicating high-ionization"
+            }
+        ],
+        "abstract": "Observations of high-redshift quasars hosting $10^9M_{\\odot}$ supermassive black holes (SMBHs) within the first Gyr of cosmic history challenge our understanding of early SMBH and galaxy growth. Using JWST/NIRSpec IFU, we have obtained spatially resolved spectroscopy of five quasars at z~6 that were selected based on their small proximity zone sizes observed in their rest0UV spectra, indicating short quasar lifetimes and thus recent triggering of their quasar activity. In 19 hour observations, we find that the nebular emission - i.e. H$\\alpha$, [O III], H$\\beta$, [N II], [S II], and [O I] - and gas dynamics vary widely among the targets. Both kinematic and line ratio ionization analyses indicate that the diffuse nebulae mostly trace star-forming gas. The stellar masses inferred from gas-phase metallicities appear to be broadly consistent with the local $M_{BH}$-$M_*$ scaling relation. We do not find any signs of quasar-driven outflows. One quasar, J158-14, shows signs of ordered rotation; this system was found to be much older than the rest of the sample, which are dispersion-dominated. These z~6 quasars appear to reside in star-forming host environments, possibly enabled by the short quasar lifetime and lack of early feedback. These results suggest that the earliest SMBHs can coexist with star-forming host galaxies.\n    "
+    },
+    "2612.47072": {
+        "title": "Line reverberation mapping of active galactic nuclei with Gaia DR4",
+        "authors": [
+            "Juri Wladimir Seib",
+            "Francisco Pozo Nu\u00f1ez"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.47072v1/gaia_qso_coverage.svg",
+                "caption": "Figure 1: Wavelength coverage of the Gaia BP and RP photometers relative to a composite of quasar spectrum at different redshifts. The black solid lines show the composite spectrum\nconstructed from optical SDSS spectra (Vanden Berk et al., 2001) and near-infrared IRTF spectra (Glikman et al., 2006). The blue and red curves are the\nrespective Gaia BP and RP transmission curves (Gaia Collaboration et al., 2026).\nThe magenta dashed lines indicate the wavelengths of prominent emission lines."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47072v1/PG_1402+261_results.svg",
+                "caption": "Figure 2: Gaia DR4 emission-line RM results of PG 1402+261.\nLeft: Continuum and emission-line light curves. Blue and green markers\nrepresent the spectroscopically extracted $BP_{\\rm spec}$ continuum and the $G_{\\rm phot}$\nmeasurements, respectively. The H$\\alpha$ (upper panel, magenta) and H$\\beta$ (lower panel, red) light curves are obtained using the adopted spectral model.\nRight: ICCFs and corresponding CCCDs for the H$\\alpha$ and H$\\beta$ light curves, obtained using\nthe $BP_{\\rm spec}$ (blue) and $G_{\\rm phot}$ (green) continuum drivers."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47072v1/sn_per_line.svg",
+                "caption": "Figure 3: Distributions of the median signal-to-noise ratio\n(S/Nline) of the extracted light curves for the\nsix emission-line complexes."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47072v1/rm_assessment.svg",
+                "caption": "Figure 4: Distribution of lag measurements among the assessment\ncategories for each emission-line complex and spectral model.\nLeft: $G$-band photometry as the continuum driver.\nRight: Spectroscopically extracted BP continuum as the\ncontinuum driver."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47072v1/lag_z_vs_g.svg",
+                "caption": "Figure 5: Photometric $G$-band magnitude as a function of redshift for\nthe entire sample (blue) and the AGN with reliable emission-line lag\nmeasurements (magenta)"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47072v1/PG_1322+659_combined_results.svg",
+                "caption": "Figure 6: H$\\beta$ reverberation mapping of PG 1322+659\nusing combined Gaia and ground-based observations\nfrom Woo et al. (2024). Left: The $BP_{\\rm spec}$ continuum\n(blue) and H$\\beta$ light curve obtained using the adopted\nmodel (magenta), together with the $B_{\\rm phot}$ continuum\n(green) and H$\\beta$ light curve (red) from Woo et al. (2024).\nAll light curves are normalised to their respective means.\nRight: ICCFs obtained from the Gaia observations (blue),\nthe ground-based observations using an extended lag-search\nrange (green), and the combined light curves (magenta).\nThe magenta histogram shows the CCCD obtained from the\ncombined observations."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47072v1/rl_comparison.svg",
+                "caption": "Figure 7: Comparison of the measured B$L$$R$ sizes with the\nH$\\beta$ R-L relation of Seib et al. (2026). Blue circles\nrepresent A$G$N from their sample 3, with monochromatic\nrest-frame luminosities at 5100\u2009\u00c5. The green solid line,\nshaded area, and dashed lines indicate the best-fitting\nrelation, its uncertainties, and intrinsic scatter,\nrespectively. Magenta and red symbols represent the\nH$\\alpha$ and H$\\beta$ measurements from Gaia, respectively,\nwith vertical error bars derived from the CCCDs. The\ndelays are obtained using the adopted model and the\n$BP_{\\rm spec}$ continuum, except for PG 1354+213, for\nwhich we adopt the $G_{\\rm phot}$ continuum. The horizontal\nintervals represent the estimated contributions of the\nAGN continuum to the total G-band luminosities, assuming\ncontinuum fractions between 0.5 and 0.9."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47072v1/mag_vs_sn_meas.svg",
+                "caption": "Figure 8: Photometric $$G$$-band magnitude against the S/Nline of the line-complex\nsamples (blue) compared to those with confident lag measurements (magenta). The magenta\nshaded area indicates the empirical thresholds for G-band magnitude and S/Nline for which we recovered line reverberation lags."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47072v1/obs_sim_example.svg",
+                "caption": "Figure 9: Results of the simulation-based consistency tests\nfor J0101+422 (blue) and PG 1226+023 (magenta). The solid\ngreen and red lines indicate the respective measured delays,\nwhile the dotted lines indicate their uncertainty intervals.\nDespite high lag-recovery success fractions of 99\u2009% and\n95\u2009%, respectively, the simulated centroid distributions\ndiffer considerably in their agreement with the measured\ndelays. This illustrates that a high recovery fraction\nalone does not guarantee a reliable lag measurement."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47072v1/PG_1354+213_results.svg",
+                "caption": "Figure 10: H$\\alpha$ reverberation mapping of PG 1354+213.\nLeft: $BP_{\\rm spec}$ continuum (blue), $G_{\\rm phot}$\nmeasurements (green), and H$\\alpha$ light curves obtained\nusing the adopted (upper panel, magenta) and anchored\n(lower panel, red) models. Right: ICCFs and corresponding\nCCCDs obtained using the $BP_{\\rm spec}$ (blue) and\n$G_{\\rm phot}$ (green) continuum drivers."
+            }
+        ],
+        "abstract": "Reverberation mapping provides a direct measurement of the size of the broad-line region in active galactic nuclei and forms the basis of virial black hole mass estimates. However, the observational demands of dedicated monitoring campaigns have limited the number of AGN with measured BLR sizes. Gaia Data Release 4 provides multi-epoch low-resolution BP/RP spectroscopy over a baseline of 66 months, opening new opportunities for BLR RM. We investigate the feasibility of measuring BLR sizes using Gaia epoch spectroscopy and establish the observational conditions under which reliable emission-line delays can be recovered. Starting from a compilation of 1187 AGN targeted by previous RM campaigns, we selected 412 sources for analysis of their Gaia epoch spectroscopy and photometry. We extracted continuum and emission-line light curves using a forward-modelling approach that accounts for the instrumental response of Gaia. Time delays were measured using the interpolated cross-correlation function. The reliability of the measurements was assessed using simulations, control stars, and individual robustness tests. We report seven H_alpha and four H_beta time-delay measurements in nine AGN at z<0.4 and G<17.5 mag. Reliable lag recovery is favoured by emission-line light curves with S/N > 10. No reliable delays were recovered for the ultraviolet emission lines, primarily owing to their low S/N and the difficulty of separating line and continuum variability. Our results demonstrate that Gaia epoch spectroscopy enables BLR RM in bright, low-redshift AGN despite its limited spectral resolution and sparse temporal sampling. The recovery of Balmer-line delays establishes Gaia as a complementary resource for BLR RM studies. The observational constrains identified in this work provide a basis for selecting suitable candidates for future investigations of BLR sizes using Gaia epoch spectroscopy.\n    "
+    },
+    "2612.47127": {
+        "title": "Tracing Quiescent Galaxy Stellar Halo Assembly in Field and Cluster Environments Through Extended Rest-frame Color Profiles",
+        "authors": [
+            "Devin J. Williams",
+            "Ivana Damjanov",
+            "Marcin Sawicki",
+            "Harrison Souchereau",
+            "Lingjian Chen",
+            "Guillaume Desprez",
+            "Angelo George",
+            "Stephen Gwyn",
+            "St\u00e9phane Arnouts",
+            "Marianna Annunziatella",
+            "Danilo Marchesini",
+            "Anna Sajina"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.47127v1/F1_METHODS_single_galaxy.jpg",
+                "caption": "F$i$$$$g$$$ure 1: Demonstration of GalPRIME\u2019s isophotal-fitting methodology and the extracted rest-frame surface brightness ($\\mu$) and color profiles for a $z_{phot}\\sim 0.39$ CLA$$U$$DS+HSC-SSP galaxy. Panels A-B: Masked (white regions), PSF-corrected, and background-subtracted HSC-g and HSC-i images (rest-frame U- and g-band wavelengths, $\\lambda_{rest}\\sim 3000$\u00c5 and $5000$\u00c5) with fitted isophotes (green) and effective radius ($R_{e}$; pink). The number of isophotes shown has been reduced for visual clarity, but in practice, isophotes are more finely spaced. Panel C: Rest-frame U- and g-band light profiles ($\\mu_{U}$, $\\mu_{g}$), with shaded $\\pm 1\\sigma$ uncertainties. Vertical lines mark $R_{e,U}$ (blue), $R_{e,g}$ (red), and the profile limit of $10R_{e,g}$ (black). Panel D: Rest-frame $U{-}g$ color profile derived from $\\mu_{U}{-}\\mu_{g}$.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47127v1/F2_METHODS_median_profile.svg",
+                "caption": "Figure 2: Median $(U{-}g)_{rest}$ profiles and 1$\\sigma$ uncertainties for field and cluster QGs of $\\log M_{\\star}\\geq 10.5$ at $0.34\\leq z<0.495$. Shaded green and grey regions highlight our defined stellar halo ($2{-}10R_{e}$) and inner galaxy ($0{-}2R_{e}$) regions. We measure logarithmic color gradients ($abla(U{-}g)$, Eq. 2) as the slope of a linear fit to the color profile data within a particular radial interval (black dashed line).\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47127v1/F3_RESULTS_colorprof_matrix.svg",
+                "caption": "Figure 3: Median $(U{-}g)_{rest}$ color profiles and 1$\\sigma$ uncertainties (shaded regions) of cluster QGs (orange) and $M_{\\star}$+$z$-matched field QGs (purple). Columns show decreasing redshift from left to right (ranges labeled in each panel), while the top and bottom rows show low- and high-mass QGs, respectively. Dotted profiles in the second through fourth columns show the $0.645\\leq z\\leq 1.0$ median profiles (first column) to facilitate comparisons and highlight profile evolution over cosmic time. Grey vertical dashed lines at 2 and 10 $R_{e}$ mark the boundaries of our defined stellar halo region (Section III.3).\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47127v1/F4_RESULTS_enviro_color_offset.svg",
+                "caption": "Figure 4: Environmental color offset as a function of redshift, quantified as the difference in integrated $(U{-}g)_{rest}$ color (Eq. 3 over $0{-}10R_{e}$) between cluster and $M_{\\star}$+$$z$$-matched field QGs. Circles and squares represent low- and high-mass subsamples, respectively. Points lie at the centers of redshift bins (Table 1), with mass bins offset by $\\Delta z=0.02$ for clarity. Cluster QGs are always redder than their field counterparts, with larger differences at higher $M_{\\star}$ and lower z.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47127v1/F5_RESULTS_radial_color_trends.svg",
+                "caption": "Figure 5: Change in integrated $(U{-}g)_{rest}$ color over $0.1\\leq z\\leq 1.0$ (Eq. 4), measured within consecutive $2R_{e}$ radial intervals spanning $0{-}10R_{e}$. Cluster and field samples are represented by orange and purple symbols, respectively, with high-mass QGs shown in the left panel and low-mass QGs in the right panel. High-mass QGs exhibit greater reddening in their inner regions ($R<2R_{e}$, grey) than in their stellar haloes ($2{-}10R_{e}$, green), with this difference becoming more pronounced at larger radii and being greater in the field sample. In contrast, low-mass cluster QGs exhibit greater reddening in their outskirts than in their inner regions.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47127v1/F6_RESULTS_inner_gradients.svg",
+                "caption": "Figure 6: Median inner galaxy color gradients ($abla(U{-}g)_{R<2R_{e}}$) versus redshift for cluster and $M_{\\star}$$+$z$$-matched field QGs. Circles and squares represent low- and high-mass subsamples, respectively. Points lie near z-bin centers (Table 1), with environment bins offset for clarity. Previous observational results are shown for comparison (bottom legend), with matching colors and symbols indicating comparable environments and stellar mass ranges where applicable. Color gradients are negative across all subsamples and slightly more negative in high-mass QGs, with no significant dependence on environment or redshift within uncertainties.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47127v1/F7_RESULTS_halo_gradients.svg",
+                "caption": "Figure 7: Median stellar halo color gradients ($abla(U{-}g)_{2{-}10R_{e}}$) versus redshift for cluster and $M_{\\star}$$+$z$$-matched field QGs. Color and symbol schemes follow the same design as Figure 6. Gradient values are provided in Table 2. Stellar halo color gradients are significantly more negative in higher-mass QGs in both environments. Compared to matched field QGs, high-mass cluster QGs exhibit more negative color gradients whereas low-mass cluster QGs exhibit more positive color gradients. Gradients become more negative toward lower-z in all subsamples except low-mass cluster QGs, whose gradients become more positive with time.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47127v1/F8_DISCUSSION_hirschmann.svg",
+                "caption": "Figure 8: Median $(U{-}g)_{rest}$ color gradients of high-mass field and cluster QGs measured over $2{-}6R_{e}$ for comparison with $(u{-}g)$ color gradient predictions from [112]. Predicted gradient ranges for minor- and major-merger-dominated models are shown in blue and green, respectively. The evolution in stellar halo color gradients in both environments aligns more closely with predictions of minor merger-driven assembly.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47127v1/F9_DISCUSSION_FSPS_4panel.jpg",
+                "caption": "Figure 9: Constraints on stellar halo age and metallicity gradients from SSP modeling of observed stellar halo color gradients. Panel A: Example of how two SSP models with varying stellar ages and metallicities representing stellar populations at $2R_{e}$ and $10R_{e}$ yield corresponding stellar halo color, age, and metallicity gradients. Panel B: Parameter space of stellar halo color, age, and metallicity gradient combinations generated by applying the approach illustrated in Panel A to over $10^{5}$ SSP models (Sec. V.3.1). Horizontal orange and purple lines indicate the observed median stellar halo color gradients of our four QG subsamples in the lowest-redshift bin (Figure 7). Panels C and D: Combinations of stellar halo age and metallicity gradients that reproduce the observed color gradients within their measurement uncertainties for high-mass (panel C) and low-mass QGs (panel D). Orange and purple bands represent cluster and field QGs, respectively, with lighter and darker shading corresponding to our highest- ($0.645\\leq z\\leq 1.0$) and lowest-redshift ($0.1\\leq z<0.34$) bins.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47127v1/F10_APPENDIX_halo_region_check.svg",
+                "caption": "Figure 10: Median stellar halo $(U{-}g)_{rest}$ color gradients measured over a smaller stellar halo region confined to larger radii ($4{-}10R_{e}$). Top and bottom panels show low- and high-mass QG samples, respectively. In both panels, color gradients calculated over $4{-}10R_{e}$ are shown as solid colored symbols, while those calculated using our original adopted stellar halo definition of $2{-}10R_{e}$ (Figure 7) are shown as faded, open-faced symbols connected by dashed vertical lines.\n"
+            }
+        ],
+        "abstract": "Galaxy stellar haloes preserve signatures of the external processes driving galaxy stellar mass growth and morphological evolution. Radial rest-frame color measurements trace variations in stellar population properties that arise from different merger histories and environmental processes. We investigate extended $(U-g)_{rest}$ color profile evolution over 0.1$\\leq$z$\\leq$1 using a mass-complete CLAUDS+HSC-SSP sample of 90572 quiescent galaxies (QGs) with logM*$\\geq$9.66. We measure integrated colors and radial gradients within inner galaxy (R<2Re) and stellar halo (2-10Re) regions. We isolate environmental effects by comparing cluster QGs with M*+z-matched field samples. Cluster QGs are redder than field QGs at all radii, and cluster-field color offsets increase over time, particularly at lower M* Unlike inner region gradients, stellar halo color gradients exhibit strong stellar mass, redshift, and environmental dependencies. High-mass QGs (logM*$\\geq$10.5) show reduced reddening (i.e., increases in $(U-g)_{rest}$ over time) toward larger radii and increasingly negative stellar halo color gradients with time, consistent with minor-merger-driven assembly through accretion of younger and/or lower-metallicity stars and potentially merger-induced star formation. Conversely, low-mass cluster QGs redden more in their outskirts than in their inner regions and develop more positive stellar halo color gradients over time, consistent with environmentally driven outside-in stellar stripping and/or star formation suppression. These interpretations agree with simulation predictions for different merger histories and stellar age and metallicity gradient constraints from simple stellar population modeling. Using an unprecedentedly large sample of QGs with extended stellar halo color measurements, we demonstrate that environmental influences on stellar halo assembly depend strongly on host galaxy M*.\n    "
+    },
+    "2612.47134": {
+        "title": "Stellar mass assembly in the first 700 Myr: rest-frame optical constraints at $z_\\mathrm{spec} \\sim 7.5-14.5$ from full-depth JWST/MIRI imaging",
+        "authors": [
+            "M. Sharma",
+            "M. Stefanon",
+            "I. Labb\u00e9",
+            "N. S. Martis",
+            "R. J. Bouwens",
+            "D. Marchesini",
+            "A. Muzzin",
+            "P. A. Oesch",
+            "K. A. Suess"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.47134v1/depth5sig_mag_grid.png",
+                "caption": "Figure 1: Total point source $5\\sigma$ depth maps (AB mag; Section\u00a0II.1)\nfor each field and band. Circles mark the sample sources, and $N$ is their number\nwithin each footprint."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47134v1/jwst_emission_lines_obswave_vs_z.svg",
+                "caption": "Figure 2: Observed wavelength of the rest-frame optical emission\nfeatures as a function of redshift. Grey\nhorizontal bands mark the F444W, F560W, F770W, and F1000W bandpasses, with\nedges at $50$% of peak transmission. Solid vertical line pairs mark the edges\nof the four redshift bins, colour coded blue ($z=7.50$\u2013$8.40$), dark grey\n($z=8.40$\u2013$9.03$ continuum bin), red ($z=9.14$\u2013$11.38$), and yellow\n($z=12.55$\u2013$15.55$). Hatching marks the filter cells where a feature lies within\nthe band for at least $20$% of the bin\u2019s redshift extent."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47134v1/muv_z_joint.png",
+                "caption": "Figure 3: $M_{\\mathrm{UV}}$\u2013redshift distribution of the full spectroscopic\nsample. Coloured symbols show our sources, filled where detected at $>2\\sigma$ in\nat least one MIRI band (F560W, F770W or F1000W) and open otherwise. For comparison,\nlight grey points show JWST sources from the DAWN JWST Archive2\nwith NIRSpec redshifts of the highest quality grade or, in our six fields,\nphotometric redshifts uncertain by less than $\\sim 0.5$. Their $M_{\\mathrm{UV}}$ is\ntaken from the band nearest rest-frame $1500$\u00a0\u00c5, and lensed sources are corrected\nfor magnification as in Section\u00a0III.2. The top panel shows the number\nof our sources in each redshift bin, and the right-hand panel the $M_{\\mathrm{UV}}$\ndistribution of the full sample (grey) and of each redshift bin (coloured)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47134v1/muv_z_subbins.png",
+                "caption": "Figure 4: $M_{\\mathrm{UV}}$\u2013redshift distribution of the members of the three\nredshift bins stacked in $M_{\\mathrm{UV}}$ sub-bins, $z=7.50$\u2013$8.40$, the\n$z=8.40$\u2013$9.03$ continuum bin and $z=9.14$\u2013$11.38$ from left to right,\nwith symbols as in Figure\u00a03. The step outline, in the colour of\neach bin, spans the luminosity range of each sub-bin, and its length, read on the\nshared top axis, gives the number of members. Dotted lines mark the sub-bin edges\n(Appendix\u00a0H and Table\u00a02)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47134v1/stacks_zbins.png",
+                "caption": "Figure 5: Median stacked MIRI images for the four redshift bins. Rows correspond\nto the redshift bins $z=7.50$\u2013$8.40$, $z=8.40$\u2013$9.03$, $z=9.14$\u2013$11.38$\nand $z=12.55$\u2013$15.55$ from top to bottom. Columns show the three MIRI bands\nF560W, F770W and F1000W from left to right. The number of sources contributing\nto each stack is indicated in the upper right of each panel ($N$). Each row\nis annotated at the lower left with its bin median redshift. Each panel is\n$3.24\\arcsec\\times 3.24\\arcsec$, with north up and east left."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47134v1/stacks_muv.png",
+                "caption": "Figure 6: As Figure\u00a05, for the $z=8.40$\u2013$9.03$ continuum bin\nsubdivided by $M_{\\mathrm{UV}}$, rows from brightest (top) to faintest (bottom), each\nannotated with its median $M_{\\mathrm{UV}}$ value."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47134v1/sed_combined.png",
+                "caption": "Figure 7: Median stacked spectral energy distributions with the Continuity-bursty\nbagpipes fits for the four redshift bins (left, Table\u00a01)\nand the four $M_{\\mathrm{UV}}$ sub-bins of the $z=8.40$\u2013$9.03$ continuum\nbin (right, edges as in Table\u00a02). Filled black circles show\nthe stacked NIRCam and MIRI photometry (downward arrows mark $2\\sigma$ upper limits), solid curves show the posterior median\nspectra, and shaded curves show the filter transmissions (grey for NIRCam and dark\ngrey for MIRI). Insets show the star-formation histories against lookback time $t_{\\mathrm{lb}}$. Fits use measured H$\\beta$ and [O\u00a0III] fluxes at $$z<9.03$$,\npredicted fluxes at $$z=9.14$$\u2013$$11.38$$ (Section\u00a0III.3.2), and\nphotometry alone at $z=12.55$\u2013$15.55$. In each line constrained panel, the open\ndiamond shows the line band (F444W at z<9.03 and F560W at z=9.14\u201311.38)\nwith the H$\\beta$ and [O\u00a0III] contribution removed, as a continuum reference\nthat is not fitted."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47134v1/ml_bins.svg",
+                "caption": "Figure 8: Stellar mass against $M_{\\mathrm{UV}}$ in the four redshift bins, from\nthe fiducial Continuity-bursty fits, with symbols as in the legend of (d).\nPlus signs mark the line constrained sources in (a) and (b), and crosses those\nfitted to the photometry alone. The medians use the line constrained sources\nin (a) and (b) and the photometry only fits in (c) and (d). The solid line\nin (a)\u2013(c) marks the Monte Carlo fit through the $M_{\\mathrm{UV}}$ sub-bin\nstacks, with its $16$\u2013$84$ percentile band. The dashed line in (a) and (b) marks\nthe fit through the line constrained sources (Section\u00a0IV.1), and\nthe dotted line repeats it without the AGN candidates of Appendix\u00a0D,\ncircled in the colour of each panel. Panel (c) has no dashed line, its sources being photometry\nonly and its stacks using predicted line fluxes, and (d) has no sub-bins and\nno fit of its own. A dark grey line repeats the continuum bin relation in (a),\n(c) and (d). The top axes convert $M_{\\mathrm{UV}}$ to an observed UV star-formation\nrate (Kennicutt and Evans 110, Kroupa IMF, no dust correction). Grey lines\nshow the relations of Santini et al. [165] and Rojas-Ruiz et al. [163]\nand, converted from main sequences (Section\u00a0IV.1.5),\nCole et al. [45] ($\\mathrm{SFR_{100}}$ and $\\mathrm{SFR_{10}}$) and\nCiesla et al. [44]."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47134v1/ml_norm_evolution.svg",
+                "caption": "Figure 9: Normalisation of the $M_{*}$\u2013$M_{\\mathrm{UV}}$ relation\nat $M_{\\mathrm{UV}}=-20$ with redshift, with colours as in\nFigure\u00a02. Filled squares show the\nthree bins with sub-bin fits ($16$\u2013$84$ percentile bars) and the open square\nshows the $\\langle z\\rangle=13.9$ bin shifted to the pivot along the continuum\nbin slope. Its inner bar marks the mass error and the thin outer bar adds\nthe slope error. Horizontal bars span the member redshifts. The solid line\nand grey $1\\sigma$ band show the fit through the three sub-bin points (dotted\nwhere continued to higher redshift), and the dashed line and light grey band\nshow the fit through all four (Section\u00a0IV.1.3). Published relations [175, 177, converted to the Kroupa IMF, the first with\nredshift bin bars] and the median\nof the fiducial Shark semi-analytic model [125] are shown\nas labelled. Purple lines mark published fits with their error bands [165]. Brown curves show the $$10$0$\u00a0Myr (solid)\nand 10\u00a0Myr (dash-dotted) main sequence of Simmonds et al. [173] (Section\u00a0IV.1.5), faded beyond $z=9$.\nUncertainties are statistical, for the Continuity-bursty SFH."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47134v1/ml_before_after.svg",
+                "caption": "Figure 10: Stellar mass versus UV absolute magnitude for the four SFH models,\nContinuity-bursty (dark grey) and Continuity-smooth (blue), with Constant$+$Burst\n(yellow) and Gaussian Process (red). The upper row is the $\\langle z\\rangle=7.9$\nbin and the lower the $\\langle z\\rangle=8.7$ continuum bin. The left column\nshows the fits to the photometry alone and the right column the fits with\nthe measured H$\\beta$ and [O\u00a0III] line fluxes included. Open circles\nwith error bars are the $M_{\\mathrm{UV}}$ sub-bin stacks fitted under each model,\nthe Continuity-bursty points drawn larger and in front. Lines are the Monte\nCarlo relations and the shaded regions their $16$\u2013$84$ percentile ranges. Top axis\nof the upper row as in Figure\u00a08. Grey lines in every\npanel show the $M_{*}$\u2013$L_{\\mathrm{UV}}$ relations from Santini et al. [165]."
+            }
+        ],
+        "abstract": "We characterise the stellar mass assembly of galaxies during the first $\\sim 700$ Myr using full-depth JWST/MIRI imaging at 5.6-10 $\\mu$m, combining all publicly available observations and 1.1-4.4 $\\mu$m NIRCam imaging across six legacy fields. Our sample includes 185 spectroscopically confirmed galaxies at $z \\sim 7.5-14.5$. At these redshifts MIRI probes the rest-frame optical, which constrains the stellar mass. We median stack the sample in bins of redshift and absolute UV magnitude ($M_\\mathrm{UV}$). The spectroscopic redshifts prevent a single photometric band from mixing line dominated and continuum only measurements, ensuring the correct interpretation of the observed colours. We find that the normalisation of the $M_*-M_\\mathrm{UV}$ relation shows no significant evolution across $z \\sim 7.5-14.5$ and lies up to $\\sim 1.0$ dex below the published JWST relations that reach $M_\\mathrm{UV} = -20$. Adding archival NIRSpec H$\\beta$ and [OIII]$\\lambda\\lambda$4959,5007 fluxes to our stacked spectral energy distribution fits at $z \\lesssim 9$ reduces the spread in stellar mass at $M_\\mathrm{UV} = -20$ across star-formation histories (SFHs) by $\\sim 25-45$%. At these redshifts, the $M_*-L_\\mathrm{UV}$ slopes of the stacks remain within $1\\sigma$ of unity under four SFHs, with or without line constraints. The dust-corrected UV-based specific star-formation rate shows no significant evolution with cosmic time at $\\sim 33\\,\\mathrm{Gyr}^{-1}$ and is higher than the specific halo mass accretion rate at $z \\lesssim 10$. These results suggest that the stellar mass per unit UV luminosity of early galaxies is established by $z \\sim 14$ within the uncertainties, and more securely by $z \\sim 10$, with young, bursty star formation dominating the observed light, although outshining allows an older underlying component.\n    "
+    },
+    "2612.45433": {
+        "title": "Revisiting V375 Cep and NGC 7142 in the Gaia Era: An Eclipsing Binary and Its Open Cluster Environment",
+        "authors": [
+            "G\u00f6khan Y\u00fccel",
+            "Eric L. Sandquist",
+            "Remziye Canbay",
+            "Matthew Shetrone",
+            "Volkan Bak\u0131\u015f",
+            "Sel\u00e7uk Bilir"
+        ],
+        "keywords": "\\uat{Detached binary stars",
+        "figures": [
+            {
+                "url": "figures/2612_45433/Fig01.png",
+                "caption": "Stellar number counts as a function of the Gaia $G$-band magnitude, used to determine the photometric completeness limit (panel a). The vertical dashed line indicates the adopted photometric completeness limit of $G=20.5$ mag"
+            },
+            {
+                "url": "figures/2612_45433/Fig_02.png",
+                "caption": "Astrometric (upper panels) and astrophysical (lower panels) properties of NGC\\,7142. (a) Distribution of the 568 probable cluster members ($P \\geq 0.50$) in equatorial coordinates, where the blue dashed lines indicate the median cluster center. (b) Proper-motion distribution of the same stars in the $(\\mu_{\\alpha"
+            },
+            {
+                "url": "figures/2612_45433/NGC7142_Color_Excess_diagram.png",
+                "caption": "Spatial distribution of the $E(B-V)$ color excesses toward the 568 member stars of NGC\\,7142 in equatorial coordinates. White circles indicate the positions of the cluster members, while the red plus sign marks the cluster center and the orange star symbol denotes V375\\,Cep. The color-coded surface was constructed by interpolating the color excesses at the stellar positions, while the black contours trace regions of equal reddening. The horizontal color bar at the top indicates $E(B-V)$ in magnitudes."
+            },
+            {
+                "url": "figures/2612_45433/NGC7142_binary_fraction.png",
+                "caption": "Photometric binary analysis for NGC\\,7142. Panel (a) presents the CMD of the selected main-sequence members, with the solid curve representing the fitted single-star ridge line. The dashed and dotted curves correspond to $q=1$ and $q=0.5$, respectively, while the triangles mark the photometric binary candidates, color-coded according to their mass ratios. Panel (b) shows the distribution of the $\\Delta G$ offsets from the single-star ridge line. The vertical lines indicate the photometric offsets corresponding to different mass ratios, while the shaded region defines the adopted binary-selection interval ($0.5\\leq q\\leq1$). Panel (c) displays the cumulative $\\Delta G$ distribution, where the vertical arrow between the adopted selection boundaries illustrates the fraction of stars classified as photometric binaries."
+            },
+            {
+                "url": "figures/2612_45433/rvlcplot.png",
+                "caption": "Observed RVs with best-\ufb01tting RV curves and photometric data with LC modeling. Red and blue filled circles represent the RVs of the primary and secondary components of V375\\,Cep, respectively. In the LC panel, blue, green, red, and gray dots represent the Johnson-$B$, Johnson-$V$, Cousins-$R$, Cousins-$I$ data, respectively, and the black curves are the best LC model for each photometric data set. Each LC was shifted on the y-axis to increase visibility."
+            },
+            {
+                "url": "figures/2612_45433/V_band_MCMC.png",
+                "caption": "The corner plot of the posteriors for the fundamental parameters of V375\\,Cep for the $V$ filter."
+            },
+            {
+                "url": "figures/2612_45433/Disentangle.png",
+                "caption": "The spectra of the individual components were obtained through spectral disentangling and are shown alongside the observed composite spectrum. Black, red, and blue spectra represent the composite spectrum, the spectrum of the primary component, and the spectrum of the secondary component, respectively."
+            },
+            {
+                "url": "figures/2612_45433/lines.png",
+                "caption": "The upper panel presents a selected region from the primary component, highlighting the spectral lines used for chemical abundance analysis. The lower panel represents the disentangled spectrum of the primary component with the SP\\_Ace model."
+            },
+            {
+                "url": "figures/2612_45433/V375Cep_SED.png",
+                "caption": "Comparison of the observed broadband SED of V375\\,Cep, shown as $\\lambda F_\\lambda$, with reddened and unreddened Kurucz model-atmosphere spectra and Planck functions. The adopted parameters are $T_{\\rm eff,1"
+            },
+            {
+                "url": "figures/2612_45433/primary_hr_default.png",
+                "caption": "The evolutionary tracks of the primary and secondary components of V375\\,Cep are shown in the $\\log (L/L_{\\odot"
+            }
+        ]
+    },
+    "2612.46597": {
+        "title": "Blind full-sky reconstruction of Galactic synchrotron polarization from Planck PR4 data with GNILC",
+        "authors": [
+            "Md Ishaque Khan",
+            "Mathieu Remazeilles",
+            "R.B. Barreiro"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46597v1/needlet_windows_forPaper.svg",
+                "caption": "Figure 1: The six needlet windows used in this work, together with the output Gaussian beam transfer function corresponding to an FWHM of $34^{\\prime}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46597v1/dimensionsky_E_j1.png",
+                "caption": "Figure 2: Signal-subspace dimension maps derived from the Planck PR4 data, showing the number of eigenmodes $m^{(j)}(\\hat{n})$ retained by the AIC at each sky location and needlet scale $j=1,\\ldots,6$, representing the effective number of independent foreground and CM$B$ components. The top two rows show the $E$-mode results, and the bottom two rows show the B-mode results."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46597v1/dimensionsky_E_j2.png",
+                "caption": "Figure 2: Signal-subspace dimension maps derived from the Planck PR4 data, showing the number of eigenmodes $m^{(j)}(\\hat{n})$ retained by the AIC at each sky location and needlet scale $j=1,\\ldots,6$, representing the effective number of independent foreground and CM$B$ components. The top two rows show the $E$-mode results, and the bottom two rows show the B-mode results."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46597v1/dimensionsky_E_j3.png",
+                "caption": "Figure 2: Signal-subspace dimension maps derived from the Planck PR4 data, showing the number of eigenmodes $m^{(j)}(\\hat{n})$ retained by the AIC at each sky location and needlet scale $j=1,\\ldots,6$, representing the effective number of independent foreground and CM$B$ components. The top two rows show the $E$-mode results, and the bottom two rows show the B-mode results."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46597v1/dimensionsky_E_j4.png",
+                "caption": "Figure 2: Signal-subspace dimension maps derived from the Planck PR4 data, showing the number of eigenmodes $m^{(j)}(\\hat{n})$ retained by the AIC at each sky location and needlet scale $j=1,\\ldots,6$, representing the effective number of independent foreground and CM$B$ components. The top two rows show the $E$-mode results, and the bottom two rows show the B-mode results."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46597v1/dimensionsky_E_j5.png",
+                "caption": "Figure 2: Signal-subspace dimension maps derived from the Planck PR4 data, showing the number of eigenmodes $m^{(j)}(\\hat{n})$ retained by the AIC at each sky location and needlet scale $j=1,\\ldots,6$, representing the effective number of independent foreground and CM$B$ components. The top two rows show the $E$-mode results, and the bottom two rows show the B-mode results."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46597v1/dimensionsky_E_j6.png",
+                "caption": "Figure 2: Signal-subspace dimension maps derived from the Planck PR4 data, showing the number of eigenmodes $m^{(j)}(\\hat{n})$ retained by the AIC at each sky location and needlet scale $j=1,\\ldots,6$, representing the effective number of independent foreground and CM$B$ components. The top two rows show the $E$-mode results, and the bottom two rows show the B-mode results."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46597v1/dimensionsky_B_j1.png",
+                "caption": "Figure 2: Signal-subspace dimension maps derived from the Planck PR4 data, showing the number of eigenmodes $m^{(j)}(\\hat{n})$ retained by the AIC at each sky location and needlet scale $j=1,\\ldots,6$, representing the effective number of independent foreground and CM$B$ components. The top two rows show the $E$-mode results, and the bottom two rows show the B-mode results."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46597v1/dimensionsky_B_j2.png",
+                "caption": "Figure 2: Signal-subspace dimension maps derived from the Planck PR4 data, showing the number of eigenmodes $m^{(j)}(\\hat{n})$ retained by the AIC at each sky location and needlet scale $j=1,\\ldots,6$, representing the effective number of independent foreground and CM$B$ components. The top two rows show the $E$-mode results, and the bottom two rows show the B-mode results."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46597v1/dimensionsky_B_j3.png",
+                "caption": "Figure 2: Signal-subspace dimension maps derived from the Planck PR4 data, showing the number of eigenmodes $m^{(j)}(\\hat{n})$ retained by the AIC at each sky location and needlet scale $j=1,\\ldots,6$, representing the effective number of independent foreground and CM$B$ components. The top two rows show the $E$-mode results, and the bottom two rows show the B-mode results."
+            }
+        ],
+        "abstract": "We apply the Generalized Needlet Internal Linear Combination (GNILC) method, a blind needlet-based technique that suppresses noise and the CMB, to the seven polarized Planck PR4 channels (30-353 GHz) to reconstruct diffuse Galactic polarized synchrotron emission at 30 and 44 GHz. This is the first application of GNILC to polarized synchrotron, and it yields blind, non-parametric templates that assume no foreground spectral model. Before applying GNILC, we mask and inpaint 26 bright polarized compact sources in the LFI maps. The resulting full-sky $Q$ and $U$ maps have a uniform resolution of $34'$ and come with pixel-wise uncertainty maps. They reduce the noise power by one to two orders of magnitude at $\\ell>100$ relative to the PR4 maps while preserving the large-scale synchrotron signal. Residual CMB contamination is consistent with zero in $B$ modes and suppressed by $\\sim 48\\%$ in $E$ modes. From the 30 and 44 GHz GNILC maps we derive a full-sky map of the synchrotron spectral index in 48 regions (with coarse $\\sim 29^\\circ$ resolution), in which every region is constrained by Planck data alone, without priors on the spectral index or ancillary data. The recovered values range from $-3.56$ to $-2.73$, with a sky-averaged value of $\\bar\\beta = -3.20 \\pm 0.01\\,(\\mathrm{stat}) \\pm 0.05\\,(\\mathrm{sys})$ and a region-to-region scatter of $0.20$, indicating genuine spatial variations. The spectrum is flatter along the Galactic plane and steeper at high latitudes, in the Spur and towards the Galactic centre. The synchrotron $B$-to-$E$ ratio is $\\simeq 0.21$ and remains stable across different sky regions. We also find a synchrotron $EB$ correlation that departs from zero over nearly the full sky but is concentrated in the Galactic centre. The GNILC maps, their uncertainties and 600 realizations of the projected residuals will be made public.\n    "
+    },
+    "2612.47069": {
+        "title": "Why Inner Globular Clusters Host More X-Ray Binaries",
+        "authors": [
+            "Sayantan Bhattacharya",
+            "Sudip Bhattacharyya"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.47069v1/fig_image.png",
+                "caption": "Figure 1: Compact GCs emit more X-rays. (a) Chandra 0.5\u20137\u2009keV image of NGC\u00a04649 with the 341 globular clusters used here. The size of each circle is proportional to the half-light radius of the GC. Thick orange circles mark GCs with an X-ray excess above $3\\sigma$. The extended glow is hot gas, which hides faint sources near the center. (b) Mean X-ray image of the more compact GC in 1992 pairs from all galaxies; the two GCs of a pair are neighbors in luminosity among the GCs of the same galaxy and color class. This pairing uses nearly all GCs, unlike the stricter one of Table\u00a03. (c) The same for the more extended GC of each pair. The compact GCs are brighter on average by a factor of about 1.5, and 261 of them have an individual source against 176 of the extended ones. See Section\u00a04.2."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47069v1/fig_rates.svg",
+                "caption": "Figure 2: The radial trend in X-ray binaries is the size trend of the GCs. (a) Number of LMXBs per GC against half-light radius, for GCs of the same luminosity, color and galactocentric radius. The line is the fitted power law, with its $1\\sigma$ range shaded. (b) The same against galactocentric radius. For GCs of the same luminosity and color (filled circles), the number falls outward, as predicted from the measured GC sizes alone (dashed line). When GCs of the same size are compared (open squares), no trend is left. Values are relative to the average GC. See Section\u00a04.1."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47069v1/fig_test.svg",
+                "caption": "Figure 3: Simulated X-ray images recover what we put in. Each open symbol is one set of simulated images, analyzed like the real data. LMXBs were added with no dependence on size or radius (triangles), with a dependence on size only (circles), or on both (squares). (a) Fitted exponents of size and radius. (b) Radial exponent with and without size in the fit. The observed values (stars, with $1\\sigma$ errors) lie among the simulations in which size is the only cause. See Section\u00a05."
+            }
+        ],
+        "abstract": "Low-mass X-ray binaries (LMXBs) form efficiently in globular clusters (GCs) through close stellar encounters. Some studies found that GCs near the center of their galaxy host more LMXBs, while others found little or no dependence on position. This debate, now two decades old, matters because it asks whether the host galaxy can influence these binaries directly. Inner GCs are also more compact, however, which raises their stellar encounter rate and could by itself explain an excess of LMXBs. Our aim is to determine which is the cause, position or size. We measured the X-ray emission of 3999 GCs in 17 galaxies of the Virgo and Fornax galaxy clusters with Chandra, and used new GC sizes (half-light radii) from Hubble images. We first compared GCs of the same optical luminosity and color, which trace GC mass and metallicity. Those at a projected distance of 1 kpc from the galaxy center host about twice as many LMXBs as those at 10 kpc. When we also compared GCs of the same half-light radius, this radial trend disappeared on average, although luminous and faint GCs differ at the $3\\sigma$ level. The number of LMXBs increases with the stellar encounter rate, estimated from GC mass and half-light radius. For the average GC, this resolves the debate: inner GCs do host more LMXBs, but because they are more compact, not because of their position. The host galaxy therefore influences the LMXB population of its GCs mainly by setting their sizes.\n    "
+    },
+    "2612.47151": {
+        "title": "Euclid DR1 Legacy Science on Ultracool Dwarfs: A Photometric Study of the Wide Survey",
+        "authors": [
+            "M. \u017derjal",
+            "N. Vitas",
+            "J. Olivares",
+            "C. Dominguez-Tagle",
+            "S. Tsilia",
+            "E. L. Mart\u00edn",
+            "N. Lodieu",
+            "R. Tata",
+            "B. Riaz",
+            "N. Hu\u00e9lamo",
+            "S. Mu\u00f1oz Torres",
+            "N. Sedighi",
+            "N. Phan-Bao",
+            "J.-Y. Zhang"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.47151v1/mumax_minus_mag_and_magnitude_histogram.png",
+                "caption": "Figure 1: Top: Distributions of the $I_{\\mathrm{E}}$, $Y_{\\mathrm{E}}$, $J_{\\mathrm{E}}$, and $H_{\\mathrm{E}}$ magnitudes in the point-source catalogues of the EWS (solid lines) and EDS (dashed lines). Except for $Y_{\\mathrm{E}}$, the distributions are double-peaked. The fainter $J_{\\mathrm{E}}$ peak lies just beyond 24\u2009mag in the EWS and at 25.5\u201326\u2009mag in the EDS; in the EWS, this is where extragalactic sources are densest (bottom panel).\nBottom: Morphology parameter mumax_minus_mag against $J_{\\mathrm{E}}$ for a random subsample of 5 million EWS sources (grey) and for the reference set, colour-coded by spectral type. The horizontal lines mark the point-source selection, $-3.5<\\texttt{mumax\\_minus\\_mag}<-2.5$. Around 17% of the T dwarfs in the reference set lie outside this range, most of them at $\\texttt{mumax\\_minus\\_mag}\\approx-1.2$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47151v1/yh_yj_cuts.png",
+                "caption": "Figure 2: The spectroscopically confirmed sample of Vitas and others (2027) (blue dots) extends beyond the colours of the rest of the reference set (Sec.\u20092.2). We removed these outliers with two simple colour cuts (dashed lines)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47151v1/figures/colour_colour_space_overlap_UCD_and_gx_and_qso_reference_set.png",
+                "caption": "Figure 3: Optical and near-infrared colour\u2013colour diagrams in the Euclid bands. In the NISP colours alone, UCDs largely overlap with extragalactic objects, except for the late-T dwarfs; including the VIS band breaks this degeneracy. The exception is high-redshift and reddened quasars, which cover the entire UCD region of the parameter space. The grey density map shows objects with $\\mathrm{S/N}(I_{\\mathrm{E}})>100$ and reveals unusual linear overdensities in the NISP colours, probably caused by saturation."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47151v1/compilation_SpT_histogram2.svg",
+                "caption": "Figure 4: Histogram of spectral types of the reference objects. Some objects were identified by more than one source; we colour code them by the paper that first identified it: the UltracoolSheet (Best et al. 2025), Dominguez-Tagle et al. (2026), Kiwy et al. (2026), Gagn\u00e9 et al. (2026), Cepeda-Arroita and Rebolo (2026), Zheng and Gu (2026), and Vitas and others (2027)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47151v1/figures/bluebottle_ucd_benchmarks_and_peculiars_v10.png",
+                "caption": "Figure 5: Reference objects in the $I_{\\mathrm{E}}-Y_{\\mathrm{E}}$ versus $Y_{\\mathrm{E}}-H_{\\mathrm{E}}$ diagram, colour-coded by spectral type. The UCDs occupy a triangular region of colour\u2013colour space: late-T and Y dwarfs (open circles) turn blue in $I_{\\mathrm{E}}-Y_{\\mathrm{E}}$, and the latter overlap with extremely metal-poor objects (open squares) in the shaded Y + subdwarf region. WISE0414 is a binary candidate (Sec.\u20094.8.5) and plotted with two squares of similar colours. Unusually red L dwarfs have near-infrared colours redder than expected for their spectral types. The grey density map shows the M-dwarf branch, and the teal line the empirical colour relation of Sec. 4.5.1."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47151v1/paper_spt_vs_pht.png",
+                "caption": "Figure 6: Comparison between the reference spectral types (SpT) and photometric types (PhT) from this work. The red lines show 1:1 relation and $\\pm 1$ subtype. The bottom plot shows the difference between the computed and the literature values.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47151v1/PhT_YH_uncertainty.png",
+                "caption": "Figure 7: $Y_{\\mathrm{E}}-H_{\\mathrm{E}}$ as a function of PhT, colour-coded by the PhT uncertainty. T dwarfs have smaller uncertainties than L dwarfs, because their colours change more steeply with spectral type, whereas the colours of L dwarfs change only slowly, so that neighbouring subtypes are hard to tell apart."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47151v1/paper_magnitude_histograms.png",
+                "caption": "Figure 8: Magnitude distributions of the EWS candidates with $\\mathrm{S/N}(I_{\\mathrm{E}})\\geq 2$ and $<2$, and of the input catalogue: $J_{\\mathrm{E}}$ (left) and $I_{\\mathrm{E}}$ (middle). Right: $J_{\\mathrm{E}}$ against $I_{\\mathrm{E}}$ for the same three samples. At the faint end, the input catalogue shows wings that may partly cause the bimodal shape of its magnitude distribution."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47151v1/decontamination.png",
+                "caption": "Figure 9: Photometric type of UCD with respect to their brighthess and colour reveals a faint contaminating population. The $J_{\\mathrm{E}}$ magnitude distribution is clearly bimodal for late M and early Ls, as well as the T population. We removed this objects with a linear cut. The candidates are consistent with the typical $Y_{\\mathrm{E}}-H_{\\mathrm{E}}$ colour for their spectral type (the reference set is shown with orange dots). An exception are late M and early L objects that extend to bluer colours and might be contaminants.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47151v1/cc_L.png",
+                "caption": "Figure 10: Distribution of the L dwarf candidates in the $Y_{\\mathrm{E}}-H_{\\mathrm{E}}$ versus $J_{\\mathrm{E}}-H_{\\mathrm{E}}$ plane. The group on the left, at $Y_{\\mathrm{E}}-H_{\\mathrm{E}}<0.3$, consists of M dwarfs that were photometrically misclassified as L dwarfs. It appears among the candidates and in the spectroscopically confirmed sample, whose spectra show that these objects are M dwarfs, but not in the rest of the reference set. Their colours of $Y_{\\mathrm{E}}-J_{\\mathrm{E}}\\lesssim 0.3$ also correspond to M dwarfs (Fig.\u200915)."
+            }
+        ],
+        "abstract": "We present the first photometric catalogue of ultracool dwarf (UCD) candidates from the Euclid Wide Survey (EWS), covering about 1900 deg$^2$ in \\textit{Euclid} Data Release 1 (DR1). It contains 26577 L and 1487 T dwarf candidates, most of which are new: 84% of the L dwarfs and 73% of the T dwarfs have no counterpart in the literature. We selected the candidates with Gaussian mixture models of UCDs and of background sources in the colour-colour space of all four Euclid bands, $I_\\mathrm{E}$, $Y_\\mathrm{E}$, $J_\\mathrm{E}$, and $H_\\mathrm{E}$, trained on known UCDs with spectral types from Euclid spectra and from the literature, and estimated photometric spectral types from the same colours. The catalogue reaches about 1 kpc for early L dwarfs and 200 pc for early T dwarfs. In the 53 deg$^2$ of the deeper Euclid Deep Survey (EDS), we found a further 5326 L dwarf and 1423 T dwarf candidates, which reach about 2 kpc for early L dwarfs and 500 pc for T dwarfs. We derived scale heights of the Galactic thin disc of $317\\pm9$ pc for M7-M9 dwarfs, $263\\pm16$ pc for L0-L3 dwarfs, and $190\\pm24$ pc for L4-L9 dwarfs. We also derived improved spectral type-colour relations in the Euclid bands. The size of the sample allowed us to characterise structure in the UCD sequence with much better statistics than before: a sharp drop in the number of objects later than L3 at the stellar/substellar boundary, a population of unusually red L dwarfs, and a gap in the mid-T dwarf sequence that suggests a rapid evolutionary phase after the clouds clear.\n    "
+    }
+}

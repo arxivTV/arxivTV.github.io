@@ -1,1 +1,762 @@
-{}
+{
+    "2612.45416": {
+        "title": "On the equilibrium and stability of rapidly and uniformly rotating stars",
+        "authors": [
+            "Eric R. Coughlin",
+            "Ananya Bandopadhyay"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.45416v1/rssols_p3ZAMS-eps-converted-to.png",
+                "caption": "Figure 1: The spherically symmetric, equilibrium Lagrangian displacement as a function of the initial Lagrangian radius (left), and the equilibrium density profile as a function of Eulerian radius (right) for a $0.3M_{\\odot}$ (top), $1M_{\\odot}$ (middle), and $10M_{\\odot}$ (bottom) star. The curves correspond to the dimensionless rotation rates shown in the legend of each panel. For small $\\omega$ the equilibrium displacement satisfies $r_{\\rm s,eq}\\simeq r_{0}$ and the density profile is largely unaffected, but both become increasingly modified as the angular velocity approaches $\\omega_{\\rm crit}$ (the blue curve in each panel), beyond which there are no solutions. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45416v1/rhosols_p3ZAMS-eps-converted-to.png",
+                "caption": "Figure 1: The spherically symmetric, equilibrium Lagrangian displacement as a function of the initial Lagrangian radius (left), and the equilibrium density profile as a function of Eulerian radius (right) for a $0.3M_{\\odot}$ (top), $1M_{\\odot}$ (middle), and $10M_{\\odot}$ (bottom) star. The curves correspond to the dimensionless rotation rates shown in the legend of each panel. For small $\\omega$ the equilibrium displacement satisfies $r_{\\rm s,eq}\\simeq r_{0}$ and the density profile is largely unaffected, but both become increasingly modified as the angular velocity approaches $\\omega_{\\rm crit}$ (the blue curve in each panel), beyond which there are no solutions. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45416v1/rssols_1ZAMS-eps-converted-to.png",
+                "caption": "Figure 1: The spherically symmetric, equilibrium Lagrangian displacement as a function of the initial Lagrangian radius (left), and the equilibrium density profile as a function of Eulerian radius (right) for a $0.3M_{\\odot}$ (top), $1M_{\\odot}$ (middle), and $10M_{\\odot}$ (bottom) star. The curves correspond to the dimensionless rotation rates shown in the legend of each panel. For small $\\omega$ the equilibrium displacement satisfies $r_{\\rm s,eq}\\simeq r_{0}$ and the density profile is largely unaffected, but both become increasingly modified as the angular velocity approaches $\\omega_{\\rm crit}$ (the blue curve in each panel), beyond which there are no solutions. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45416v1/rhosols_1ZAMS-eps-converted-to.png",
+                "caption": "Figure 1: The spherically symmetric, equilibrium Lagrangian displacement as a function of the initial Lagrangian radius (left), and the equilibrium density profile as a function of Eulerian radius (right) for a $0.3M_{\\odot}$ (top), $1M_{\\odot}$ (middle), and $10M_{\\odot}$ (bottom) star. The curves correspond to the dimensionless rotation rates shown in the legend of each panel. For small $\\omega$ the equilibrium displacement satisfies $r_{\\rm s,eq}\\simeq r_{0}$ and the density profile is largely unaffected, but both become increasingly modified as the angular velocity approaches $\\omega_{\\rm crit}$ (the blue curve in each panel), beyond which there are no solutions. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45416v1/rssols_10ZAMS-eps-converted-to.png",
+                "caption": "Figure 1: The spherically symmetric, equilibrium Lagrangian displacement as a function of the initial Lagrangian radius (left), and the equilibrium density profile as a function of Eulerian radius (right) for a $0.3M_{\\odot}$ (top), $1M_{\\odot}$ (middle), and $10M_{\\odot}$ (bottom) star. The curves correspond to the dimensionless rotation rates shown in the legend of each panel. For small $\\omega$ the equilibrium displacement satisfies $r_{\\rm s,eq}\\simeq r_{0}$ and the density profile is largely unaffected, but both become increasingly modified as the angular velocity approaches $\\omega_{\\rm crit}$ (the blue curve in each panel), beyond which there are no solutions. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45416v1/rhosols_10ZAMS-eps-converted-to.png",
+                "caption": "Figure 1: The spherically symmetric, equilibrium Lagrangian displacement as a function of the initial Lagrangian radius (left), and the equilibrium density profile as a function of Eulerian radius (right) for a $0.3M_{\\odot}$ (top), $1M_{\\odot}$ (middle), and $10M_{\\odot}$ (bottom) star. The curves correspond to the dimensionless rotation rates shown in the legend of each panel. For small $\\omega$ the equilibrium displacement satisfies $r_{\\rm s,eq}\\simeq r_{0}$ and the density profile is largely unaffected, but both become increasingly modified as the angular velocity approaches $\\omega_{\\rm crit}$ (the blue curve in each panel), beyond which there are no solutions. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45416v1/xistar_vs_omega-eps-converted-to.png",
+                "caption": "Figure 2: The dimensionless radius of the star relative to the non-rotating radius, $\\xi_{\\star}$, as a function of the dimensionless rotation rate, $\\omega$, for the stars in the legend. The dashed curves are polytropic profiles matched to the bulk stellar properties, i.e., the dashed-orange (dashed-green) is a 5/3-polytrope (4/3-polytrope) matched to the mass and radius of the $0.3M_{\\odot}$ ZAMS ($1M_{\\odot}$ ZAMS) star. The black-dotted curve is the maximum possible value of $\\xi_{\\star}(\\omega)$ beyond which $\\xi_{\\star}$ cannot extend, which comes from balancing the centrifugal and self-gravitational forces at the stellar surface. The maximum $\\xi_{\\star}$ reached at $\\omega_{\\rm crit}$, which is coincident with where each curve ends, is close to, but does not equal, this maximum value."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45416v1/omegacrit_of_mass-eps-converted-to.png",
+                "caption": "Figure 3: Left: the maximum stable angular velocity $\\Omega_{\\rm crit}$, in units of $\\Omega_{\\star}=\\sqrt{GM_{\\star}/R_{\\star}^{3}}$, as a function of stellar mass, for ZAMS, MAMS and TAMS stars. Low-mass stars ($M_{\\star}<0.9M_{\\odot}$) depicted with semi-transparent markers,do not reach MAMS or TAMS within the age of the universe, and are not observationally relevant. Right: the dimensionless radius of the stellar surface (normalized by the original stellar radius $R_{\\star}$) as the angular velocity approaches $\\omega_{\\rm crit}$, for the same stars."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45416v1/xistar_crit-eps-converted-to.png",
+                "caption": "Figure 3: Left: the maximum stable angular velocity $\\Omega_{\\rm crit}$, in units of $\\Omega_{\\star}=\\sqrt{GM_{\\star}/R_{\\star}^{3}}$, as a function of stellar mass, for ZAMS, MAMS and TAMS stars. Low-mass stars ($M_{\\star}<0.9M_{\\odot}$) depicted with semi-transparent markers,do not reach MAMS or TAMS within the age of the universe, and are not observationally relevant. Right: the dimensionless radius of the stellar surface (normalized by the original stellar radius $R_{\\star}$) as the angular velocity approaches $\\omega_{\\rm crit}$, for the same stars."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45416v1/modes_of_omega_p3ZAMS-eps-converted-to.png",
+                "caption": "Figure 4: Top: the first three eigenmodes for the $0.3M_{\\odot}$ star (left), $1M_{\\odot}$ star (middle), and $10M_{\\odot}$ star (right), all at zero-age main sequence, and a rotation rate of $\\omega\\simeq 0$ (orange curves) and $\\omega\\simeq\\omega_{\\rm crit}$ for each star (blue curves). Rotation decreases the mode frequency and places more mode power near the stellar surface compared to the non-rotating state, and in a way that is not simply related to the increased stellar radius, i.e., normalizing the horizontal axis by the expanded stellar radius does not completely remove the enhanced power near the stellar surface, and multiplying the rotating-star eigenvalues by $\\xi_{\\star}^{3/2}$ does not bring them into agreement with the non-rotating eigenvalues. Middle: the lowest-order mode for the star indicated in each panel and the rotation rates indicated in the legend, showing (as implied by the top-row plots) that the modes become increasingly compressed near the stellar surface as the rotation rate increases. Bottom: the first three mode frequencies as a function of rotation for the same three stars as the top and middle rows. As the rotation rate increases, each mode decreases approximately quadratically with the rotation rate."
+            }
+        ],
+        "abstract": "We develop an ``adiabatic spin-up model'' (ASUM) to study the impact of rotation on main sequence stars. The ASUM assumes that fluid elements preserve their entropy upon being torqued to an angular velocity $\\Omega$, and decomposes their Lagrangian displacement into spherically symmetric and aspherical responses. Each response possesses an equilibrium (i.e., time-steady) solution that does not depend on the means by which the star is torqued, and the spherically symmetric equilibrium state does not explicitly rely on the smallness of $\\Omega/\\Omega_{\\star}$, where $\\Omega_{\\star} = \\sqrt{GM_{\\star}/R_{\\star}^3}$ with $M_{\\star}$ ($R_{\\star}$) the stellar mass (irrotational stellar radius). We use this feature to show that there is a critical angular velocity, $\\Omega_{\\rm crit}$, above which solutions for the spherically symmetric response do not exist and that we identify as the maximum rotation rate of the star. We find $\\Omega_{\\rm crit}/\\Omega_{\\star} = 0.64+0.13\\left(M_{\\star}/M_{\\odot}-0.3\\right)$ for $0.3 \\le M_{\\star}/M_{\\odot} \\le 1.5$, and $\\Omega_{\\rm crit}/\\Omega_{\\star} = 0.80 \\pm 0.02$ for all $M_{\\star} > 1.5 M_{\\odot}$, independent of stellar mass and age (up to at least $15 M_{\\odot}$). We also show that high-mass stars ($\\gtrsim 1 M_{\\odot}$) satisfy $R_{\\rm equator}/R_{\\rm pole} \\simeq 4/3$ at $\\Omega_{\\rm crit}$, where $R_{\\rm equator}$ ($R_{\\rm pole}$) is the equatorial (polar) radius. The ASUM-predicted $\\Omega_{\\rm crit}$ ($R_{\\rm equator}/R_{\\rm pole}$) is therefore substantially larger (smaller) than the Roche value of $\\sim 0.54\\, \\Omega_{\\star}$ ($1.5$). These results have numerous theoretical and observational implications, and we discuss those relevant to Be stars and repeating partial tidal disruption events.\n    "
+    },
+    "2612.45992": {
+        "title": "Macroscopic handedness of neutron stars: From magnetic helicity to signed spin-kick correlations via neutrino transport",
+        "authors": [
+            "Naoki Yamamoto"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "figures/2612_45992/ray_geometry.png",
+                "caption": "Geometry of a neutrino ray through the emitting sphere. The coordinate $s$ measures the signed distance along the ray from the point closest to the center ${\\rm O"
+            },
+            {
+                "url": "figures/2612_45992/spin_kick.png",
+                "caption": "Magnetic handedness and neutrino-induced spin-kick helicity in the optically thin limit. Blue lines and orange loops represent the poloidal and toroidal magnetic fields, respectively.  The arrows below each sphere indicate the directions of $\\bm P_\\chi$ and $\\bm J_\\chi$ for $\\eta_\\chi>0$."
+            }
+        ]
+    },
+    "2612.46074": {
+        "title": "Rebrightening in GRB afterglows from density jumps encountered by coasting ejecta",
+        "authors": [
+            "Jie Hu",
+            "Jin-Jun Geng",
+            "Hendrik J. van Eerten",
+            "Xue-Feng Wu"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46074v1/fig01_initial_regions.svg",
+                "caption": "Figure 1: Reference four-region structure formed when the cold shell begins to sweep up the wind, used to relate its initial parameters to the speed of the forward-shocked fluid. Region 1 is the unshocked external medium, region 2 the shocked wind behind the FS, region 3 the ejecta shocked by the initial reverse shock RS1, and region 4 the unshocked shell. CD1 separates regions 2 and 3. Pressure and radial velocity are continuous across the contact. The cone represents a radial jet sector; arrows at the shocks indicate propagation in the contact-discontinuity frame. Radial widths are not to scale. Density, internal energy density and pressure in the schematic are comoving quantities."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46074v1/fig02_spike_formation.svg",
+                "caption": "Figure 2: Initial evolution of the finite shell. Panels (a)\u2013(d) show the initial shell and its subsequent compression and rarefaction at $t_{\\rm lab}=(0.334,1.461,2.878,4.868)\\times 10^{6}\\,\\mathrm{s}$, using the simulation laboratory clock. Black solid, blue dashed and red dotted curves denote comoving density, pressure and fluid Lorentz factor, respectively. Density and pressure are in units of $10^{-23}\\,\\mathrm{g\\,cm^{-3}}$ and $10^{-3}\\,\\mathrm{erg\\,cm^{-3}}$. RS1 compresses ejecta behind CD1 into a dense spike. After the shock reaches the rear edge, rarefaction gradually broadens the compressed layer."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46074v1/fig03_reflection.svg",
+                "caption": "Figure 3: Interaction of the second reverse shock with the density spike. The panels show RS2 approaching the dense layer, the formation of transmitted and reflected branches, and the forward propagation of the reflected shock. Purple marks the dense ejecta and blue the shocked external medium. The FS is the outer forward shock, and the IFS is the reflected shock propagating towards it. In the final panel, the labelled re-accelerated material lies immediately behind the IFS. Arrows indicate propagation or acceleration relative to the local fluid. The geometry is schematic."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46074v1/fig04_shock_trajectories.svg",
+                "caption": "Figure 4: Shock trajectories for $\\eta=4$, from the encounter to the IFS\u2013FS merger. Orange traces the incident RS2 and the transmitted reverse shock. Teal and blue mark the IFS and the FS. The pale blue band spans the detected FS layer. The grey curve is the inner boundary of the moving window, with the uncovered domain shaded below it. The RS trace ends near the inner boundary after the transmitted shock has crossed the dense spike and entered the dilute material behind the shell. The horizontal dashed line is the zero-separation reference defined by CD1. The measured CD1 position supplies this reference until $t_{\\rm lab}\\simeq 1.31\\times 10^{7}\\,\\mathrm{s}$; thereafter it continues at a constant velocity fitted to the last fully covered segment. Trajectories are median-binned for display."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46074v1/fig05_wave_profiles.svg",
+                "caption": "Figure 5: Four radial profiles of the RS2\u2013spike interaction for $\\eta=4$. Black and blue curves show normalized density and pressure on the logarithmic left axis; red curves show fluid Lorentz factor on the right axis. Radius is measured relative to the spike at each time. The vertical lines mark the spike, the reverse shock (RS), CD2, the forward shock (FS) and the reflected branch (IFS). The label RS denotes the incident branch in the first panel and the branch transmitted into the ejecta thereafter. In the last panel, the IFS has crossed CD2 and is travelling towards the FS. The normalization is $\\rho_{0}=6.42\\times 10^{-25}\\,\\mathrm{g\\,cm^{-3}}$ and $p_{0}=\\rho_{0}c^{2}$. The CD2\u2013FS region is covered by approximately 42, 74, 139 and 190 radial cells at the four displayed times."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46074v1/fig06_dynamics.svg",
+                "caption": "Figure 6: Fluid Lorentz factors at the forward shock and in the layer behind it. Both panels weight cells by $\\rho^{\\prime}_{i}\\Delta V_{{\\rm lab},i}$, the comoving rest-mass density times the laboratory cell volume. Top: cells selected by the shock indicator $S_{d}$ at the FS in the fourfold encounter, shown from the settled coasting phase ($t_{\\rm lab}=5\\times 10^{5}\\,\\mathrm{s}$) through the IFS\u2013FS merger and subsequent decline. The curve is median-binned and smoothed for display. Bottom: the entire newly shocked external layer between CD2 and the FS, starting when the two boundaries can be distinguished. Time in the lower panel is measured from the encounter."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46074v1/fig07_radiation_origins.svg",
+                "caption": "Figure 7: Origins of the emitting material. Left: shocked wind and ejecta before the density encounter. Right: the flow after the density jump, before RS2 reaches the dense ejecta. The three emitting regions contain previously shocked wind yet to be reprocessed by RS2 (light blue, CD1\u2013RS2), wind already reprocessed by RS2 (orange, RS2\u2013CD2), and material newly swept up by the FS beyond the jump (green, CD2\u2013FS). Purple denotes dense ejecta."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46074v1/fig08_overview_components.svg",
+                "caption": "Figure 8: Multiband response for $\\eta=4$. Left: the evolution from 100 s to 50 ks, separating the FS-related sum from RS-related emission. Right: the encounter interval resolved into previously shocked wind, RS-related material and material swept up beyond the jump. Black is the total and grey dotted curves give the wind control through 40 ks. Blue, orange and red identify the three populations in the order just listed; the purple dashed curve at left is the FS-related sum. The shaded interval at left corresponds to the right-hand panels. Both axes at left and the flux axes at right are logarithmic. RS-related denotes emission associated with RS2."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46074v1/fig09_factors.svg",
+                "caption": "Figure 9: Total multiband light curves for four density contrasts and the continuous-wind control. Shell parameters, microphysics and the opening angle $\\theta_{j}=0.2$ rad are shared; the wind control is shown through 40 ks. The optical recovery is broad and shallow for $\\eta=4$ and becomes a distinct bump at larger contrasts. The optical peaks are similar in height for $\\eta=50$ and 100. The 100-fold model turns over earlier."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46074v1/fig10_enhancement.svg",
+                "caption": "Figure 10: Maximum flux ratio relative to the simultaneous wind-control flux (Eq. (10)). The ordinate is linear for the initial window (4.4\u20138.0 ks) and logarithmic for the delayed window (10\u201340 ks). Colours and symbols distinguish the three bands. The statistic is defined by each time window and therefore need not coincide with an absolute light-curve peak; some radio models are still rising at the final time."
+            }
+        ],
+        "abstract": "Density jumps in the circumburst medium have been proposed to explain gamma-ray burst (GRB) multi-wavelength afterglow rebrightenings, although detailed calculations of Blandford--McKee (BM) decelerating blast waves generally yield a smooth transition instead of a rebrightening. However, recent studies reveal that some GRB jets possess low initial Lorentz factors (tens), delaying the BM phase. Moreover, density jumps remain occasionally invoked to explain anomalous afterglow fluctuations poorly explained by other models. We therefore investigate the interaction of density jumps with ejecta prior to deceleration. Using one-dimensional relativistic hydrodynamic simulations, we follow ejecta with initial Lorentz factors of several tens propagating through a stellar wind into a denser interstellar-like medium, and calculate the multi-band emissions. Upon encountering the density jump, a second reverse shock propagates back through the shocked materials and interacts with the compressed ejecta layer. The resulting transmitted shock enters the ejecta, while the reflected shock transfers energy toward the decelerated front, re-accelerating the forward-shocked fluid. This process produces a delayed optical peak and a longer-lived radio enhancement, accompanied by a shallower X-ray decline. The optical peak is dominated by material swept up beyond the jump, whereas reverse-shocked material contributes primarily at radio wavelengths. We find that the optical recovery morphology is highly sensitive to the density contrast, varying from broad plateaus to distinct bumps. These works illustrate how interactions with density jumps during the coasting phase naturally give rise to chromatic rebrightenings in GRB afterglows.\n    "
+    },
+    "2612.46306": {
+        "title": "Forecasting the MeV Gamma-ray Sky: A Predicted All-Sky Map and a Promising MeV Source Catalog",
+        "authors": [
+            "Minami Urushihara",
+            "Naomi Tsuji",
+            "Yoshiyuki Inoue",
+            "Tsuguo Aramaki",
+            "Charles Lefort",
+            "Michiyasu Nagasawa",
+            "Kanako Narita",
+            "Timothy Wessling-Resnick",
+            "Hiroki Yoneda"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46306v1/fig_cumhist_1_10MeV_byclass.svg",
+                "caption": "(a) "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46306v1/fig_donut_class_detector_gt1e-11_legend_classify.svg",
+                "caption": "(b) "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46306v1/fig4_allsky_map_1e-12_1e-10.png",
+                "caption": "Figure 2: Predicted all-sky map in the 1\u201310 MeV gamma-ray band, using GDE model of [1] and CGB model of COMPTEL [17]. The map is shown in Galactic coordinates with a pixel size of ${\\sim}0.9^{\\circ}$. The color bar shows the flux in the 1\u201310 MeV band per pixel, ranging from $10^{-12}$ to $10^{-10}$ erg cm-2 s-1."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46306v1/fig3b_blazar.svg",
+                "caption": "(a) Blazars"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46306v1/fig3c_pulsar.svg",
+                "caption": "(b) Pulsars/PWNe"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46306v1/fig3d_binary.svg",
+                "caption": "(c) Binaries"
+            }
+        ],
+        "abstract": "The MeV gamma-ray band remains the least explored window in high-energy astrophysics. With COSI scheduled for launch in 2027 and further MeV missions now being proposed, it is timely to make quantitative predictions of the MeV sky. We built an MeV gamma-ray source catalog from the Swift-BAT and Fermi-LAT catalogs, estimated MeV spectra of both cross-matched and unmatched sources, and constructed forecast all-sky maps. We found that 193 sources are brighter than $10^{-11}$ $\\rm erg\\ cm^{-2}\\ s^{-1}$ in the 1-10 MeV gamma-ray band, about twice as many as in the previous cross-match-only study. They are mostly blazars, with pulsars and binaries also included, and these sources are promising targets for future MeV missions.\n    "
+    },
+    "2612.46371": {
+        "title": "Radiation transport in dynamical spacetimes via spherical harmonics",
+        "authors": [
+            "Erik Wessel",
+            "Vasileios Paschalidis"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46371v1/polynomial_flash_comparison.svg",
+                "caption": "Figure 1: The $\\ell=0$ profiles of the planar flash test: initial configuration (dotted line), exact solution at $$t=0.2$$ (dashed line), numerical solutions at t=0.2 for range of grid resolutions (colored lines). All numerical simulations computed with $\\ell_{\\mathrm{max}}=17$. The solution in the white region is zero for $\\ell>8$, so there is nearly no angular error there, and this region is where we measure the error in order to track convergence with spatial resolution."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46371v1/polynomial_flash_convergence.svg",
+                "caption": "Figure 2: Convergence with spatial resolution. The error is the $L^{2}$ norm of the difference between the exact and numerical solutions at every position, divided by the overall $L^{2}$ norm of the exact solution, computed directly with the spherical harmonic coefficients. It is only computed at shared grid points in the white region of Figure\u00a01, which is where the error is dominated by grid truncation error since angular error there is nearly zero. The dashed reference line shows expected second-order convergence."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46371v1/hsX.png",
+                "caption": "Figure 3: Angular intensity patterns of the numerical solution (top), exact solution (middle), and their difference (bottom) for a representative point in the spatial domain at the final simulation frame for the hohlraum test. The error is dominated by the region near the discontinuities at the edge of the bright region."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46371v1/hohlraum_convergence.svg",
+                "caption": "Figure 4: Plot of the convergence of L2 norm of the error at each angular and spatial point, divided by the L2 norm of the exact solution, as a function of band limit for the hohlraum. The error due to the finite angular resolution dominates. This test does not have an expected asymptotic error bound, the dot-dashed line shows a $-1/2$ power law which approximates the code\u2019s performance."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46371v1/hX.png",
+                "caption": "Figure 5: Angular intensity patterns of the $\\ell_{\\mathrm{max}}=28$ numerical solution (top), exact solution (middle), and their difference (bottom) for a representative point in the spatial domain at the final simulation frame for the smoothed hohlraum test."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46371v1/smooth_hohlraum_convergence.svg",
+                "caption": "Figure 6: Convergence with band limit for smoothed hohlraum test. The dashed line shows the expected second-order convergence rate."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46371v1/dim_brighten_convergence.svg",
+                "caption": "Figure 7: Convergence of the time-dilating and time-contracting tests. Dashed reference line shows the expected third-order convergence due to the RK3 time-stepping scheme."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46371v1/spin3DZ.png",
+                "caption": "Figure 8: Numerical solution (top), exact solution (middle), and difference (bottom) at final simulation frame for coordinates spinning about the $z$ axis at $t=1$ with $\\Delta t=0.0025$ and $\\ell_{\\mathrm{max}}=30$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46371v1/spin_convergence.svg",
+                "caption": "Figure 9: Convergence of spinning coordinate tests. The dashed reference line shows the expected third-order convergence due to the RK3 time-stepping scheme."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46371v1/rindX.png",
+                "caption": "Figure 10: Numerical solution (top), e$x$act solution (middle), and difference (bottom) at final simulation frame for Rindler coordinates accelerating along the x axis at $w=1$ with $\\ell_{\\mathrm{max}}=28$."
+            }
+        ],
+        "abstract": "We present a new method for directly solving the frequency-integrated radiation transport equations in dynamical spacetimes based on spherical harmonic decompositions. Our scheme generalizes the $FP_N$ approach, previously developed in flat space, to arbitrary spacetimes by introducing new operators that account for the red-shifting and ray-bending effects. The latter are derived via the spin-weighted spherical harmonic formalism. This generalized $FP_N$ system is solved by a highly efficient finite-volume scheme employing a custom Riemann solver, which we implement in the Einstein Toolkit. In this paper we confine our focus to the vacuum regime, which is challenging for $FP_N$ schemes owing to negative intensity artifacts that arise there. We devise a novel adaptive pre-limiter that guarantees the satisfaction of the weak energy condition at little computational expense. We also identify optimal filtering parameters that minimize the activity of the pre-limiter while keeping the filtering opacity low. A suite of original convergence tests are developed and performed to verify the performance of this code under the full set of local non-inertial coordinate effects. Beam propagation and self-convergence tests are also carried out in non-inertial and dynamical coordinates as well as a black hole spacetime, and the robustness of our scheme is demonstrated. By developing this radiation transport method, we aim to bring the natural efficiency advantages of a spherical harmonic-based approach to the rigorous astrophysical modeling challenges of numerical relativity.\n    "
+    },
+    "2612.46617": {
+        "title": "Probing Finite-Temperature Hadron--Quark Phase Transitions with Kilohertz QPOs in Short Gamma-Ray Bursts",
+        "authors": [
+            "Yong-Jia Huang",
+            "Bo Gao",
+            "Shao-Peng Tang",
+            "Yi-Zhong Fan"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "figures/2612_46617/fig1_hmns_bracket_prl.png",
+                "caption": "The distribution of $M_{\\rm tot"
+            },
+            {
+                "url": "figures/2612_46617/fig2_redshift_eiso_prl.png",
+                "caption": "Joint two-mode redshift and observer-band energetics. (a) Marginal $p(z)$ under $z\\sim U[0,1.2]$ for the joint baseline fit ($\\Delta f_2=0$, solid, $z=0.21^{+0.08"
+            },
+            {
+                "url": "figures/2612_46617/fig3_coherence_companion_prl.png",
+                "caption": "Matched-noise spectral coherence across NR waveforms compared with BATSE short bursts. Quality factor $Q_{\\rm tip"
+            },
+            {
+                "url": "figures/2612_46617/fig4_1pt_exclusion_prl.png",
+                "caption": "Common frequency-shift constraint and transition scales. (a) Cumulative posterior $P(\\Delta f_2<X)$ for the equal-weight radial calibration (solid navy, $95\\%$ upper limit $+283\\,\\mathrm{Hz"
+            },
+            {
+                "url": "figures/2612_46617/figS0_f0_f2_extraction_demo.png",
+                "caption": "Extraction of the quasi-radial frequency $f_0$ for a representative hadronic simulation (Togashi $1.35+1.35\\,M_\\odot$, $\\Gamma_{\\rm th"
+            },
+            {
+                "url": "figures/2612_46617/figS6_f0_stable_alpha_spectra_lambda.png",
+                "caption": "Quasi-radial spectra for all 80 available $\\rho_{\\max"
+            },
+            {
+                "url": "figures/2612_46617/fig3_f2_lambda_prl.png",
+                "caption": "Baseline $f_2$--$\\Lambda$ relation. Points show all 82 $\\Gamma_{\\rm th"
+            },
+            {
+                "url": "figures/2612_46617/figS_regression_corner_6d.png",
+                "caption": "Six-dimensional Gaussian covariance of $(\\bm\\beta_2,\\bm\\beta_0)$ from Eq.~\\eqref{eq:sm_coefficient_covariance"
+            },
+            {
+                "url": "figures/2612_46617/figS_corner_4d.png",
+                "caption": "Four-dimensional free-shift joint posterior distributions over $(M_{\\rm tot"
+            },
+            {
+                "url": "figures/2612_46617/figS1_batse_reproduction.png",
+                "caption": "Independent reproduction of the BATSE TTE light curves (top, $1.024\\,\\mathrm{ms"
+            }
+        ]
+    },
+    "2612.46630": {
+        "title": "Probing hidden angular momentum reservoirs in neutron stars through glitch histories",
+        "authors": [
+            "Pei-Xin Zhu",
+            "Xiao-Ping Zheng",
+            "Qian Zhang",
+            "Quan Cheng",
+            "Chenghui Niu",
+            "and Yuzhu Cui"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46630v1/vela_stat_structure.svg",
+                "caption": "Figure 1: The Vela glitch record constrains replenishment and storage in the same stellar model.\na, Release size and time to the next glitch before and after four mergers. Filled red circles mark 13 shared pairs, open triangles 12 original-only pairs and filled red triangles eight regrouped pairs. The ordinary least-squares (OLS) line fits all 21 selected pairs. Its slope gives a loading-response requirement $G_{\\alpha}=2.36\\%$ under the restoration assumptions in Methods.\nb, For cycle-mean loading, the red dotted line marks the inventory span, $H_{\\rm eff}=3.766\\times 10^{-6}$. The grey dashed line marks the largest selected release, $s_{\\max}=3.1004\\times 10^{-6}$. The span exceeds it by 21.5%. An arbitrary offset sets the inventory minimum to zero.\nc, Each curve traces a mass sequence for one equation of state (EOS). The arrow beside the words \u201cIncreasing mass\u201d indicates the direction along each sequence. In the green upper-right region both budget ratios reach or exceed unity, satisfying the requirements from a and b. Dark solid curves trace the four BSk sequences. Filled squares, stars, triangles and diamonds identify sampled masses on BSk20, BSk21, BSk24 and BSk26, respectively. The eight lighter dashed curves use the transferred BSk21 response.\nd, Along each mass\u2013radius sequence, the heavier segment satisfies both requirements. The faint continuation fails at least one of them. Symbols mark directly refined upper compatible masses. APR/CUTER [U] uses the optimistic upper-support prescription. All sequences use the reference pinning prescription, $\\beta_{\\rm pin}=3$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46630v1/j1906_mass_capacity.svg",
+                "caption": "Figure 2: The orbital-timing mass of J1906+0746 anchors a test of reservoir capacity.\na, Reservoir capacity divided by the permanent angular-frequency step, $\\Delta\\Omega_{\\rm p}=2.5729\\times 10^{-4}\\,\\mathrm{rad\\,s^{-1}}$, along each reference EOS\u2013reservoir sequence. The vertical dotted line marks the primary timing mass, $1.316\\,M_{\\odot}$. The horizontal dashed line marks unit capacity and shading indicates sufficient storage. Dark solid curves distinguish the four BSk backgrounds from the other eight EOSs (lighter dashed curves). This capacity test uses each target reservoir\u2019s phase support directly (Methods).\nb, At the primary mass, horizontal intervals show how the capacity ratio varies across the specified active-support prescriptions. Six combinations fall short for all listed supports, five satisfy the demand throughout, and GM1 spans 0.991\u20131.018. Both panels use $\\beta_{\\rm pin}=3$. APR/CUTER [U] denotes the optimistic full force-table support and FSU2H(n) the nucleonic branch. We test the alternative timing mass separately (Methods)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46630v1/scale_scan.svg",
+                "caption": "Figure 1: Scale selection and directional size\u2013waiting-time associations.\na,b, Forward and backward Spearman coefficients along the deterministic merging paths for Vela and J0537$-$6910. Lower panels give two-sided nominal probabilities; horizontal lines mark $P=0.05$. Vertical dashed lines mark the scale selected by the forward $Q_{+}$ criterion.\nc, Both directional coefficients at the selected scales for all nine sources, ordered by their difference. Both directions use the same scale, but scale selection optimises the forward statistic. The nominal probabilities and directional differences are descriptive and are not calibrated against the complete sample- and scale-selection procedure. Complete forward-pair counts are listed in Extended Data Table\u00a01."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46630v1/j0537_stat_structure.svg",
+                "caption": "Figure 2: Storage limits the upper compatible mass for J0537$-$6910.\na, All 63 consecutive-event pairs fall within a monitoring window. The original and selected records coincide at $k=0$ (red circles). The fitted slope yields $G_{\\alpha}=1.12\\%$ under the restoration assumptions in Methods. b, Two thin vertical lines bound the monitoring gap. Each window has its own inventory zero. The larger span gives $H_{\\rm eff}=9.68\\times 10^{-7}$, 40.8% above the largest selected release ($s_{\\max}=6.87\\times 10^{-7}$). c,d, All twelve reference sequences reach the capacity boundary first (c). Their upper mass endpoints (d) include $1.021\\,M_{\\odot}$ for BSk21 and $1.398\\,M_{\\odot}$ for NL3$\\omega\\rho$(L55). Shading, line styles and symbols follow Fig.\u00a01."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46630v1/j1341_stat_structure.svg",
+                "caption": "Figure 3: Replenishment limits the upper compatible mass for J1341$-$6220.\na, The adopted record contains 33 measured glitch sizes. Two mergers leave 30 complete forward pairs at the selected scale. Twenty-six pairs are shared between scales, six occur only in the original record and four are newly formed. The fitted slope gives $G_{\\alpha}=3.20\\%$. b, The specified loading history requires $H_{\\rm eff}=1.89\\times 10^{-6}$, 10.5% above the largest effective release ($s_{\\max}=1.7097\\times 10^{-6}$). c,d, All twelve reference sequences reach the loading-response boundary first (c). Their upper compatible masses range from $0.748$ to $1.672\\,M_{\\odot}$ (d), depending on the EOS and reservoir prescription. Shading, line styles and symbols follow Fig.\u00a01."
+            }
+        ],
+        "abstract": "Pulsar glitches are sudden increases in a neutron star's rotation rate. These events are thought to draw angular momentum from an internal superfluid reservoir\\cite{anderson1975pulsar,alpar1984vortexa}. The long-term glitch activity constrains the mean rate of angular momentum transfer\\cite{link1999pulsar}, whereas the largest observed glitch sets a lower bound on the reservoir's storage capacity\\cite{pizzochero2011angular,pizzochero2017}. Neither diagnostic retains the order and spacing of individual glitches. Here we extend both approaches using glitch histories and show that the tighter constraint on stellar mass comes from replenishment in some pulsars and from storage in others. Under a common trigger level and loading law, the relation between glitch size and the subsequent waiting time sets a lower bound on the reservoir's response to stellar spin-down. Separately, we track the cumulative balance between angular momentum gained and released to determine the minimum storage capacity under a specified loading history. Each stellar model must meet both requirements at the same mass. In all twelve reference models, storage sets the upper mass limit for PSR~J0537$-$6910 and replenishment for PSR~J1341$-$6220. At the central mass inferred from the orbit of PSR~J1906+0746\\cite{j1906_2026}, six reference models store too little angular momentum to explain its permanent spin-up. Glitch histories can therefore probe properties of neutron-star superfluids that are difficult to infer from masses and radii alone.\n    "
+    },
+    "2612.46832": {
+        "title": "Outflow-Driven Cosmic-Ray Transport in the Massive-Star-Forming Complex G140",
+        "authors": [
+            "Yuan Li",
+            "Gwenael Giacinti",
+            "Yang Su",
+            "Xinyu Li",
+            "Di Li"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46832v1/fig1_fermi_ts.png",
+                "caption": "Figure 1: Left: Fermi-LAT TS map of the G140 region in the energy range of 0.5-1000 GeV. Blue dots indicate OB-stars extracted from SIMBAD (http://simbad.u-strasbg.fr/simbad/sim-fbasic) database. Yellow dashed circles mark the approximate extents of LBN nebulae [30]. Green crosses denote sources listed in the 4FGL catalog [1, 7]. White contours represent the radio emission structure reported by Gao et al. [16]. Right: Best-fitting gamma-ray spectra and spectral energy distributions of SrcA and SrcB, including statistical uncertainties and upper limits."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46832v1/fig1_fermi_sed.svg",
+                "caption": "Figure 1: Left: Fermi-LAT TS map of the G140 region in the energy range of 0.5-1000 GeV. Blue dots indicate OB-stars extracted from SIMBAD (http://simbad.u-strasbg.fr/simbad/sim-fbasic) database. Yellow dashed circles mark the approximate extents of LBN nebulae [30]. Green crosses denote sources listed in the 4FGL catalog [1, 7]. White contours represent the radio emission structure reported by Gao et al. [16]. Right: Best-fitting gamma-ray spectra and spectral energy distributions of SrcA and SrcB, including statistical uncertainties and upper limits."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46832v1/fig2_co_intensity.png",
+                "caption": "Figure 2: Molecular cloud environment and its kinematic signatures. Left: Velocity-integrated CO emission over $-20$ to $-5\\,\\mathrm{km\\,s^{-1}}$. Right: CO PV diagrams along the selected cuts. The white vertical dashed lines in panels $D$ and $E$ mark the first and last intersections of each slit with the radio contours shown in the left panel."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46832v1/fig2_co_pv.png",
+                "caption": "Figure 2: Molecular cloud environment and its kinematic signatures. Left: Velocity-integrated CO emission over $-20$ to $-5\\,\\mathrm{km\\,s^{-1}}$. Right: CO PV diagrams along the selected cuts. The white vertical dashed lines in panels $D$ and $E$ mark the first and last intersections of each slit with the radio contours shown in the left panel."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46832v1/fig3_hi_intensity.png",
+                "caption": "Figure 3: Neutral hydrogen distribution and its kinematic signatures. Left: CGPS H\u2009i emission integrated from $-20$ to $-5\\,\\mathrm{km\\,s^{-1}}$. Right: H\u2009i PV diagrams along the same five slits as in Figure\u00a02. In the bottom panel, the blue dots\nindicate the centroid velocities of the Gaussian component\nnear $-10\\,\\mathrm{km\\,s^{-1}}$ obtained through spatially regularized\nGaussian decomposition. The cyan and red dashed lines mark the projected centers of SrcB and SrcA, respectively."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46832v1/fig3_hi_pv.png",
+                "caption": "Figure 3: Neutral hydrogen distribution and its kinematic signatures. Left: CGPS H\u2009i emission integrated from $-20$ to $-5\\,\\mathrm{km\\,s^{-1}}$. Right: H\u2009i PV diagrams along the same five slits as in Figure\u00a02. In the bottom panel, the blue dots\nindicate the centroid velocities of the Gaussian component\nnear $-10\\,\\mathrm{km\\,s^{-1}}$ obtained through spatially regularized\nGaussian decomposition. The cyan and red dashed lines mark the projected centers of SrcB and SrcA, respectively."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46832v1/fig4_outflow.svg",
+                "caption": "Figure 4: Schematic illustration of the proposed CR transport scenario in the G140 region. The collective massive-star population provides a common CR energy budget, with the effective CR injection site approximated near SrcB. A fraction of the injected CR energy remains around SrcB, while the remaining component propagates toward SrcA through diffusion and advection along the candidate H\u2009i gas channel."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46832v1/fig5_model.svg",
+                "caption": "Figure 5: Joint hadronic modeling of the SrcA and SrcB SEDs. (a) Pure isotropic-diffusion predictions for four diffusion suppression factors, $\\chi=10^{-1},10^{-2},10^{-3},10^{-4}$, with different line styles indicating the corresponding $\\chi$ values. (b) Isotropic diffusion plus advection, with the best-fitting diffusion suppression factor $\\chi=5.62\\times 10^{-3}$ and energy-partition parameter $a_{\\rm B}=0.06$. The remaining model parameters are listed at the bottom of the figure."
+            }
+        ],
+        "abstract": "How outflows driven by massive stars influence cosmic-ray (CR) transport in star-forming regions remains poorly understood. We investigate the GeV gamma-ray emission toward the G140 region using 17 years of Fermi-LAT data, together with molecular cloud and atomic gas surveys. The $\\gamma$-ray emission is best described by two extended components, SrcA and SrcB, embedded in a complex distribution of molecular hydrogen and neutral hydrogen (H\\,{\\sc i}) gas. Position-velocity analysis reveals a roughly velocity-coherent H\\,{\\sc i} component near -15 to -10 $\\kms$ along the direction connecting SrcB and SrcA, suggesting the presence of a possible gas channel. Motivated by this structure, we explore whether the two gamma-ray components can originate from a common CR population by considering two transport scenarios: isotropic diffusion alone and isotropic diffusion combined with advection from SrcB toward SrcA. We find that pure isotropic diffusion cannot simultaneously reproduce the observed spectra of both components, whereas the inclusion of advection substantially improves the joint fit. The best-fitting model yields an advection velocity of 20 $\\kms$ and assigns more than $90\\%$ of the total injected CR energy to the component transported toward SrcA. Our results suggest that outflows driven by massive stars may facilitate CR transport from dense star-forming environments into the surrounding lower-density interstellar medium.\n    "
+    },
+    "2612.46854": {
+        "title": "Highlights from the Pierre Auger Observatory",
+        "authors": [
+            "A. D. Supanitsky"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46854v1/ArrayCr.jpg",
+                "caption": "Figure 1: Left: layout of the Pierre Auger Observatory. Each dot marks the position of a WCD, and the blue lines\nindicate the azimuthal field of view of the fluorescence telescopes at the four FD sites. The field of view of HEAT\nis shown in orange. Top right: a WCD after the AugerPrime upgrade. Bottom right: one of the FD buildings, each of\nwhich houses six fluorescence telescopes.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46854v1/TankFD.jpg",
+                "caption": "Figure 1: Left: layout of the Pierre Auger Observatory. Each dot marks the position of a WCD, and the blue lines\nindicate the azimuthal field of view of the fluorescence telescopes at the four FD sites. The field of view of HEAT\nis shown in orange. Top right: a WCD after the AugerPrime upgrade. Bottom right: one of the FD buildings, each of\nwhich houses six fluorescence telescopes.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46854v1/Spectrum.svg",
+                "caption": "Figure 2: Energy spectrum of UHECRs, multiplied by $E^{2}$, as a function of the primary energy (from\nRef.\u00a0[4]). The number of events in each energy bin is indicated. The red band shows the systematic\nuncertainties, and the dashed line is the fit to the data with the function described in Ref.\u00a0[4].\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46854v1/XmaxMoments.svg",
+                "caption": "Figure 3: Mean (left) and standard deviation (right) of the $X_{\\textrm{max}}$ distribution as a function of the\nprimary energy, measured with the FD\u00a0[7], the SD\u00a0[8, 9] and AERA\u00a0[10].\nPreliminary HEAT measurements\u00a0[6] are also included. The lines show the predictions for proton and iron\nprimaries obtained from air-shower simulations with three high-energy hadronic interaction models.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46854v1/MVlnA.jpg",
+                "caption": "Figure 4: Mean (left) and variance (right) of $\\ln A$ as a function of the primary energy, derived from the FD, HEAT\nand SD data shown in Fig.\u00a03 using the EPOS-LHC, Sibyll\u00a02.3d and QGSJet-II.04 models.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46854v1/Fit.jpg",
+                "caption": "Figure 5: Result of the combined fit of the energy spectrum above $10^{17}$\u00a0eV (left) and of the first two moments of\nthe $X_{\\textrm{max}}$ distribution above $10^{17.8}$\u00a0eV (right) for the scenario with two extragalactic populations\nand a Galactic component described in the text (taken from Ref.\u00a0[16]), obtained with the Sibyll\u00a02.3d\nmodel and $\\Delta=2$.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46854v1/AnisoLS.jpg",
+                "caption": "Figure 6: Left: flux of cosmic rays with $E\\geq 8$\u00a0EeV in equatorial coordinates, smoothed with a top-hat window\nof $45^{\\circ}$ radius. The star indicates the Galactic Center and the dashed line the Galactic plane. Right: dipole\namplitude as a function of energy; the line is a power-law fit to the data points. From Ref.\u00a0[20].\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46854v1/AnisoSmallS.png",
+                "caption": "Figure 7: Local Li\u2013Ma significance map (left) and flux map (right) for events with $E\\geq 38$\u00a0EeV, obtained with a\ntop-hat window of $27^{\\circ}$ radius, in Galactic coordinates. The gray line indicates the supergalactic plane, and\nthe white area is the region of the sky outside the field of view of the Observatory. From Ref.\u00a0[21].\n"
+            }
+        ],
+        "abstract": "The Pierre Auger Observatory, located in the Province of Mendoza, Argentina, is the largest cosmic-ray observatory in the world, covering an area of about 3000~km$^2$. Its hybrid design combines a surface array of more than 1600 water-Cherenkov detectors with 27 fluorescence telescopes that overlook the atmosphere above it. The Phase-I dataset, collected between 2004 and 2022, has revealed several key properties of ultra-high-energy cosmic rays: a large-scale anisotropy in their arrival directions, and distinct features in the energy spectrum, such as the instep and the suppression at the highest energies. These data also provide evidence that intermediate-mass nuclei contribute significantly to the flux at the highest energies. In this contribution, we summarize the main results obtained with the Phase-I data and discuss their astrophysical implications.\n    "
+    },
+    "2612.46950": {
+        "title": "Topology-aware machine learning of critical-point manifolds in black-hole accretion. I. Bondi and low-angular-momentum flows",
+        "authors": [
+            "Samik Mitra",
+            "Aniket Nath",
+            "Ramananda Santra"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46950v1/bondi_nontransonic_to_transonic.svg",
+                "caption": "Figure 1: Bondi accretion for $\\gamma=4/3$ as the mass flux approaches the transonic eigenvalue $\\Lambda_{{\\rm B},\\rm c}$. Panels (a)\u2013(c) use $\\Lambda_{\\rm B}/\\Lambda_{{\\rm B},\\rm c}=0.45$, 0.70 and 0.90. The solution that is subsonic everywhere (dashed) and the solution that is supersonic everywhere (dash-dotted) approach each other near the sonic radius but do not meet. Panel (d) uses the eigenvalue. The two cross at the sonic point $(x_{\\rm c},\\mathcal{M})=(1/4,1)$, marked by the filled circle, and form the transonic accretion solution (thick solid line) and the wind-type transonic solution (thin grey line). Panel (e) uses $\\Lambda_{\\rm B}/\\Lambda_{{\\rm B},\\rm c}=1.12$. The shaded interval contains no real stationary solution. In this panel the dashed and dash-dotted lines are the subsonic and supersonic parts of two folded curves, each of which turns back at $\\mathcal{M}=1$ at the edge of the shaded interval. The dotted lines mark $\\mathcal{M}=1$ and $x_{\\rm c}=1/4$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46950v1/critical_energy_curves.svg",
+                "caption": "Figure 2: Critical-energy curves for $(a_{k},\\ell,\\gamma)=(0.9,2.4,4/3)$. In panel (a) the dashed line marks the Bernoulli parameter $\\mathcal{E}=5.356\\times 10^{-3}$, which intersects $\\mathcal{E}_{\\rm c}(r)$ at the inner, middle and outer critical radii $r_{{\\rm c},1}$, $r_{{\\rm c},2}$ and $r_{{\\rm c},3}$. Filled and open circles mark the saddle-type and spiral-type (O-type) points, respectively. Squares mark the local maximum and minimum of $\\mathcal{E}_{\\rm c}$. Every Bernoulli level in the shaded band gives three critical points, and a level above the maximum gives one. Panel (b) adds the second barotropic pressure term of Section\u00a02.6 with $K_{g}=0.02$ and $\\gamma_{2}=2$ for $K_{2}=10^{-5}$, $10^{-3}$, $10^{-2}$ and $10^{-1}$, and squares mark the maximum of each curve. The grey band in both panels lies inside the horizon."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46950v1/kerr_radial_solutions.svg",
+                "caption": "Figure 3: Radial solutions for $(a_{k},\\ell,\\mathcal{E},\\gamma)=(0.9,2.4,5.356\\times 10^{-3},4/3)$, drawn as curves of constant Bernoulli parameter and entropy-accretion rate in the plane of radius and Mach number $\\mathcal{M}=v/c_{\\rm s}$. The same three critical radii are marked in every panel (vertical lines), with saddle-type points shown as filled circles and the spiral-type (O-type) point as an open circle. Panel (a) uses the entropy-accretion rate $\\dot{\\mathcal{M}}_{\\rm out}$ of the outer saddle. The thick line is subsonic outside the saddle and supersonic inside it, and reaches the horizon. Panel (b) uses an intermediate value, $\\dot{\\mathcal{M}}=(\\dot{\\mathcal{M}}_{\\rm in}\\dot{\\mathcal{M}}_{\\rm out})^{1/2}$, which gives no smooth transonic solution. Panel (c) uses the value $\\dot{\\mathcal{M}}_{\\rm in}$ of the inner saddle. The solutions through this saddle remain at small radius and one encloses the middle spiral-type point. The horizontal dotted line marks $\\mathcal{M}=1$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46950v1/kerr_critical_point_maps.png",
+                "caption": "Figure 4: Number of admissible critical points $N_{\\rm c}$ across the sub-Keplerian parameter space at $\\gamma=4/3$, for $a_{k}=0$, 0.5 and 0.95. Panels (a)\u2013(c) show the direct calculation and panels (d)\u2013(f) the MLP prediction on the same $140\\times 140$ grid. Panels (g)\u2013(i) mark the disagreements on top of the boundaries between families from the direct calculation and quote the agreement within the displayed window. The figure shows $1.2\\leq\\ell\\leq 4.8$ and $10^{-3}\\leq\\mathcal{E}\\leq 10^{-0.8}$, while the grids and the training sample extend to $\\mathcal{E}=10^{-4.5}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46950v1/learning_tests.svg",
+                "caption": "Figure 5: Panel (a) shows the percentage of models with the wrong $N_{\\rm c}$ for the original 13,500-model training sample and after adding 6,000 directly calculated models drawn at random or near uncertain regions from the same candidate samples. Open bars show the reference holdout and filled bars the mean of the three independent catalogues. Panel (b) shows the corresponding log loss. Panel (c) shows, for the staged calculation with Extra-Trees radii on the independent catalogues, the percentage of accepted complete sets that are wrong against the fraction accepted without a new direct calculation, for a reliability estimate built from the number and radius predictions and for one based only on uncertainty in $N_{\\rm c}$. Error bars are sample standard deviations and are shown only where repeated runs or catalogues exist."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46950v1/critical_radius_parity.png",
+                "caption": "Figure 6: Ordered critical radii predicted by the neural family regressors when the true $N_{\\rm c}$ is supplied, for the reference holdout. Panel (a) compares predicted and directly calculated radii, with colours and symbols separating the ordered points of each family. Panel (b) shows the fractional error, with the Extra-Trees errors of the original-sample regressors in grey and the dashed line at 10 per cent."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46950v1/second_pressure_critical_point_maps.png",
+                "caption": "Figure 7: Number of admissible critical points after adding the second barotropic pressure term, at fixed $(a_{k},K_{g},\\gamma,\\gamma_{2})=(0.9,0.02,4/3,2)$, for $\\log_{10}K_{2}=-4.5$, $-3.0$ and $-1.5$. Panels (a)\u2013(c) show the direct calculation, panels (d)\u2013(f) the MLP prediction on the same $120\\times 120$ grid, and panels (g)\u2013(i) the disagreements on top of the boundaries between families. The figure shows $1.2\\leq\\ell\\leq 4.8$ and $10^{-3}\\leq\\mathcal{E}\\leq 10^{-0.8}$, and hatched regions lie outside the training range $1.4\\leq\\ell\\leq 4.5$, $\\mathcal{E}\\leq 10^{-1}$. The MLP agrees with the direct calculation at 97.96 per cent of the displayed points, 98.10 per cent over the full grids and 97.73 per cent of the grid points inside the training range."
+            }
+        ],
+        "abstract": "Gas accreting onto a black hole normally passes through a sonic point, or through magnetosonic points if the flow is magnetised. In rotating low-angular-momentum flows, the competition between gravity, pressure and centrifugal support can produce several critical points. Finding their number and location is the first step in constructing transonic accretion solutions. We investigate how machine learning can simplify this step using Bondi accretion and 18,000 semi-analytical sub-Keplerian models in a Kerr effective potential. The intersections of the critical-energy curve with the Bernoulli parameter determine the critical radii, while its gradient distinguishes saddle-type and spiral-type (O-type) points. Among seven classification methods, a multilayer perceptron gives the best results. Predicting the number of critical points first and using separate neural networks to estimate the ordered radii of each family recovers the correct number and character, with every radius within 10 per cent of the direct value, for 99.3 per cent of models in three independent catalogues. A single neural network and the finer classical tabulation reach 97.6 and 97.9 per cent, respectively. Additional calculations guided by classifier uncertainty reduce the classification error from 1.11 to 0.43 per cent, compared with 0.99 per cent for random sampling. After training and calibration, predictions from the multilayer perceptron and Extra Trees guide numerical refinement and require 18--21 times fewer critical-energy evaluations than the adopted direct search on the test samples. This approach can be tested in more expensive transonic and transmagnetosonic accretion calculations.\n    "
+    },
+    "2612.47035": {
+        "title": "Physical characterisation of MSH 15-52 through a joint analysis of 3D Fermi-LAT and eROSITA data with Gammapy",
+        "authors": [
+            "Katharina Egg",
+            "Alison M. W. Mitchell",
+            "Fabio Acero"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.47035v1/erosita_counts_proceeding.png",
+                "caption": "Figure 1: Gammapy DL4 datasets used in the analysis. Top: eROSITA counts map, Bottom: Fermi-LAT counts map (PSF3 only)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47035v1/fermi_counts_proceeding.png",
+                "caption": "Figure 1: Gammapy DL4 datasets used in the analysis. Top: eROSITA counts map, Bottom: Fermi-LAT counts map (PSF3 only)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47035v1/MWL_SED_proceeding.svg",
+                "caption": "Figure 2: SED plot showing the best fit naima model for MSH 15-52. The eROSITA and Fermi-LAT flux points were derived from the best fit model. The ATCA flux point were estimated from [26]; the H.E.S.S. flux points were taken from [14]."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47035v1/Figures/corner_plot_proceeding.png",
+                "caption": "Figure 3: Corner plot showing the results of the Bayesian nested sampling using nautilus for all free parameters in the fit."
+            }
+        ],
+        "abstract": "Several classes of galactic sources, including supernova remnants (SNRs), stellar clusters and pulsar wind nebulae (PWNe), are known to accelerate charged particles to TeV or even PeV energies. While direct observation of these highly energetic particles is not possible, we can reconstruct their properties by probing the non-thermal photon emission they induce in their interactions with local magnetic and radiation fields. This non-thermal emission is emitted across a major part of the electromagnetic spectrum, making multiwavelength (MWL) analyses essential in its study. Joint analyses at event level present a highly desirable approach to this, as they allow the simultaneous fit of e.g. background and absorption models and thus draw a more statistically comprehensive picture of the emission.\nWe present our work on a thorough physical characterization of the PWN MSH 15-52. With the Gammapy python package for gamma-ray astronomy we perform the first joint analysis of three-dimensional eROSITA X-ray data and Fermi-LAT gamma-ray data and characterize the underlying particle spectrum of the PWN. We use template models to disentangle the thermal and non-thermal X-ray emission. Furthermore we make use of Gammapy's implementation of the nautilus algorithm to map out the complex parameter space of the physical models.\n    "
+    },
+    "2612.47069": {
+        "title": "Why Inner Globular Clusters Host More X-Ray Binaries",
+        "authors": [
+            "Sayantan Bhattacharya",
+            "Sudip Bhattacharyya"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.47069v1/fig_image.png",
+                "caption": "Figure 1: Compact GCs emit more X-rays. (a) Chandra 0.5\u20137\u2009keV image of NGC\u00a04649 with the 341 globular clusters used here. The size of each circle is proportional to the half-light radius of the GC. Thick orange circles mark GCs with an X-ray excess above $3\\sigma$. The extended glow is hot gas, which hides faint sources near the center. (b) Mean X-ray image of the more compact GC in 1992 pairs from all galaxies; the two GCs of a pair are neighbors in luminosity among the GCs of the same galaxy and color class. This pairing uses nearly all GCs, unlike the stricter one of Table\u00a03. (c) The same for the more extended GC of each pair. The compact GCs are brighter on average by a factor of about 1.5, and 261 of them have an individual source against 176 of the extended ones. See Section\u00a04.2."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47069v1/fig_rates.svg",
+                "caption": "Figure 2: The radial trend in X-ray binaries is the size trend of the GCs. (a) Number of LMXBs per GC against half-light radius, for GCs of the same luminosity, color and galactocentric radius. The line is the fitted power law, with its $1\\sigma$ range shaded. (b) The same against galactocentric radius. For GCs of the same luminosity and color (filled circles), the number falls outward, as predicted from the measured GC sizes alone (dashed line). When GCs of the same size are compared (open squares), no trend is left. Values are relative to the average GC. See Section\u00a04.1."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.47069v1/fig_test.svg",
+                "caption": "Figure 3: Simulated X-ray images recover what we put in. Each open symbol is one set of simulated images, analyzed like the real data. LMXBs were added with no dependence on size or radius (triangles), with a dependence on size only (circles), or on both (squares). (a) Fitted exponents of size and radius. (b) Radial exponent with and without size in the fit. The observed values (stars, with $1\\sigma$ errors) lie among the simulations in which size is the only cause. See Section\u00a05."
+            }
+        ],
+        "abstract": "Low-mass X-ray binaries (LMXBs) form efficiently in globular clusters (GCs) through close stellar encounters. Some studies found that GCs near the center of their galaxy host more LMXBs, while others found little or no dependence on position. This debate, now two decades old, matters because it asks whether the host galaxy can influence these binaries directly. Inner GCs are also more compact, however, which raises their stellar encounter rate and could by itself explain an excess of LMXBs. Our aim is to determine which is the cause, position or size. We measured the X-ray emission of 3999 GCs in 17 galaxies of the Virgo and Fornax galaxy clusters with Chandra, and used new GC sizes (half-light radii) from Hubble images. We first compared GCs of the same optical luminosity and color, which trace GC mass and metallicity. Those at a projected distance of 1 kpc from the galaxy center host about twice as many LMXBs as those at 10 kpc. When we also compared GCs of the same half-light radius, this radial trend disappeared on average, although luminous and faint GCs differ at the $3\\sigma$ level. The number of LMXBs increases with the stellar encounter rate, estimated from GC mass and half-light radius. For the average GC, this resolves the debate: inner GCs do host more LMXBs, but because they are more compact, not because of their position. The host galaxy therefore influences the LMXB population of its GCs mainly by setting their sizes.\n    "
+    },
+    "2612.45501": {
+        "title": "Far-field consistency of a separable rotating black-hole metric in a dark-matter spike",
+        "authors": [
+            "Mohsen Fathi"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.45501v1/tail_stress_scaling_clean.svg",
+                "caption": "Figure 1: Far-field stress of the rotating benchmark. Left: the full Einstein tensor at $\\theta=60^{\\circ}$ follows the $r^{-4}$ energy-density and $r^{-3}$ momentum-density laws. Right: the leading asymptotic ratio $2|j|/(\\rho+p_{\\phi})$ using the complete $r^{-4}$ diagonal terms. The white contour is the analytic Type-I boundary, and the black-edged markers are the full-tensor transition radii at $30^{\\circ}$, $60^{\\circ}$, and $90^{\\circ}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45501v1/typeI_transition_map_clean.svg",
+                "caption": "Figure 1: Far-field stress of the rotating benchmark. Left: the full Einstein tensor at $\\theta=60^{\\circ}$ follows the $r^{-4}$ energy-density and $r^{-3}$ momentum-density laws. Right: the leading asymptotic ratio $2|j|/(\\rho+p_{\\phi})$ using the complete $r^{-4}$ diagonal terms. The white contour is the analytic Type-I boundary, and the black-edged markers are the full-tensor transition radii at $30^{\\circ}$, $60^{\\circ}$, and $90^{\\circ}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45501v1/bulk_energy_margin_map_clean.svg",
+                "caption": "Figure 2: Smallest normalized pointwise energy-condition margin in the benchmark bulk, extended to $3\\times 10^{5}M$. At each $(r,\\theta)$ the plotted quantity is the minimum of the principal-frame NEC combinations and the DEC margin, divided by the principal energy density. All sampled values are positive. The dashed line marks the independently determined equatorial Type-I/azimuthal-NEC boundary at $3.62\\times 10^{5}M$; the colored grid stops at $3\\times 10^{5}M$ and is not extrapolated across the transition."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45501v1/komar_growth_clean.svg",
+                "caption": "Figure 3: Left: quasi-local Komar angular momentum of the rotating branch together with its analytic linear asymptote. Right: corrected leading equatorial Type-I scale as a function of spin for several halo masses, including the $a^{2}/r^{4}$ diagonal-stress term. For small $M_{H}$, both $C_{m}$ and $\\kappa$ are approximately linear in $M_{H}$, so their ratio leaves $r_{\\rm I}/r_{\\rm SP}$ nearly unchanged. The exact $M_{H}=0$ limit is Kerr and has no transition."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45501v1/typeI_scale_spin_clean.svg",
+                "caption": "Figure 3: Left: quasi-local Komar angular momentum of the rotating branch together with its analytic linear asymptote. Right: corrected leading equatorial Type-I scale as a function of spin for several halo masses, including the $a^{2}/r^{4}$ diagonal-stress term. For small $M_{H}$, both $C_{m}$ and $\\kappa$ are approximately linear in $M_{H}$, so their ratio leaves $r_{\\rm I}/r_{\\rm SP}$ nearly unchanged. The exact $M_{H}=0$ limit is Kerr and has no transition."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45501v1/sign_reversals_symlog.svg",
+                "caption": "Figure 4: Finite-radius sign reversals for $M_{H}/M=1$ and $10$. Both vertical axes use a symmetric logarithmic scale so that the zero crossings are resolved clearly. Dotted vertical lines mark $r_{\\omega}$ or $r_{J}$ for each curve, and the dashed line marks $r_{\\rm obs}=80M$. For $M_{H}/M=10$, both reversals occur before $80M$; for $M_{H}/M=1$, both occur outside it."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45501v1/komar_environmental_contribution.svg",
+                "caption": "Figure 5: Environmental contribution to the quasi-local angular momentum, $J_{\\rm K}(r)-aM$, for all five sampled halo masses. The main panel uses a symmetric-logarithmic vertical scale and starts at the inner cutoff. The inset resolves $r_{\\rm in}<r<6M$ on a linear scale; the colored points mark the five zero crossings near $4M$. Beyond this short inner transition, the matter contribution is negative. The later zero of the total $J_{\\rm K}$ is listed separately in Table\u00a04."
+            }
+        ],
+        "abstract": "Can a finite-mass spherical halo be extended to a rotating black hole with finite total angular momentum? We study the separable metric of Yue, Zhao and Qian, where one radial function controls both the spherical lapse and the rotational cross term. For a spherical seed with the stated boundary conditions, the radial null energy condition implies $\\kappa>0$ if it is strict on a set of nonzero measure. We derive the necessary condition $a\\kappa=0$ for an isolated exterior with finite angular momentum. Even if the spherical halo is truncated and has a Schwarzschild exterior, the same rotating prescription produces a nonvacuum exterior. Normalizing the spherical time before rotation gives a Kerr exterior but changes the imposed inner Kerr boundary condition. For the original branch, the azimuthal momentum density falls more slowly than the energy density. The matter rest frame is lost at finite radius, with azimuthal null energy condition violation beyond the transition, and the Komar angular momentum diverges linearly. In our extended-halo benchmark the equatorial Type-I transition is at $3.62\\times10^5M$, with frame-dragging and Komar angular momentum reversals at $23.72M$ and $36.25M$. The original model's example gives corresponding radii near $315M$, $11M$, and $20M$. The benchmark satisfies the tested energy conditions on the grid up to $3\\times10^5M$. The criterion tests whether this rotating construction can describe an isolated system.\n    "
+    },
+    "2612.45515": {
+        "title": "Gravitational-wave-induced spin-up of an isolated Schwarzschild black hole",
+        "authors": [
+            "Reggie C. Pantig",
+            "Ali \u00d6vg\u00fcn"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.45515v1/fig1a_greybody.svg",
+                "caption": "Figure 1: Low-frequency gravitational-wave absorption by a Schwarzschild black hole. Panel (a) displays the leading-order greybody transmission factor $\\Gamma_{\\ell}(\\omega)$ from Eq. (III.20) for the multipoles $\\ell=2,3,4$, illustrating the steep $(M_{0}\\omega)^{2\\ell+2}$ barrier suppression. Panel (b) shows the normalized quadrupolar absorption cross section $\\sigma_{\\ell=2}(\\omega)/M_{0}^{2}$ from Eq. (III.22)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45515v1/fig1b_greybody.svg",
+                "caption": "Figure 1: Low-frequency gravitational-wave absorption by a Schwarzschild black hole. Panel (a) displays the leading-order greybody transmission factor $\\Gamma_{\\ell}(\\omega)$ from Eq. (III.20) for the multipoles $\\ell=2,3,4$, illustrating the steep $(M_{0}\\omega)^{2\\ell+2}$ barrier suppression. Panel (b) shows the normalized quadrupolar absorption cross section $\\sigma_{\\ell=2}(\\omega)/M_{0}^{2}$ from Eq. (III.22)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45515v1/fig2a_wavepacket_metric.svg",
+                "caption": "Figure 2: Perturbative spin-up of an isolated Schwarzschild black hole by a finite-duration quadrupolar wavepacket. Panel (a) illustrates the meridional profile of the reconstructed late-time Kerr frame-dragging component $-\\epsilon^{2}h^{(2)}_{t\\phi}/(\\delta J/M_{0})$ outside the event horizon $r=2M_{0}$ from Eq. (V.21). Panel (b) shows the finite-bandwidth spin-up efficiency $(\\delta J/\\delta M)/(m/\\omega_{0})$ for a Gaussian $(\\ell=2,m=2)$ wavepacket as a function of the relative spectral width $\\sigma_{\\omega}/\\omega_{0}$, approaching the monochromatic limit Eq. (V.7) as $\\sigma_{\\omega}/\\omega_{0}\\to 0$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45515v1/fig2b_wavepacket_metric.svg",
+                "caption": "Figure 2: Perturbative spin-up of an isolated Schwarzschild black hole by a finite-duration quadrupolar wavepacket. Panel (a) illustrates the meridional profile of the reconstructed late-time Kerr frame-dragging component $-\\epsilon^{2}h^{(2)}_{t\\phi}/(\\delta J/M_{0})$ outside the event horizon $r=2M_{0}$ from Eq. (V.21). Panel (b) shows the finite-bandwidth spin-up efficiency $(\\delta J/\\delta M)/(m/\\omega_{0})$ for a Gaussian $(\\ell=2,m=2)$ wavepacket as a function of the relative spectral width $\\sigma_{\\omega}/\\omega_{0}$, approaching the monochromatic limit Eq. (V.7) as $\\sigma_{\\omega}/\\omega_{0}\\to 0$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45515v1/fig3_spinup_trajectories.svg",
+                "caption": "Figure 3: Model-independent adiabatic spin-up trajectories $\\chi(\\mu)=\\alpha(\\mu-1)/\\mu^{2}$ from Eq. (VI.8) across all three dynamical regimes. High-frequency curves ($\\alpha<4$) peak at $\\mu=2$ and decline without encountering superradiance, the critical curve ($\\alpha=4$) approaches the extremal Kerr limit at $(\\mu,\\chi)=(2,1)$, and low-frequency curves ($\\alpha>4$) terminate on the superradiant saturation locus Eq. (VI.20) with $\\chi_{\\text{sat}}=4/\\alpha$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45515v1/fig4a_bound_area.svg",
+                "caption": "Figure 4: Unified spin-up bound and horizon-area thermodynamics. Panel (a) displays the maximum achievable dimensionless spin $\\chi_{\\max}(\\alpha)=\\min(\\alpha/4,4/\\alpha)$ from Eq. (VI.22), exhibiting a sharp cusp at $\\alpha=4$ and the Kerr spin bound. Panel (b) plots the normalized event horizon area $A(\\mu)/A_{0}$ from Eq. (VII.7) along representative trajectories, confirming monotonic area growth and exact doubling $A_{\\text{crit}}=2A_{0}$ at the critical extremal limit."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45515v1/fig4b_bound_area.svg",
+                "caption": "Figure 4: Unified spin-up bound and horizon-area thermodynamics. Panel (a) displays the maximum achievable dimensionless spin $\\chi_{\\max}(\\alpha)=\\min(\\alpha/4,4/\\alpha)$ from Eq. (VI.22), exhibiting a sharp cusp at $\\alpha=4$ and the Kerr spin bound. Panel (b) plots the normalized event horizon area $A(\\mu)/A_{0}$ from Eq. (VII.7) along representative trajectories, confirming monotonic area growth and exact doubling $A_{\\text{crit}}=2A_{0}$ at the critical extremal limit."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45515v1/fig5_regime_map.svg",
+                "caption": "Figure 5: Validity map in the $(\\delta M/M_{0},\\alpha)$ plane linking the second-order perturbative regime of Section V to the nonlinear adiabatic Kerr evolution of Section VI. Shaded vertical bands indicate where the linearized spin $\\chi_{\\text{lin}}=\\alpha(\\delta M/M_{0})$ has relative errors below $5\\%$ and $10\\%$ with respect to Eq. (VI.8), since the relative error is $2(\\mu-1)+(\\mu-1)^{2}$, while the dashed and solid curves mark the critical bifurcation $\\alpha=4$ and the superradiant saturation boundary $\\mu_{\\text{sat}}(\\alpha)-1$ for $\\alpha>4$."
+            }
+        ],
+        "abstract": "We investigate how an isolated, non-rotating Schwarzschild black hole of initial mass \\(M_0\\) can be turned into a rotating Kerr black hole purely through the absorption of an incident vacuum gravitational wave. Beginning from first principles, we prove that strictly axisymmetric vacuum gravitational waves cannot impart angular momentum because the Komar angular momentum is conserved across vacuum regions, establishing that non-axisymmetric azimuthal mode content with \\(m eq 0\\) is indispensable for spin-up. Within second-order black hole perturbation theory, we formulate an odd-parity dipole master function invariant under second-order gauge transformations with the first-order gauge fixed for the \\(\\ell' = 1, m' = 0\\) sector, show that quadratic self-coupling of first-order \\((\\ell, m)\\) and \\((\\ell, -m)\\) modes generates a secular horizon torque, and explicitly reconstruct the late-time slowly rotating Kerr metric induced by a finite-duration quadrupolar wavepacket. We then extend the analysis to an adiabatic quasi-static evolution along the nonlinear Kerr family under a sustained monochromatic gravitational wave. Eliminating the greybody transmission factor yields a spin-up trajectory exact within the adiabatic single-mode approximation, a sharp bifurcation at the critical frequency \\(M_0\\omega = m/4\\) separating peak-limited evolution from superradiant saturation, and a unified upper bound on the achievable Kerr spin within that approximation.\n    "
+    },
+    "2612.45933": {
+        "title": "Damping and growth times of the $f$-mode of rapidly rotating neutron stars in full general relativity",
+        "authors": [
+            "Prashant Thakur"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.45933v1/figure1.svg",
+                "caption": "Figure 1: Damping rates (open symbols) and growth rates ($f$illed symbols) of the counter-rotating $\\ell=m=2$ f-mode versus $\\Omega/\\Omega_{\\rm p}$, where $\\Omega_{\\rm p}$ is the orbital angular velocity at the star\u2019s equator. Each panel shows one EOS. Dotted vertical lines mark the onset of the instability, and the lines between the points guide the eye. Thin gray horizontal lines mark the times $\\tau$ written beside them. Masses refer to nonrotating stars."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45933v1/figure2.svg",
+                "caption": "Figure 2: Growth rates o$f$ the unstable counter-rotating $\\ell=m=2$ f-mode versus gravitational-wave frequency $|f|$ for all three EOSs. Filled symbols show our results in full GR. Crosses (\u201cpublished formula\u201d) show the formula of Doneva and Kokkotas\u00a0[27] for the masses, moments of inertia and frequencies of our models; the solid line is $1/\\tau=3.75\\times 10^{-16}\\,(|f|/{\\rm Hz})^{5}$\u00a0s-1. Thin gray horizontal lines mark the times $\\tau$ written beside them. The three EOSs have the same symbols. Masses refer to nonrotating stars."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45933v1/figure3.svg",
+                "caption": "Figure 3: Radiated power $P$, mode energy $|E|$ and damping or growth rate $1/\\tau$ o$f$ the counter-rotating $\\ell=m=2$ f-mode from the quadrupole estimate, divided by their full GR values, versus $\\Omega/\\Omega_{\\rm p}$ for all three EOSs. Open symbols are damped modes and filled symbols are growing modes. The horizontal line marks agreement with full GR. The full GR mode energy is inferred from the full GR power and rate. Symbols show the central values. The three EOSs have the same symbols. Masses refer to nonrotating stars."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45933v1/figure4.svg",
+                "caption": "Figure 4: Growth rates o$f$ the unstable $\\ell=m=3$ (diamonds and triangles, solid lines) and $\\ell=m=2$ (circles and squares, dashed lines) f-modes versus $\\Omega/\\Omega_{\\rm p}$, where $\\Omega_{\\rm p}$ is the orbital angular velocity at the star\u2019s equator. Each panel shows one EOS. Masses refer to nonrotating stars, and lines guide the eye. Thin gray horizontal lines mark the times $\\tau$ written beside them."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45933v1/figure5.svg",
+                "caption": "Figure 5: Frequency $$f$$ (in kHz) in the inertial frame of the counter-rotating (a) $\\ell=m=2$ and (b) $\\ell=m=3$ f-modes versus $\\Omega/\\Omega_{\\rm p}$ for all three EOSs, in full GR (solid lines, filled symbols) and with a fixed spacetime (dashed lines, open symbols). Where $f<0$ (shaded), gravitational waves make the mode grow. The inset in (a) shows the range close to $f=0$. Lines between the symbols guide the eye. At zero spin, the three lines of each kind are, from top to bottom, those of SLy4, the nucleonic and the hyperonic RMF EOS. Masses are those of the nonrotating stars."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.45933v1/figureA1.svg",
+                "caption": "Figure A1: Three-dimensional (3D) simulations o$f$ the SLy4 star with nonrotating mass $1.8\\,M_{\\odot}$ at $\\Omega/\\Omega_{\\rm p}=0.895$. The left panel shows the gravitational-wave signal at the finest resolution and a radius of $r=89$\u00a0km: the real part of the $\\ell=m=2$ component $\\Psi_{4}^{22}$ of the Weyl scalar (in units in which the gravitational constant and the speed of light are 1) versus the retarded time $t-r$ in ms. The dotted line marks the start of the fit. The right panel shows $|f|$ of the co-rotating $\\ell=m=2$ f-mode versus the grid spacing; the horizontal line is our linear calculation. Blue circles are the means of four frequencies, and the length of each blue bar is the difference between the largest and the smallest of the four. The orange square is the value extrapolated to zero spacing, and the orange bar spans extrapolations of first and second order."
+            }
+        ],
+        "abstract": "In a neutron star that spins fast enough, gravitational waves make the fundamental ($f$) mode grow instead of damping it. How fast it grows in a relativistic star has mostly been calculated with a fixed spacetime. We calculate in full general relativity how fast gravitational waves alone damp or drive the counter-rotating $f$-modes with angular indices $\\ell=m=2$ and $\\ell=m=3$. We use three equations of state, one with hyperons, and stars with nonrotating masses of 1.4 and 1.8 $M_\\odot$, from no rotation to near the largest spin. We also calculate the $\\ell=m=4$ mode at 1.4 $M_\\odot$. Near the largest spin, the $\\ell=m=2$ mode grows in 8.3--30 minutes at 1.8 $M_\\odot$, but in 26 days to 5.8 years at 1.4 $M_\\odot$. In all 18 models where it grows, its rate lies within a factor of two of a single line proportional to the fifth power of the gravitational-wave frequency. For three stars with another equation of state, our growth times agree to about 1\\% with an independent calculation in full general relativity, once small frequency differences are accounted for. With a fixed spacetime, the $\\ell=m=2$ mode would remain stable in all our models. With the mode from full general relativity as input, the usual quadrupole estimate gives its damping or growth rate within about 10\\% in 40 of 48 models, but makes the radiated power and the size of the energy of the mode too large by factors of up to 2.24 and 1.97, respectively. In all our stars, the $\\ell=m=3$ mode becomes unstable at a lower spin than the $\\ell=m=2$ mode. Near the largest spin, it grows about 30 to 600 times faster at 1.4 $M_\\odot$, but 3 to 4 times more slowly at 1.8 $M_\\odot$. In the lighter stars, the instability therefore cannot be judged from the $\\ell=m=2$ mode alone. Their $\\ell=m=4$ mode becomes unstable at a still lower spin, but near the largest spin it grows 6 to 7 times more slowly than the $\\ell=m=3$ mode.\n    "
+    },
+    "2612.46420": {
+        "title": "Causal Onset of Kerr Black Hole Ringdown",
+        "authors": [
+            "Jingxu Wu",
+            "Zhen Pan"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46420v1/fig1.svg",
+                "caption": "Figure 1: Causal geometry and spin dependence of the ringdown onset. (a) Schwarzschild conformal diagram showing the bounce radius $r_{B}$, the singularity-impact onset $u_{S}=v_{S}$\u00a0[30], and the shaded dynamical window $[u_{B},u_{S}]$. (b) Kerr conformal diagram showing the interior fold in Block\u00a0$\\mathbf{II}$ (star) and Block\u00a0$\\mathbf{III}$ (diamond), below and above the critical spin,\nrespectively. (c) Spin dependence of the ISCO, oblate bounce radius, prograde light ring, horizons $r_{\\pm}$, and ISCO fold. The open circle marks the Cauchy-horizon crossing at $a_{\\rm crit}^{\\rm ISCO}\\simeq 0.8903M$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46420v1/fig2.svg",
+                "caption": "Figure 2: Convergence of the constant-amplitude QNM expansion for Schwarzschild and Kerr ISCO plunges in the common light-ring frame $(u-u_{\\rm LR})/M$. Panel (a, b): Relative reconstruction errors $|h_{\\rm TD}-h_{N}^{\\rm const}|/|h_{\\rm TD}|$ for the $(2,2)$ mode with $$N=0$,10,50,150$. Panel (c, d): Relative errors for six higher multipoles\nat $N=150$, with N=0 baselines (faint dashed). Vertical dashed lines mark the predicted convergence boundaries, and shaded regions indicate the dynamical-amplitude windows."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46420v1/figS1.svg",
+                "caption": "Figure S1: Spin dependence of the ISCO ringdown onset\nrelative to the prograde light-ring crossing (blue)\nand the oblate bounce-radius crossing\n(green)\u00a0[16, 6].\nThe shaded region begins at $a/M\\simeq 0.8800$,\nwhere $r_{\\rm ISCO}=r_{b}^{\\rm ob}$.\nAt higher spins, the ISCO plunge starts inside\nthe oblate bounce radius.\nThe fold crosses the Cauchy horizon at\n$a/M\\simeq 0.8903$.\nThe light-ring-referenced onset changes sign near\n$a/M\\simeq 0.9108$ and reaches $-17.257M$\nat $a/M=0.99$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46420v1/figS2.svg",
+                "caption": "Figure S2: Constant-amplitude QNM reconstruction for\na Kerr ISCO plunge at $a/M=0.7$ using\nLeaver\u2013Nollert frequencies computed with\n35-digit arithmetic.\nPanels (a) and (c) show normalized strain envelopes\nrelative to the individual strain peaks for\n$\\ell=m$ and $\\elleq m$, respectively.\nPanels (b) and (d) show the corresponding relative\nerrors $|h_{\\rm TD}-h_{N}^{\\rm const}|/|h_{\\rm TD}|$\nfor $N=12$ (solid) and $N=0$ (faint dashed).\nColored vertical lines mark the predicted onset\n$U_{f}-u_{\\rm peak}^{(\\ell,m)}$ for each multipole."
+            }
+        ],
+        "abstract": "Black hole (BH) spectroscopy models gravitational-wave ringdown with constant-amplitude quasinormal modes (QNMs), yet a unified causal convergence criterion for Schwarzschild and Kerr BHs has been lacking. For a point particle plunging into a Kerr BH of mass $M$, we show that a dominant interior fold $u'(r_f)=0$ of the retarded time along the trajectory fixes a common onset $U_f=\\Real[u(r_f)]$. Provided the remaining prefactors are subexponential, the QNM series of every gravitational multipole converges absolutely for $u>U_f$ and diverges for $u<U_f$. As the BH spin $a\\to0^+$, the equatorial fold $r_f\\simeq(2M)^{1/3}a^{2/3}\\to0^+$ continuously recovers the Schwarzschild onset $U_f=u_S=v_S$ at singularity impact, where $u_S$ and $v_S$ are the retarded and advanced times at which the particle reach the singularity, respectively. For plunges from inner most stable circular orbits (ISCO), the fold crosses the Cauchy horizon at $a/M\\simeq0.8903$ and for $a/M > 0.9108$ the onset precedes the light-ring crossing. In the extremal spin limit $a\\to M^-$, the scaled onset $\\kappa_{\\rm H} U_f^{\\rm ISCO}\\to1.0657$, where $\\kappa_{\\rm H}$ is the surface gravity.\n    "
+    },
+    "2612.46464": {
+        "title": "Probing Be-Disk Structure and the Disk Contribution to the Optical-NIR Continuum of LS I +61 303 with DOT/TANSPEC",
+        "authors": [
+            "Sayantan Bhattacharya",
+            "Sudip Bhattacharyya",
+            "Aman Kaushik",
+            "Tarak Chand",
+            "Koshvendra Singh",
+            "Saurabh Sharma"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46464v1/fig01_spectrum.svg",
+                "caption": "Figure 1: Flux-calibrated, telluric-corrected DOT/TANSPEC spectrum of LS\u00a0I\u00a0+61\u00a0303 on 2026 February 27 (22 frames, 2053\u00a0s). Shaded bands are the telluric windows, in which the correction is uncertain (the data are shown in grey); regions with no usable flux are left blank. Ripples in the $K$ band outside the windows may be residual telluric absorption. Emission: H$\\alpha$, He\u2009i\u00a0$\\lambda$10830, and weak Br\u200914/16 and O\u2009i; absorption: He\u2009i $\\lambda\\lambda$5876, 6678, 7065, Pa\u2009$\\delta$, Pa\u200911, interstellar Na\u2009i\u00a0D, and the 6284\u00a0\u00c5 diffuse interstellar band."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46464v1/fig02_line_profiles.svg",
+                "caption": "Figure 2: Continuum-normalized line profiles on 2026 February 27 (blue; $\\phi_{\\rm TG}=0.25$) and February 12 (orange; $\\phi_{\\rm TG}=0.68$) on a velocity axis (air rest wavelengths). The 12 February wavelengths are shifted by $-49$\u00a0$\\mathrm{km\\,s^{-1}}$ ($\\lambda<7800$\u00a0\u00c5), $-15$\u00a0$\\mathrm{km\\,s^{-1}}$ (O\u2009i), and $-23$\u00a0$\\mathrm{km\\,s^{-1}}$ ($\\lambda>9000$\u00a0\u00c5) using telluric lines (Section\u00a02.5); the nights are not resolution-matched here, and the 12 February profiles are sharper. Velocities are in the 27 February pipeline frame, which reads redder than the true topocentric frame by $\\approx+45$\u00a0$\\mathrm{km\\,s^{-1}}$ at H$\\alpha$ and $\\approx+72$\u00a0$\\mathrm{km\\,s^{-1}}$ at He\u2009i\u00a0$\\lambda$10830 (Table\u00a02); the heliocentric correction is $-22$\u00a0$\\mathrm{km\\,s^{-1}}$. Absorption-line panels are median filtered over 3 pixels. The He\u2009i\u00a05876 panel also shows interstellar Na\u2009i\u00a0D at $+770$ and $+1070$\u00a0$\\mathrm{km\\,s^{-1}}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46464v1/fig04_SED.svg",
+                "caption": "Figure 3: Spectral energy distribution on 2026 February 27. Black: line-free, telluric-free continuum bins with a 7% systematic floor. Dashed blue: photosphere only with $R_{V}=3.1$ (requires $E(B-V)=1.25$, $R_{\\star}=12.7$\u00a0$\\mathrm{R}_{\\odot}$; with $R_{\\star}=6.7$\u00a0$\\mathrm{R}_{\\odot}$ fixed the fit fails at the flux level, Table\u00a06). Pink: photosphere plus a reddened disk excess (dotted: photosphere; dash-dotted: excess) with the default priors. Squares: literature photometry at other epochs. Residuals are for the pink model."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46464v1/fig03_red_shoulder.svg",
+                "caption": "Figure 4: Resolution- and wavelength-matched comparison of the H$\\alpha$ (left) and He\u2009i\u00a0$\\lambda$10830 (right) profiles. Top: 27 February ($\\phi_{\\rm TG}=0.25\\pm 0.07$) and 12 February ($\\phi_{\\rm TG}=0.68\\pm 0.07$). Middle: the difference (12 February minus 27 February), the $\\pm 3\\sigma$ statistical null from splitting the 27 February frames in halves, and the H$\\alpha$ red-shoulder velocity range of McSwain et\u00a0al. (2010). Bottom: the red-wing excess ($+300$ to $+700$\u00a0$\\mathrm{km\\,s^{-1}}$) as a function of the assumed correction of the 12 February wavelength scale; the dashed line marks the correction adopted from telluric lines. Velocities are in the 27 February pipeline frame (see the caption of Figure\u00a02); the shaded band is the heliocentric range of McSwain et\u00a0al. (2010) (300\u2013443\u00a0$\\mathrm{km\\,s^{-1}}$), shifted into this frame by the offsets above (a heliocentric frame for their velocities is assumed)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46464v1/fig05_disc_vs_orbit.svg",
+                "caption": "Figure 5: Orbit of the compact object in the orbital plane (orientation arbitrary) for the radial-velocity solution (left) and the polarimetric upper limit on the eccentricity (right), with the disk radii from the H$\\alpha$ peak separation for a critically rotating star with $v\\sin i=349$\u00a0$\\mathrm{km\\,s^{-1}}$ ($i=36^{\\circ}$; 27\u00a0$\\mathrm{R}_{\\odot}$, within the 24\u201330\u00a0$\\mathrm{R}_{\\odot}$ range of Table\u00a04; the Keplerian radius is 13\u201354\u00a0$\\mathrm{R}_{\\odot}$ for $i=25^{\\circ}$\u2013$60^{\\circ}$), the H$\\alpha$ equivalent-width relation (54\u00a0$\\mathrm{R}_{\\odot}$ for $\\mathrm{EW}=-12.2$\u00a0\u00c5, formal uncertainty $\\pm 25$%), He\u2009i\u00a0$\\lambda$10830 (16\u00a0$\\mathrm{R}_{\\odot}$), and the $n=4$ resonance (35\u00a0$\\mathrm{R}_{\\odot}$). Dots mark the two epochs and the thick arcs their $\\pm 0.07$ phase uncertainty. The radii scale with $(v\\sin i)^{2}$ and are indicative."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46464v1/figA2_individual_frames.png",
+                "caption": "Figure A1: Individual frames (grey) and exposure-weighted stacks (color) for 27 February (top) and 12 February (bottom; relative flux) in the H$\\alpha$ and He\u2009i\u00a0$\\lambda$10830 regions and across the optical continuum."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46464v1/figA1_SED_posterior.svg",
+                "caption": "Figure B1: Posterior distributions (default priors) of the stellar radius, reddening, and the disk fractions at $V$ and $K$. Contours enclose 68% and 95% of the samples."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46464v1/figA5_disc_fraction_vs_radius.svg",
+                "caption": "Figure C1: Disk fraction of the continuum in $V$ and $K$ (left) and data $\\chi^{2}$ (right) as a function of the assumed stellar radius at $d=2.55$\u00a0kpc. The band is the adopted $R_{\\star}=6.7\\pm 0.9$\u00a0$\\mathrm{R}_{\\odot}$; for another distance rescale $R_{\\star}$ by $d/2.55$\u00a0kpc."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46464v1/figA4_red_shoulder_tests.svg",
+                "caption": "Figure D1: Robustness of the 12 February red-wing excess. Left, center: residuals after a shift$$+$$smoothing+scale fit to the 27 February profile that excludes $+250$ to $+900$\u00a0$\\mathrm{km\\,s^{-1}}$ (grey). Right: red-wing excess ($+300$ to $+700$\u00a0$\\mathrm{km\\,s^{-1}}$) in each of the eight 12 February frames; the grey bands show the frame-to-frame scatter of the 27 February frames."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46464v1/figA3_differential_RV.svg",
+                "caption": "Figure E1: Differential He\u2009i velocities between the two nights, each measured relative to an interstellar line in the same spectrum, compared with the prediction of the Aragona et\u00a0al. (2009) orbit (horizontal line)."
+            }
+        ],
+        "abstract": "We present optical-near-infrared (0.55-2.4 $\\mu$m) TIFR-ARIES Near-infrared Spectrometer (TANSPEC) spectra of the $\\gamma$-ray binary LS I +61 303 from the 3.6 m Devasthal Optical Telescope (DOT) on 2026 February 12 and 27 ($\\phi_{\\rm TG}=0.68\\pm0.07$ and $0.25\\pm0.07$); only the second is flux calibrated. Both observations show double-peaked H$\\alpha$ (EW $\\approx -11$ to $-12$ A) and He I $\\lambda$10830 (EW $\\approx -12$ to $-15$ A) emission, with He I peaks 1.2-1.3 times further apart, indicating a more compact line-forming region or line opacity. For the assumed stellar radius ($6.7\\pm0.9$ $R_\\odot$) and distance ($2.55\\pm0.20$ kpc), a reddened B0 V photosphere falls well short of the observed energy distribution; an empirical disk excess supplies 33-44% of the $V$-band and 65-75% of the $K$-band light, depending on the unmeasured stellar radius. The H$\\alpha$ peak separation gives a Keplerian disk radius of 13-54 $R_\\odot$ for inclinations of 25-60$^\\circ$, and equivalent-width relations give 31-54 $R_\\odot$, against a periastron separation of 42-44 $R_\\odot$ ($e=0.54$) or $\\geq72$ $R_\\odot$ ($e\\leq0.2$); the absence of Type I-like X-ray outbursts is uninformative about the compact object unless the disk is large and the orbit eccentric. After anchoring the wavelength scales to telluric lines, the 12 February profiles show extra red emission at $\\approx +440$-480 km s$^{-1}$ in both lines, at the phase of a reported H$\\alpha$ shoulder but a tenth as strong and half as wide in H$\\alpha$; it is a single-epoch candidate.\n    "
+    },
+    "2612.46778": {
+        "title": "Spotlights in the sky: a transdimensional Gaussian-Beam framework for mapping the Gravitational Wave Background with Pulsar Timing Arrays",
+        "authors": [
+            "Kushagra N. Nag",
+            "Nihan S. Pol"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46778v1/corner_LSH_nm.png",
+                "caption": "Figure 1: The corner plot showing posteriors for $L\\leq 2$ $c_{LM}$ coefficients. The blue and orange contours corresponds to posterior distributions obtained with the dynesty and PTMCMC samplers respectively. The green contour shows the same with NM framework (using PTMCMC sampler). The red over-plot lines indicate the true values. The posteriors are in very good agreement, validating the Bayesian implementation.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46778v1/rec_pow_trad.png",
+                "caption": "Figure 2: The plot shows the injected sky-maps for LSH and SSH simulations in first and second columns of the top row respectively. The recovered sky-maps using PTMCMC, dynesty and NM frameworks are shown in second, third and fourth rows respectively. See Section IV.1 for a complete discussion.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46778v1/corner_SSH.png",
+                "caption": "Figure 3: Corner plot showing the posterior distributions of $b_{lm}$ coefficients obtained from dynesty (blue contours) and PTMCMC (orange contours) samplers. The left, middle and right panels corresponds to the cases where we simulated the cross-correlations by assuming $\\sigma_{ab}=0.01,0.2,$ and $0.5$ respectively. The red over-plot lines indicate the true values. Going from left to right panel, PTMCMC transitions from inaccurate to accurate recovery with posteriors agreeing with dynesty.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46778v1/model_selection_ssh.png",
+                "caption": "Figure 4: The plot represents $\\log_{10}$ BF as a function of $L_{\\rm max}$, correctly favoring the injected $L_{\\rm max}=6$ model. See Section IV.1.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46778v1/3beams_odds.png",
+                "caption": "Figure 5: The plot shows odds ratio as a function of $N_{\\rm cw}$ from Iso.$+3$ GB test, validating the model selection aspect of our transdimensional framework. The inset plot is a zoomed version for better readability near the true $N_{\\rm cw}$. The legend denotes the different choices of $N_{\\rm cw}$ prior used in the test, where NM corresponds to the run including noise-marginalization.\n\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46778v1/3beams_nm_corner.png",
+                "caption": "Figure 6: Corner plot showing the posterior distribution of $N_{\\rm cw}^{\\rm best}$ Gaussian beam parameters, from Iso. $+$ $3$ GB test, validating the parameter estimation aspect of our transdimensional framework. The blue and orange contours correspond to a single noise realization and NM runs respectively, with the red over-plot lines indicating the true values. Note that $A_{\\rm iso}$, $\\rho_{k}$\u2019s, and $\\sigma_{k}$\u2019s are in their $\\log_{10}$-form, as discussed in Section IV.2.\n\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46778v1/rec_pow_beams.png",
+                "caption": "Figure 7: The simulated (top row) and posterior averaged reconstructed sky-maps (bottom row) from our transdimensional anisotropic Gaussian beam framework. Columns $1$, $2$, and $3$ correspond to our simulations with Iso. $+\\;3$ GB, Stat. Iso. and Stat. Iso. $+\\;2$ GB respectively. "
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46778v1/evidence_1beam.png",
+                "caption": "Figure 8: The plot shows how the evidence for $N_{\\rm cw}=1$ model over $N_{\\rm cw}=0$ scales with $\\sigma_{ab}$ (left column) and $N_{\\rm psrs}$ (right column) for different choices of beam spread $\\sigma_{k}$. Top and middle rows plot the absolute and normalized (by $N_{cc}$) odds ratio, while the third row shows the fraction of runs that favored the isotropic model. For each condition in the legend, individual scatter points represent $10$ distinct noise realizations. See Section V for a complete discussion.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46778v1/evidence_2beam.png",
+                "caption": "Figure 9: The plot shows how the evidence for $N_{\\rm cw}=2$ model over $N_{\\rm cw}=1$ scales with two beams angular separation, $\\sigma_{ab}$ (left column) and $N_{\\rm psrs}$ (right column). Top row plots the absolute odds ratio while the bottom row shows the fraction of runs that favored $N_{\\rm cw}^{\\rm best}=1$. For each condition in the legend, individual scatter points represent $10$ distinct noise realizations. See Section V for a complete discussion.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46778v1/odds_ratio_realistic.png",
+                "caption": "Figure $10$: Posterior odds ratio as a function of $N_{\\rm cw}$ when implementing our transdimensional anisotropic Gaussian beam framework on 10 unique noise realizations (shown with different marker transparency) of our realistic PTA simulation. The top and bottom rows represent the results with and without pair-covariant PFOS, while the left and right columns corresponds to signal and null simulations respectively.\n"
+            }
+        ],
+        "abstract": "Characterizing anisotropy in the gravitational Wave background (GWB) is crucial for understanding its physical origin. Current pulsar timing array (PTA) anisotropy searches typically employ fixed basis decompositions with a priori truncation, imposing an angular resolution that is not adapted to the information content of the PTA data. We present a data-driven approach to GWB map making using a transdimensional Gaussian beam framework, in which the resolution, strength, location, and number of anisotropic structures are inferred directly from the data. Through injection-recovery studies with both idealized and realistic PTA simulations, we demonstrate that the framework reliably recovers anisotropic signals while allowing the data to determine the appropriate model complexity and angular resolution. We also demonstrate the sensitivity of model selection to the choice of a Signal-to-Noise ratio prior, while showing that the reconstructed angular power distribution remains robust. Our transdimensional Bayesian framework jointly enables parameter estimation and model selection, while null-hypothesis testing provides an independent assessment of detection significance.\n    "
+    },
+    "2612.46947": {
+        "title": "Broadband constraints on axion-like particle dark matter from the Coma cluster radio halo and prospects for the SKA",
+        "authors": [
+            "Ramananda Santra",
+            "Samik Mitra",
+            "Aniket Nath"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.46947v1/Coma_spectrum_fit.svg",
+                "caption": "Figure 1: Spectral energy distribution of the Coma cluster radio halo. The\nblack circles denote the flux density measurements used in this work,\ncompiled from [46, 42]. Error bars include a 10 per cent systematic uncertainty added in quadrature to the statistical errors. The blue solid line is a log-parabola fit ($\\chi^{2}_{u}=3.1$);\nred dashed is the Thierbach in-situ reacceleration model ($\\chi^{2}_{u}=3.0$); and green dotted is the simple power law ($\\chi^{2}_{u}=3.7$, shown only for reference and clearly rejected). The lower panel shows residuals (data$-$model)/uncertainty for the two curved fits. The secondary axis at the top gives the corresponding ALP mass $m_{a}=2hu(1+z)/c^{2}$."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46947v1/Coma_spectra_per_mass_bin_fits.svg",
+                "caption": "Figure 2: Per-bin spectral visualisation for the nine science frequency bins.\nEach panel shows the nine science measurements (black points), the Thierbach in-situ background $S_{\\rm CR}$ (blue solid), and the background plus axion signal with the coupling fixed to the aperture-matched $2\\sigma$ Case\u00a03 upper endpoint from the simultaneous 23-point profile likelihood (red dashed). The displayed error bars are the corresponding total uncertainties used in the full spectral likelihood. For visualisation, the red dashed signal shape is evaluated at the central nuisance values; the quoted coupling itself is obtained after profiling the foreground and external nuisance parameters. Case\u00a03 remains the conditional ICM kinetic-temperature benchmark. The inset in each panel resolves the narrow Gaussian axion emission spike within $\\pm 12\\Deltau_{\\rm line}$ of the bin centre frequency; the annotated axion peak flux and its ratio to $S_{\\rm CR}$ show the signal normalization corresponding to the profiled upper endpoint."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46947v1/Axion_mass_limits.svg",
+                "caption": "Figure 3: Exclusion plot for the axion-photon coupling $g_{a\\gam$m_{a}$\\gamma}$ versus axion mass ma. Filled shaded regions: laboratory constraints from haloscope experiments (ADMX\u00a0[3], HAYSTAC\u00a0[38],\nCAPP\u00a0[37], ORGAN\u00a0[44], RBF, UF, TASEH, RADES, QUAX, GrAHal) and the CAST 2024 helioscope\u00a0[5].\nDiagonal band: QCD axion models (KSVZ and DFSZ) from [25], with envelope set by the E/N range $5/3$\u2013$44/3$. The cyan triangles (dashed) are the Bullet cluster limits from Ref.\u00a0[19]. The black solid, dashed, and dotted curves are the revised aperture-matched Coma limits from the simultaneous 23-point profile likelihood for CMB only, CMB+ERB, and the conditional ICM kinetic-temperature prescription, respectively."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46947v1/SKA_band5_prediction_coma.svg",
+                "caption": "Figure 4: Extended exclusion plot including SKA-MID projections for the Coma cluster. Shaded orange (Band\u00a05a) and salmon (Band\u00a05b) regions mark parameter space accessible with 10\u2009h (dashed boundary) and 100\u2009h (solid boundary) observations. The black dotted Coma curve is the aperture-matched Case\u00a03 result from the simultaneous 23-point profile likelihood, and the SKA regions use the same $r_{M}=0.326$ normalisation. Both the current Case\u00a03 curve and the SKA projections are conditional on the ICM kinetic-temperature photon-occupation prescription, evaluated consistently at $T_{\\rm ICM}=8.5\\,\\,\\mathrm{keV}$. These shaded regions are ideal thermal-noise benchmarks; mosaicking and diffuse-flux recovery degrade the 100\u2009h limits as quantified in Table\u00a03. Existing constraints, the QCD axion band, and the Bullet cluster result\u00a0[19] are otherwise plotted with the submitted styles."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.46947v1/Merging_cluster_ga_comparison.png",
+                "caption": "Figure 5: Projected $2\\sigma$ upper limits on the axion\u2013photon coupling constant $g_{a\\gamma\\gamma}$ for 14 galaxy clusters at SKA-MID Band\u00a05b (8.3\u201315.4\u2009GHz, $70\\lesssim m_{a}/\\,\\mu\\mathrm{eV}\\lesssim 130$) assuming 100\u2009h of integration and the Case\u00a03 photon distribution (CMB + ERB + ICM). This figure illustrates as a homogeneous target-ranking proxy under the conditional ICM kinetic-temperature prescription; it uses virial masses and is not the aperture-matched Coma forecast. Clusters are ranked by sensitivity (strongest limit at left), and the colour bar represents the virial mass of the cluster."
+            }
+        ],
+        "abstract": "We present upper limits on the axion-like particle (ALP) photon coupling $g_{a\\gamma\\gamma}$ using 23 radio flux density measurements of the Coma cluster halo spanning 30.9 MHz to 6.6 GHz, probing ALP masses of 0.26--55.9 $\\mu$eV, the widest continuous mass coverage from any single cluster to date. We model the curved synchrotron foreground with a physically motivated in-situ reacceleration spectrum and fit the full radio spectrum at each axion mass using an aperture-matched profile-likelihood analysis. At $m_a=55.9,\\mu$eV, the $2\\sigma$ upper limits are $\\simeq4.35\\times10^{-8}$ GeV$^{-1}$ for both the cosmic microwave background (CMB) alone and the CMB combined with the extragalactic radio background. Under the conditional intracluster medium (ICM) kinetic-temperature prescription for the stimulating photon bath, the limit strengthens to $7.33\\times10^{-12}$ GeV$^{-1}$, below the CAST and horizontal-branch stellar bounds at the high-frequency end, while the lowest-frequency limits remain weaker than these bounds. Above $40,\\mu$eV, the conditional limits are comparable to MADMAX prototype sensitivity. Under the same prescription, an ideal thermal-noise-limited 100 h SKA-MID Band 5b observation of Coma could reach $g_{a\\gamma\\gamma}\\sim7.5\\times10^{-13}$ GeV$^{-1}$ across 70--130 $\\mu$eV. A comparative forecast for 14 galaxy clusters identifies luminosity distance as the dominant factor determining sensitivity, with Ophiuchus ($z=0.028$) emerging as the most promising SKA-MID target, at a projected conditional limit of $\\sim2.70\\times10^{-13}$ GeV$^{-1}$.\n    "
+    }
+}
