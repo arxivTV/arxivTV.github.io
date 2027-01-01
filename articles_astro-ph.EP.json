@@ -1,736 +1,421 @@
 {
-    "2612.47295": {
-        "title": "Habitable-zone Giant-planet Candidates with Astrometric Masses from Gaia DR4: Targets for Exomoon and Trojan Searches",
+    "2612.49222": {
+        "title": "Gaia DR4 Reveals the Retrograde Orbit and Kozai Libration of the Eccentric Giant Planet HD 4113 Ab",
         "authors": [
-            "Sehaj Hitesh Chawla",
-            "Dwaipayan Dubey"
+            "Marvin Morgan",
+            "Jerry W. Xuan",
+            "Darryl Z. Seligman"
         ],
         "keywords": "",
         "figures": [
             {
-                "url": "https://arxiv.org/html/2612.47295v1/fig1_validation.svg",
-                "caption": "Figure 1: DR4 orbits compared with literature values. (a) Period for all 69 DR4 solutions with $p_{\\rm planet}>0.5$ around hosts of known planets, against the closest literature planet below $13\\,M_{\\rm J}$; filled points agree within 10%, and the dotted line marks 1400\u2009d. (b) Eccentricity and (c) mass for the 45 matched pairs; in panel (c), filled points have archive true masses and open points have archive $M\\sin i$. Solid lines show equality."
+                "url": "https://arxiv.org/html/2612.49222v1/HD4113_Octofitter_Combined_Plot1.png",
+                "caption": "Figure 1: Our joint RV and astrometric fit constrains the three-dimensional orbits of HD\u00a04113\u00a0Ab and C. (a): Sky-projected orbit of the brown dwarf HD\u00a04113\u00a0C relative to A (orange), with the VLT/SPHERE and VLTI/GRAVITY relative astrometry (points) with the inset showing the orbit of the giant planet HD\u00a04113\u00a0Ab (blue). East is left and north is up. (b): CORALIE, HIRES, PFS, and MIKE RVs of the host star with the full model (top), the residuals after removing Ab (middle), and the residuals after removing both Ab and C (bottom). (c): Position of A in right ascension and declination minus uniform motion, with the Hipparcos position (orange) and the 77 Gaia DR4 transits (purple). (d): RVs with the signal of C removed, phase-folded on the period of Ab. Thick curves show the posterior median orbit (top left) and the highest-posterior draw (other panels); thin curves show 200 random posterior draws."
             },
             {
-                "url": "https://arxiv.org/html/2612.47295v1/fig2_hz_insolation.svg",
-                "caption": "Figure 2: Host effective temperature against orbit-averaged insolation for all 2,601 astrometric DR4 companions with $p_{\\rm planet}>0.5$ (gray) and for the HZ sample, colored and shaped by tier (24 in tier A, 166 in B, 242 in C and 8 in D). The dark and light bands are the conservative and optimistic HZ of Kopparapu et\u00a0al. [67]. Insolation decreases to the right."
+                "url": "https://arxiv.org/html/2612.49222v1/dI_three_panel.png",
+                "caption": "Figure 2: The retrograde orbit of HD\u00a04113\u00a0Ab lies well within the classical ZLK window. Mutual inclination ($\\Delta I$) as a function of (a) inner semimajor axis, (b) outer companion mass, and (c) the ratio of the quadrupole ZLK and GR precession timescales (Equation\u00a07). Circles show hierarchical systems ($a_{2}/a_{1}\\geq 10$) with inner giant planets, colored by their eccentricity. Error bars indicate true mutual inclinations [77, 45] and arrows indicate lower limits [31, 80]. Gray dots show compact stellar triples [9, 10, 12, 93, 94, 95]. In panel (c), GR precession is expected to suppress ZLK cycles when $\\tau_{\\rm quad}/\\tau_{\\rm GR}>1$ (right side of dotted line). Among the giant planets shown, HD\u00a04113\u00a0Ab is the only one with both a measured $\\Delta I$ in the classical ZLK window (gray band, $39.2^{\\circ}<\\Delta I<140.8^{\\circ}$) and $\\tau_{\\rm quad}/\\tau_{\\rm GR}<1$."
             },
             {
-                "url": "https://arxiv.org/html/2612.47295v1/fig6_completeness.svg",
-                "caption": "Figure 3: Mean completeness of our detection model over the parent sample in the plane of companion mass and orbital period (shading and contours), with the 49 HZ candidates counted in the occurrence rate (points). The dotted lines separate the period ranges of Section\u00a0V.2; no detections are counted above 2000\u2009d."
+                "url": "https://arxiv.org/html/2612.49222v1/kozai_libration.svg",
+                "caption": "Figure 3: HD\u00a04113\u00a0Ab librates in the Kozai resonance. (a) Posterior distribution of the mutual inclination between HD\u00a04113\u00a0Ab and C (gray) compared with the isotropic prior (dashed line). The colored lines mark the 16th and 84th percentile values, which are illustrated below. (b) Phase portraits of HD\u00a04113\u00a0Ab for these two cases, $\\Delta I=108^{\\circ}$ and $125^{\\circ}$. Gray curves mark contours of constant quadrupole-order secular Hamiltonian and the shaded region is the libration island. The separatrix is shown as a dashed curve. The colored curves show each draw\u2019s secular evolution over 0.3\u00a0Myr, and stars mark the present day. (c) $e_{1}$ and $\\Delta I$ along the same evolution tracks."
             },
             {
-                "url": "https://arxiv.org/html/2612.47295v1/fig3_moon_stability.svg",
-                "caption": "Figure 4: Prograde moon stability limit $a_{\\rm crit}$, in planetary radii, against planet eccentricity for the HZ sample, colored and shaped by tier. The dotted line marks Callisto\u2019s orbit around Jupiter (26\u2009$R_{\\rm J}$). The Rosario-Franco et\u00a0al. [96] fit used for $a_{\\rm crit}$ is extrapolated for $e>0.5$."
+                "url": "https://arxiv.org/html/2612.49222v1/tidal_afinal.png",
+                "caption": "Figure 4: HD\u00a04113\u00a0Ab is unlikely to become a hot Jupiter through its present ZLK cycles. Tidal circularization time $\\tau_{e}$ (Equation\u00a09) as a function of final semimajor axis $a_{\\rm final}$ (Equation\u00a01) and the planet\u2019s tidal quality factor $Q^{\\prime}$. We use $M_{\\star}=1.03\\,M_{\\odot}$, $m_{1}=2.5\\,M_{\\rm Jup}$, and $R_{1}=1\\,R_{\\rm Jup}$. Dashed lines mark $\\tau_{e}=10^{7}$ and $10^{12}$\u00a0yr, and the solid line corresponds to the age of the system, $\\simeq$5\u00a0Gyr. The gray band marks the $1\\sigma$ range of $a_{\\rm final}$ of HD\u00a04113\u00a0Ab at its peak eccentricity and the dotted line marks the hot Jupiter limit of 0.1\u00a0au. The fact that HD\u00a04113\u00a0Ab is still eccentric today is unsurprising, as it only requires $Q^{\\prime}\\gtrsim 10^{2}$."
             },
             {
-                "url": "https://arxiv.org/html/2612.47295v1/fig4_trojan_nbody.svg",
-                "caption": "Figure 5: Fraction $f_{\\rm Troj}$ of the 18 Trojan test particles, started at $L_{4}$ and $L_{5}$, that remain co-orbital for $10^{4}$ orbits, against the planet\u2019s DR4 eccentricity. Each point is one HZ candidate, colored and shaped by tier. With 18 particles per system the fraction takes discrete values; the points are shifted vertically by up to 0.012 to show how many coincide, most of them at zero. Thick black bars give the mean in each eccentricity bin of Section\u00a0V.4 ($e<0.1$, 0.1\u20130.2, 0.2\u20130.3 and $\\geq 0.3$), placed at the bin center, and the error bars its standard error. A system is called Trojan-stable if the fraction is at least 0.5."
+                "url": "https://arxiv.org/html/2612.49222v1/HD4113_Corner_Plot.png",
+                "caption": "F$i$gur$e$ 5: Joint posterior distributions $$a$$nd covariances of the orbital parameters of HD\u00a04113\u00a0Ab and HD\u00a04113\u00a0C. Panels show the mass of the host star ($$M$_{\\rm A}$) and the mass (M), semimajor axis (a), eccentricity (e), inclination (i), and ascending node ($\\Omega$) of C and Ab; a is derived from the fitted period and masses. Dashed lines and titles give the marginal MAP value and the bounds of the 68.3% highest-density interval that contains it (Table\u00a01), computed from all 65,536 posterior draws."
             },
             {
-                "url": "https://arxiv.org/html/2612.47295v1/fig5_distance_mass.svg",
-                "caption": "Figure 6: Median companion mass $M_{2}$ against distance for the HZ sample, colored and shaped by tier. The ten highest-ranked tier A and B candidates are circled and labeled with their rank in Table\u00a05."
+                "url": "https://arxiv.org/html/2612.49222v1/HD4113_Octofitter_Combined_Plot2.svg",
+                "caption": "Figure 6: Astrometric constraints on the orbits of HD\u00a04113\u00a0Ab and C. (a) Gaia DR4 epoch astrometry of HD\u00a04113\u00a0A. The black curve displays the orbit of A\u2019s photocenter about the A\u2013Ab barycenter due to Ab for the highest-posterior draw and the blue curves represent 200 posterior draws. Purple points represent the 77 DR4 transits, plotted as along-scan residuals relative to the model track, with $\\pm 1\\sigma$ uncertainties along the scan direction. The barycentric motion and the reflex motion due to C are removed. Panels (b) and (c) show the separation and position angle of HD\u00a04113\u00a0C relative to A versus time, respectively. The VLT/SPHERE data (circles) and VLTI/GRAVITY (diamond) relative astrometry are plotted with the highest-posterior orbit (black) and 200 posterior draws (orange). The lower panels show the residuals."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.49222v1/hd4113B_orbit.png",
+                "caption": "Figure 7: Orbit of HD\u00a04113\u00a0B inferred with lofti_gaia. The left and middle panels show the posterior distributions of $\\Delta I_{\\rm BC}$ and $i_{\\rm B}$, respectively, compared with isotropic priors (dashed curves). The red band marks the 68% credible interval for $i_{\\rm C}$. The classical ZLK window (gray band) contains $>99.9\\%$ of the posterior draws, compared with 77% for isotropic orientations. The right panel shows the joint posterior of $a_{\\rm B}$ and $e_{\\rm B}$. Orbits in the gray region, including that adopted by Liu et al. [70] (cross), have apastron distances smaller than the projected separation of B (2055\u00a0au) and are therefore excluded."
             }
         ],
-        "abstract": "Giant planets in the habitable zone (HZ) could host habitable moons and Trojan planets, but most known ones have only minimum masses. Gaia DR4 provides astrometric orbits for thousands of nearby companions, and hence true masses if they are dark. We find about 440 giant-planet candidates (400-468 for luminosity shifts of $\\pm0.025$ dex) that are more likely than not to have masses below $13 M_{\\rm J}$ and orbits in the optimistic HZ. Of these, 414 are in systems with no known planet, 190 have the most reliable DR4 solutions, and 90 lie within 100 pc. The Gaia consortium's exoplanet probabilities sum to only about 271 among the 386 candidates that have one. A refit of the epoch astrometry of the 133 candidates with DR4 periods above 1400 d, assuming a log-flat period prior and substellar companions, leaves 56-57 likely in the HZ. For 377 candidates, a moon could be dynamically stable and, on average, below the runaway-greenhouse flux; for 182 of them it would exceed that flux near pericenter. Trojans survive $10^4$ orbits in 81 systems at the DR4 eccentricities, and in about 45 (16-82) for a plausible eccentricity distribution. At periods of 800-2000 d we find 2.1 (1.7-2.6) HZ giants of 1-13 $M_{\\rm J}$ per 100 stars per unit $\\ln P$ for the RV mass function (1.7-3.3 for others). RV surveys predict 1.7-2.2. Without previously known planets, our rate has a lower limit of 1.4. We give RV predictions and a machine-readable list.\n    "
+        "abstract": "High-eccentricity giant planets are natural progenitors of hot Jupiters through migration driven by von Zeipel--Lidov--Kozai (ZLK) cycles. However, testing this formation channel requires measurements of not only eccentricity but also the mutual inclination ($\\Delta I$) between the planet and perturber orbits, which cannot be constrained by radial velocities (RVs) alone. HD 4113 A hosts a highly eccentric giant planet discovered via RVs, HD 4113 Ab ($a\\simeq1.3$ au, $e\\simeq0.90$), and a directly imaged brown dwarf companion, HD 4113 C ($a\\simeq32$ au, $e\\simeq0.54$). We jointly fit the Gaia DR4 epoch astrometry, Hipparcos astrometry, and 22 years of RVs for HD 4113 A, along with the relative astrometry of C. This yields a true mass of $2.5^{+0.5}_{-0.6}\\,M_{\\rm Jup}$ for Ab and the three-dimensional orientations of both orbits. Although the sky-plane inclinations of Ab and C differ by only $\\simeq50^\\circ$, we find that Ab orbits retrograde relative to the brown dwarf, with a mutual inclination of $\\Delta I=113^{+10}_{-7}{}^\\circ$. In most posterior draws, the argument of periastron of Ab relative to the invariable plane librates about $90^\\circ$. HD 4113 Ab is therefore the first exoplanet known to librate in the Kozai resonance. The eccentricity of Ab oscillates between $\\simeq0.76$ and $\\simeq0.92$ and is near its maximum today. Even at peak eccentricity, however, the planet typically comes no closer than $\\simeq0.11$~au to its host star, too far for efficient tidal migration. These results illustrate that even sustained ZLK cycles driving a giant planet to $e\\simeq0.9$ need not lead to the formation of a hot Jupiter.\n    "
     },
-    "2612.47433": {
-        "title": "An Open-Source Transit Search of 6,667 M and K Dwarfs in TESS Sectors 85--86 and the Sub-Neptune Candidate TIC 65575657",
+    "2612.49240": {
+        "title": "Organic complexity in UV-irradiated CH$_3$OH:NH$_3$ ice residues",
         "authors": [
-            "Cemre Metin Karademir"
+            "Marissa A. Maney",
+            "Mahesh Rajappan",
+            "Noam Lotem",
+            "John M. Eiler",
+            "Karin I. \u00d6berg"
         ],
         "keywords": "",
         "figures": [
             {
-                "url": "https://arxiv.org/html/2612.47433v1/flti_completeness_v4.png",
-                "caption": "Figure 1: Injection\u2013recovery results for the Sector 85\u201386 search. (a) Fraction of periodic injections recovered by BLS (circles) and after the Stage-1 vetoes (squares) as a function of the expected SNR of the injection; the dotted line marks 7.1. (b) Periodic injections passing the vetoes with expected ${\\rm SNR}\\geq 7.1$, by injected period and planet radius; each cell gives recovered/injected. (c) Single-transit injections (619, excluding the pre-fix batch) passing detection, the Stage-1 vetoes, and the gap_edge rule, by injected duration and planet radius. Empty cells contain no injections."
+                "url": "https://arxiv.org/html/2612.49240v1/Figure_1.png",
+                "caption": "Figure 1: Front (A) and side (B) photos of the SPACEMOUSE ultra-high vacuum (UHV) experimental setup. Major components of the system, including the main UHV chamber, load-lock chamber, cryostat, rotary stage, doser, quadrupole mass spectrometer (QMS), UV lamp, photodiode assembly, and transporter arms, are indicated. (C) Interior view of the main UHV chamber through the viewport, showing the cryogenic sample assembly, including the radiation shield, sample holder, removable sample plate, and substrate."
             },
             {
-                "url": "https://arxiv.org/html/2612.47433v1/TIC_65575657_6transit_lc.svg",
-                "caption": "Figure 2: TESS-SPOC PDCSAP_FLUX of TIC\u00a065575657 for the six transits used in the fit: Sector\u00a018 (orange squares, 30-min cadence; E$-358$ excluded) and Sector\u00a086 (blue circles, 200\u00a0s). Top: phase-folded light curve with 15-min inverse-variance-weighted bins (black) and the MCMC model for 200-s (solid red) and supersampled 30-min (dashed red) data. Middle: residuals. Bottom: the six individual transits, labeled by sector and epoch, with the joint model."
+                "url": "https://arxiv.org/html/2612.49240v1/Figure_2.png",
+                "caption": "Figure 2: Representative residue formed from UV irradiation of $\\text{CH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}\\text{OH}$:$\\text{NH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}$ (2:1 gas mixture) ice on a quartz substrate. (A) Full substrate showing spatially nonuniform brown and red film concentrated near the center. (B) Zoomed view highlighting sub-mm crystalline features associated with the UV irradiation footprint."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.49240v1/Figure_3.svg",
+                "caption": "Figure 3: Comparison of three residue solutions (S1, S2, and S3) analyzed by Orbitrap mass spectrometry following UV irradiation of $\\text{CH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}\\text{OH}$:$\\text{NH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}$ ices for 46\u00a0h at 50\u00a0K (S1), 46\u00a0h at 75\u00a0K (S2), and 92\u00a0h at 75\u00a0K (S3). In the bottom panel, detected CHN- and CHNO-bearing products are labeled."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.49240v1/Figure_4.svg",
+                "caption": "Figure 4: Assigned CHNO molecular formulas identified in experiments S1\u2013S3 under non-formic acid (non-FA) and formic acid (FA) analysis conditions. (A) Total number of assigned CHNO molecular formulas for each experiment. (B,C) Histograms showing the distribution of assigned CHNO molecular formulas as a function of observed $m/z$ for the non-FA (left) and FA (right) analyses. Summary statistics for each experiment are provided in Table\u00a03."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.49240v1/Figure_5.svg",
+                "caption": "Figure 5: Van Krevelen comparison of ice residues produced in this work and by Danger et al. [26].\n(A) $\\text{CH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}\\text{OH}$:$\\text{NH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}$ residue S3 (75\u00a0K, 92\u00a0h) and\n(B) $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O}$:$\\text{CH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}\\text{OH}$:$\\text{NH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}$ pre-accretional residue, restricted to the common 147\u2013300\u00a0Da mass range. For this comparison, S3 peaks were required to have S/N $\\geq$ 3 and assignments were restricted to a 3\u00a0ppm mass tolerance and DBE = 0\u201320 (Appendix\u00a0D). Formulas are classified as CHNO, CHO, or CHN. Black outlines indicate molecular formulas (C, H, N, and O composition) detected in both residues. Marker area scales logarithmically with ion intensity and is normalized independently within each dataset.\nSmall, medium, and large marker sizes correspond approximately to intensities of\n$10^{3}$, $10^{5}$, and $10^{7}$ for S3, and $10^{4}$, $10^{6}$, and $10^{8}$\nfor the Danger et al. [26] residue, respectively."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.49240v1/Figure_6.svg",
+                "caption": "Figure 6: Top: Calibrated Orbitrap ESI(+) mass spectra from the non-FA residue solution showing molecular formulas consistent with glycine, alanine, aminoisobutyric acid (AIB), proline, and valine in the residue produced from a $\\text{CH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}\\text{OH}$:$\\text{NH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}$ ice irradiated for 92\u00a0h at 75\u00a0K (S3), compared to a non-irradiated blank experiment (SB1). Bottom: Corresponding isotopically shifted detections in the non-FA residue solution produced from a $\\hphantom{{}^{\\text{13}}_{\\text{}}}{\\vphantom{\\text{X}}}{}^{\\mathchoice{\\hbox to0.0pt{\\hss$\\displaystyle\\vphantom{\\smash[t]{\\text{2}}}\\text{13}$}}{\\hbox to0.0pt{\\hss$\\textstyle\\vphantom{\\smash[t]{\\text{2}}}\\text{13}$}}{\\hbox to0.0pt{\\hss$\\scriptstyle\\vphantom{\\smash[t]{\\text{2}}}\\text{13}$}}{\\hbox to0.0pt{\\hss$\\scriptscriptstyle\\vphantom{\\smash[t]{\\text{2}}}\\text{13}$}}}\\kern 0.0pt\\text{CH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}\\text{OH}$:$\\hphantom{{}^{\\text{15}}_{\\text{}}}{\\vphantom{\\text{X}}}{}^{\\mathchoice{\\hbox to0.0pt{\\hss$\\displaystyle\\vphantom{\\smash[t]{\\text{2}}}\\text{15}$}}{\\hbox to0.0pt{\\hss$\\textstyle\\vphantom{\\smash[t]{\\text{2}}}\\text{15}$}}{\\hbox to0.0pt{\\hss$\\scriptstyle\\vphantom{\\smash[t]{\\text{2}}}\\text{15}$}}{\\hbox to0.0pt{\\hss$\\scriptscriptstyle\\vphantom{\\smash[t]{\\text{2}}}\\text{15}$}}}\\kern 0.0pt\\text{NH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}$ ice irradiated for 92\u00a0h at 75\u00a0K (S5), compared to a non-irradiated blank experiment (SB2). Spectra are plotted as $\\Delta m/z$ relative to the assigned theoretical monoisotopic [M+H]+ masses of the assigned formulas and normalized to the intensity of the assigned feature in each panel. Vertical dotted lines indicate the assigned [M+H]+ masses ($\\Delta m/z=0$). Insets provide an expanded view of the weaker glycine signal in both experiments."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.49240v1/Figure_7.svg",
+                "caption": "Figure 7: Calibrated Orbitrap ESI(+) spectra for proline- and valine-consistent formulas in residues S1 (50\u00a0K, 46\u00a0h), S2 (75\u00a0K, 46\u00a0h), and S3 (75\u00a0K, 92\u00a0h) versus a non-irradiated blank (SB1), plotted relative to theoretical protonated masses and normalized to the S3 peak. The dashed line marks the confidence threshold ($\\mathrm{NL_{science}/NL_{blank}}>100$), which only S3 exceeds, demonstrating greater detectability in the warmer, longer-duration, higher-dose experiment."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.49240v1/Figure_A1.svg",
+                "caption": "Figure A1: \nComparison of SPACEMOUSE TPD profiles (solid lines) with SPACEKITTEN peak desorption temperatures (dotted lines) for $\\text{CH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{4}}}$, $\\text{NH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}$, and $\\text{CH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}\\text{OH}$. Traces are independently normalized to their peak intensities to facilitate comparison of desorption temperatures.\n"
+            },
+            {
+                "url": "https://arxiv.org/html/2612.49240v1/Figure_B1.svg",
+                "caption": "Figure B1: Comparison of the manufacturer reported VUV emission spectrum of the $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{D}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$ lamp (Hamamatsu Photonics K.K. L11798 through a $\\text{MgF}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$ window) with gaussian fits of $\\text{CH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}\\text{OH}$ and $\\text{NH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}$ wavelength-dependent ice absorption cross sections, $\\mathrm{\\sigma(\\lambda)}$ measured at 8\u00a0K [19]. Shaded areas indicate the wavelength regions where lamp photons overlap the photoactive bands of each ice."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.49240v1/Figure_C1.svg",
+                "caption": "Figure C1: Quadratic calibration curves were generated by identifying consistent peaks across residues S1\u20145. A separate calibration using 12 amino acid standards was included as a reference to validate the mass accuracy."
             }
         ],
-        "abstract": "We searched 200-s TESS-SPOC light curves of 6,667 M and K dwarfs ($T_{\\rm eff} \\le 5200$ K, $R_\\star \\le 0.80 R_\\odot$, $T \\le 13.5$) from Sectors 85 and 86 with an open-source pipeline; 6,657 were processed. A Box Least Squares search with analytic vetoes and a single-event detector produced 35 periodic and 19 single-transit crossings on 53 stars. Scripted rules (including a combined ${\\rm SNR} \\ge 7.1$) and three manual overrides classify them as 28 false alarms, 4 eclipsing binaries, 2 nearby eclipsing binaries, 11 gap-edge events, 5 noise events, 2 asteroid crossings (one confirmed in pixel data), 1 background artifact, and 1 planet candidate. With all sectors included, two of the 28 false alarms exceed 7.1: one is a nearby eclipsing binary and one (${\\rm SNR} = 8.9$) is unresolved. Injections on 323 stars show that 41.3% of 1,292 periodic signals pass the search, the vetoes, and an injected-depth stand-in for the SNR cut, and 27.0% of 619 single transits pass detection, vetoes, and the gap-edge rule. Multi-day data gaps lower the BLS recovery of strong signals with only two or three transits to 40.2%. The candidate, TIC 65575657, is a $T = 10.69$ K dwarf at 102 pc with six transits in Sectors 18 and 86: $P = 5.1878696 \\pm 0.0000096$ d, depth $2141^{+109}_{-101}$ ppm, and $R_p = 3.67^{+0.41}_{-0.39} R_\\oplus$. Pixel-response-function fits to difference images prefer the target over the $10.7''$ neighbor TIC 65575661 by a nominal $\\Delta\\chi^2 = 18.6$. TRICERATOPS gives ${\\rm FPP} = 0.028 \\pm 0.003$ and ${\\rm NFPP} = 0.0088 \\pm 0.0006$; both exceed the validation limits, so the signal remains a candidate. Validation needs ground photometry of TIC 65575661 and a contrast curve. The signal had been publicly listed in 2026 October (eumemic 2026; Molina 2026); our detection is an independent blind recovery.\n    "
+        "abstract": "Meteorites contain a vast array of organic molecules, some of which may have contributed to prebiotic chemistry on early Earth. One potential source of this molecular complexity is the energetic processing of interstellar and protostellar ices, where ultraviolet (UV) radiation gives rise to radicals, driving a rich organic ice chemistry. To investigate this organic production channel, we irradiate methanol-ammonia (CH$_3$OH:NH$_3$) ice analogs under astrophysically relevant conditions, including isotopically labeled mixtures to confirm carbon and nitrogen assignments. Following UV irradiation and thermal processing, refractory organic residues are recovered and analyzed using high-resolution Orbitrap mass spectrometry. The residues contain a diverse suite of organic products, including hexamethylenetetramine (HMT) and related compounds, and are enriched in nitrogen but depleted in oxygen relative to the starting ice composition (starting ice: C/O:H/C:N/C = 1.0:5.0:0.3; residue: 5.1:1.9:0.5). We identify seventeen molecular formulas consistent with amino acids, including formulas corresponding to fifteen of the twenty proteinogenic amino acids. These include molecular formulas consistent with arginine, asparagine, and a C$_7$ amino acid that, to our knowledge, have not previously been reported in astrophysical ice analog experiments, although structural isomers cannot be distinguished by the present analysis. Eleven of these overlap with formulas reported in samples from asteroid Bennu. These results demonstrate that UV processing of ammonia-rich interstellar ice analogs produces chemically diverse, nitrogen-rich organic residues containing numerous molecular formulas consistent with amino acids, supporting interstellar ice photochemistry as a source of prebiotically relevant organic material incorporated into primitive asteroids and meteorites.\n    "
     },
-    "2612.47604": {
-        "title": "Revisiting the protoplanet candidates in MWC 758: A panchromatic view of the system with high-contrast imaging from LBT",
+    "2612.49500": {
+        "title": "Translunar Mean-Motion Resonance Zones, Heteroclinic Transport, and Circumterrestrial Interlopers",
         "authors": [
-            "M. C. Vega-Pallauta",
-            "D. Mesa",
-            "S. Antoniucci",
-            "C. Desgrange",
-            "G. Li Causi",
-            "V. D'Orazi",
-            "G. Chauvin",
-            "F. Pedichini",
-            "R. M. Anche",
-            "D. Barbato",
-            "M. Bergomi",
-            "E. Carolo",
-            "J. Carlson",
-            "S. Di Filippo",
-            "M. Dima",
-            "S. Ertel",
-            "F. D'Alessio",
-            "D. Fasano",
-            "J. Farinato",
-            "T. Gomes Machado",
-            "D. Greggio",
-            "Th. Henning",
-            "J. Hom",
-            "F. Laudisio",
-            "C. Lazzoni",
-            "J. Leisenring",
-            "L. Lessio",
-            "A. Lorenzetto",
-            "L. Marafatto",
-            "E. Marini",
-            "L. Merli",
-            "L. Mohr",
-            "M. Montoya",
-            "J. Patience",
-            "R. Piazzesi",
-            "J. Power",
-            "D. Ricci",
-            "V. Testa",
-            "G. Umbriaco",
-            "P. Vaccari",
-            "D. Vassallo",
-            "V. Viotto",
-            "K. Wagner"
+            "Anjali Rawat",
+            "Bhanu Kumar",
+            "Aaron J. Rosengren",
+            "Shane D. Ross"
         ],
         "keywords": "",
         "figures": [
             {
-                "url": "https://arxiv.org/html/2612.47604v1/SV_disk_img_r2_corrected_labels.png",
-                "caption": "(a) "
+                "url": "https://arxiv.org/html/2612.49500v1/combined_rot_inertial.png",
+                "caption": "Figur$e$ 1: \nCoordin$a$te systems used in the Earth\u2013Moon PCR3BP:\n(Blue) Non-dimensional barycentric (B) co-rotating $$(x,y)$$ frame, with the Earth and Moon fixed at $(-\\mu,0)$ and $(1-\\mu,0)$, respectively.\n(Black) Geocentric inertial frame illustrating the osculating orbital elements with respect to the spacecraft\u2019s instantaneous synodic position (x,y): inertial longitude of perigee, $\\varpi_{\\mathrm{iner}}$; synodic longitude of perigee, $\\varpi$; true anomaly, $u$; semi-major axis, a; and eccentricity, e.\n"
             },
             {
-                "url": "https://arxiv.org/html/2612.47604v1/SN_disk_img_r2_corrected_labels.png",
-                "caption": "(b) "
+                "url": "https://arxiv.org/html/2612.49500v1/poincare-map-with-manifold.png",
+                "caption": "Figure 2: \nSchematic of the apogee Poincar\u00e9 section $\\Sigma_{C}$, showing center-type (stable) and saddle-type (unstable) fixed points of the map. The stable and unstable manifold branches emanating from the saddle-type fixed point intersect at primary intersection points (PIPs), selected here as boundary intersection points (BIPs) to delimit the separatrix defining the upper and lower boundaries of the enclosed resonance zone. The arrow labeled $\\hat{\\Sigma}$ indicates the sense in which trajectories cross $\\Sigma_{C}$, with only crossings satisfying $\\dot{\\ell}>0$ retained (Eq.\u00a012).\n"
             },
             {
-                "url": "https://arxiv.org/html/2612.47604v1/LM_disk_img_r2_corrected_labels.png",
-                "caption": "(c) "
+                "url": "https://arxiv.org/html/2612.49500v1/14_varpi_C_PF_PD.png",
+                "caption": "Figure 3: \nSymmetry-breaking pitchfork bifurcation diagram for $1{:}4$ weak un$s$table and asymmetric orbits. This behavior is shown by $1{:}2$ and $1{:}3$ orbits as well. Color gives the magnitude of the stability index s (Eq.\u00a018); between the two pitchforks the symmetric orbits have $s>1$, whereas the unstable asymmetric orbits have $s<-1$. Squares mark period-doubling bifurcations ($s=-1$), labeled by their Jacobi constant.\n"
             },
             {
-                "url": "https://arxiv.org/html/2612.47604v1/SV_pointsources_img.png",
-                "caption": "(d) "
+                "url": "https://arxiv.org/html/2612.49500v1/Exterior_PM_l=pi_C=3.2500_13_14_new.png",
+                "caption": "Figure 4: \nApogee Poincar\u00e9 map at $C=3.25$ showing the exterior $1{:}3$\nand $1{:}4$ lunar MMRs. Stable and unstable invariant manifolds\nassociated with the symmetric strong and weak unstable resonant\nperiodic orbits surround pairs of asymmetric stable resonant islands,\nrevealing the embedded phase-space structure characteristic of the\nexterior $1{:}n$ resonances.\n"
             },
             {
-                "url": "https://arxiv.org/html/2612.47604v1/SN_pointsources_img.png",
-                "caption": "(e) "
+                "url": "https://arxiv.org/html/2612.49500v1/14_combined_new.png",
+                "caption": ""
             },
             {
-                "url": "https://arxiv.org/html/2612.47604v1/LM_pointsources_img.png",
-                "caption": "(f) "
+                "url": "https://arxiv.org/html/2612.49500v1/13_combined_new.png",
+                "caption": ""
             },
             {
-                "url": "https://arxiv.org/html/2612.47604v1/MWC758_contrast_curves_all.svg",
-                "caption": "Figure 2: Five-sigma contrast as a function of angular separation from the central star for MWC 758 observations at (a) $$H$$$\\alpha$, (b) H band, and (c) $L^{\\prime}$ band. Solid lines represent the contrast curves for the LBT instruments: SHARK-VIS (blue), SHARK-NIR (red), and LMIRCam (purple). The dotted and dashed lines are contrast curves from other observations of the system in similar bands for comparison: SPHERE/ZIMPOL (Cugno et al. 2019), SPHERE/IRDIS (Boccaletti et al. 2021), Keck/NIRC2 (Reggiani et al. 2018), and LBT/LMIRCam (Wagner et al. 2019). The contrast and separation of the companion candidates are indicated for MWC 758 b (squares) and MWC 758 c (circles). The contrast in the H band for both companion candidates was estimated from evolutionary models while assuming no local extinction. The arrows indicate the direction in which the predicted contrasts would shift in the presence of extinction. Their lengths are arbitrary, as the amount of extinction in the disc is unknown."
+                "url": "https://arxiv.org/html/2612.49500v1/12_combined_new.png",
+                "caption": ""
             },
             {
-                "url": "https://arxiv.org/html/2612.47604v1/mwc758_SN_probmap_BEX-cond-hottest_log_detprob.png",
-                "caption": "Figure 3: Probability maps for the detection of companions in the MWC 758 system with the SHARK-NIR (top) and LMIRCam (bottom) observations. The colour scale indicates the probability of detecting a companion assuming a uniform logarithmic distribution of semi-major axes and masses. The orange circles mark the separation and the approximate upper mass limit (5\u2009MJup) considered for the previously reported candidate companions from Reggiani et al. (2018) and Wagner et al. (2023). The contours outline regions of 10%, 50%, 68%, 90%, and 99% detection probability."
+                "url": "https://arxiv.org/html/2612.49500v1/12_map_L2tube_nozone.png",
+                "caption": "Figure 6: \nInteraction between the $1{:}2$ resonant manifold structure and the\napogee-section cut of the $L_{2}$ Lyapunov-orbit stable manifold tube at $C=3.10$.\n"
             },
             {
-                "url": "https://arxiv.org/html/2612.47604v1/mwc758_LM_probmap_BEX-cond-hottest_log_detprob.png",
-                "caption": "Figure 3: Probability maps for the detection of companions in the MWC 758 system with the SHARK-NIR (top) and LMIRCam (bottom) observations. The colour scale indicates the probability of detecting a companion assuming a uniform logarithmic distribution of semi-major axes and masses. The orange circles mark the separation and the approximate upper mass limit (5\u2009MJup) considered for the previously reported candidate companions from Reggiani et al. (2018) and Wagner et al. (2023). The contours outline regions of 10%, 50%, 68%, 90%, and 99% detection probability."
+                "url": "https://arxiv.org/html/2612.49500v1/BIP_alternative_13_weak.png",
+                "caption": "Figure 7: \nWeak $1{:}3$ resonance zones at (a) $$$C$$=3.20$, (b) $C=2.94$,\n(c) $C=2.80$, and (d) $C=1.90$. As C decreases, the separatrices\nexpand and meet at $\\varpi=\\pi$, first along the upper branches (b)\nand then also along the lower branches (c), forming an alternative\nboundary which is not chosen (blue). At still lower C, the zones contract and the\nbranches no longer meet (d). The original BIPs (yellow) remain valid\nPIPs throughout and are retained.\n"
             },
             {
-                "url": "https://arxiv.org/html/2612.47604v1/MWC758c_AV_vs_mass_discrete_ages.svg",
-                "caption": "Figure 4: Required extinction to reproduce the observed magnitude of the companion candidate MWC 758 c for companion masses between 1 and 14\u2009MJup, according to different evolutionary models."
+                "url": "https://arxiv.org/html/2612.49500v1/all_widths_alpha_12_13_14_completed.svg",
+                "caption": "Figure 8: \nGlobal $(a,e)$ projection of the resonance zones associated with the\nstrong and weak families of the exterior $1{:}2$, $1{:}3$, and\n$1{:}4$ lunar MMRs, assembled over $1.50\\leq $C$\\leq 3.56$ in\nincrements of $\\Delta C=0.02$. Purple, red, and blue shading denote\nthe strong zones of the $1{:}2$, $1{:}3$, and $1{:}4$ resonances,\nrespectively, with lighter shades for the branches of higher\neccentricity; green, magenta, and gold denote the corresponding weak\nzones. Markers show $a_{\\min}$ and $a_{\\max}$ of each zone at the\nsampled Jacobi constants, with triangles for the\nintermediate-eccentricity strong branches and circles for all other\nzones. Thin black curves are Tisserand curves\n(Eq.\u00a09) labeled by C, and the dashed vertical line\nmarks the lunar distance, $a=1$\u00a0NDU.\n"
             }
         ],
-        "abstract": "Structures in protoplanetary discs can be the result of interactions between one or more forming planets and the disc. The Herbig Ae star MWC 758 in the Taurus star-forming region hosts a protoplanetary disc with a double-spiral structure that has been hypothesised to have been induced by one or more companions. With this work, we aim to confirm two companion candidates in the MWC 758 system reported in the literature. By comparing our detection limits with those from both previous detections and non-detections, we sought to reconcile the conflicting evidence and provide constraints on the masses and accretion rates of these protoplanet candidates. We present high-contrast imaging observations obtained with three instruments at the Large Binocular Telescope, SHARK-VIS (H$\\alpha$, 0.6563 $\\mu$m), SHARK-NIR ($H$ band, 1.65 $\\mu$m), and LMIRCam ($L'$ band, 3.8 $\\mu$m), in order to search for accretion signatures and thermal emission from potential companions. Our observations resolved the disc's spiral arms and substructures, but we did not detect any point-like sources at the locations of previously detected planetary companion candidates. Our H$\\alpha$ observations provide the deepest accretion luminosity limits to date for this system, and we show that a 5 M$_{\\rm{Jup}}$ protoplanet outside the spiral arms would only be detectable if accreting at ${\\dot{M}}\\geq10^{-8} \\rm{M_{Jup} yr^{-1}}$, assuming that the levels of extinction and variability are negligible. Using evolutionary models, we found that a planetary-mass companion cannot produce the observed $L'$-band magnitude of the point-like source previously detected within the spiral arms. Our results disfavour the previously proposed protoplanet candidate MWC 758 b within the spiral arms, and our non-detection is consistent with MWC 758 c being a planetary-mass object outside the spiral arms.\n    "
+        "abstract": "The translunar realm - the region beyond the Moon yet within Earth's Hill sphere, a circumterrestrial analogue of the trans-Neptunian region - is dominated by a complex network of lunar and solar mean-motion resonances (MMRs). We study the $1{:}2$, $1{:}3$, and $1{:}4$ exterior lunar MMRs in the Earth-Moon planar circular restricted three-body problem (PCR3BP) via apogee Poincar\u00e9 maps in the synodic longitude of perigee-semi-major axis plane. Each $1{:}n$ resonance exhibits an embedded manifold structure comprising weak and strong unstable periodic orbits. We delineate their regions of influence - resonance zones - using the semi-major-axis extent of the bounding separatrices and assemble a global dynamical map in the semi-major axis-eccentricity plane, revealing zones whose semi-major-axis extents range from cislunar values to nearly Earth's Hill radius within this model, with substantial mutual overlap. Heteroclinic connections between translunar ($1{:}3$) and cislunar ($2{:}1$, $3{:}1$) resonances are identified through $L_1$-$L_2$ Lyapunov-orbit-tube dynamics, and operational times-of-flight are estimated via a point-to-set proximity measure. Catalog-anchored dynamical reconstructions of three circumterrestrial interlopers that undergo translunar-cislunar transitions (Explorer 33, Falcon 9 R/B 40391, and CZ-3B R/B 39459) and a wholly translunar comparator (CZ-3B R/B 43846) are overlaid onto PCR3BP Poincar\u00e9 maps, and spatial CR3BP propagations qualitatively reproduce the principal resonant and chaotic regions sampled by these trajectories and, in several cases, their resonance transitions. The resulting framework applies to artificial circumterrestrial interlopers and may also contribute to understanding the temporary capture and transport of natural small bodies.\n    "
     },
-    "2612.47732": {
-        "title": "Trans-Neptunian Objects in Crowded Galactic Bulge Images: a Shift-and-Stack Search of Archival DECam Time-Domain Data",
+    "2612.50200": {
+        "title": "Asteroids in full color: a unified SDSS-SkyMapper catalog and taxonomy",
         "authors": [
-            "S. Zahabi",
-            "Z. Potvin",
-            "M. Potvin"
+            "A. Sergeyev",
+            "B. Carry",
+            "F. Tinaut-Ruano",
+            "C. Wolf",
+            "C. Onken",
+            "I. Slyusarev"
         ],
         "keywords": "",
         "figures": [
             {
-                "url": "https://arxiv.org/html/2612.47732v1/fig_footprint_light.png",
-                "caption": "Figure 1: The DECam field, centered at right ascension $277\\fdg 14$ and declination $-28\\fdg 30$. Filled blue CCDs: the July 2021 search (61 CCDs). Orange outlines: the blind August 2021 search (10 CCDs). Dotted orange outlines: August CCDs used only for the forced checks of Section\u00a0IV.2 (S25, S26, and S29) and of Section\u00a0IV.7 (N1, N14, and S29). Dots: positions of the 25 objects found in 2021, in July (blue) and August (orange); arrows join each object\u2019s mean July and August positions. Between the two runs, each object moves $0\\fdg 4$ to $0\\fdg 6$ west, onto a different CCD. B8, B10, B11, B12, B14, and B29 to B36 have no August positions. The 2023 objects are not shown, because the 2023 pointings place them on CCDs that do not match this 2021 map."
+                "url": "https://arxiv.org/html/2612.50200v1/figs/coverage_high_contrast.png",
+                "caption": "Figure 1: Sky coverage of the SkyMapper DR4 (orange), SDSS DR17 (blue), and SDSS Stripe 82 (green) surveys in equatorial coordinates. The black line indicates the ecliptic plane.\n"
             },
             {
-                "url": "https://arxiv.org/html/2612.47732v1/fig_rates_light.png",
-                "caption": "Figure 2: Trial motions on 2021 July 8 for chip S4, as rates of motion east and north. Blue: the TNO search, bound orbits at 20 to 150\u2009au, shaded by geocentric distance. Gray: the same grid rotated by 90, 180, and 270 degrees for the null searches (Section\u00a0III.5), which no object at these distances follows. Orange: the measured July motions of the 16 objects that the first and extended searches found in 2021."
+                "url": "https://arxiv.org/html/2612.50200v1/figs/sdss_extraction_2001FV102.png",
+                "caption": "F$i$$g$$u$$r$e 2: Raw SDSS extraction around asteroid 2001 FV102 (182253). The example shows why the individual photoObjAll matches must be merged before use. Positions are offsets from the SkyBoT prediction. North is up and east is to the left.\nThe gray circle is the $6\\arcsec$ search aperture.\nBlack crosses are the SkyBoT predicted positions. Two are present because this asteroid falls in two adjacent, overlapping fields of the same run, each of which was queried separately.\nColored circles are the positions of the five bands of every photoObjAll entry found inside the aperture, reconstructed from their per-band positional offsets, with the color giving the filter. Eight entries were returned here.\nSix of them are duplicate detections of the asteroid: because the SDSS camera crosses the five filters in the order r, i, u, $z$, g within about five minutes, its band detections are strung out along its apparent path in that same order, and the duplicate entries repeat almost the same five positions.\nThe remaining two entries belong to a stationary interloper, whose five bands instead coincide within the symbol size and which matches the PanSTARRS DR2 sources shown as gray diamonds. Such matches are rejected before the merging step.\n"
             },
             {
-                "url": "https://arxiv.org/html/2612.47732v1/fig_astrometry_light.png",
-                "caption": "Figure 3: Offsets from JPL ephemerides of 210 positions of 71 numbered asteroids on the chips of the first and extended searches, measured the same way as the TNO positions (stacks of three groups per night). The circle marks the rms of 0.108\u2009arcsec, and the cross marks the mean offset ($-0.006$\u2009arcsec in right ascension, $-0.004$\u2009arcsec in declination). Triangles: three positions off the plotted range (0.41 to 0.73\u2009arcsec), drawn at the edge in their direction; without them the rms is 0.085\u2009arcsec."
+                "url": "https://arxiv.org/html/2612.50200v1/figs/skybot_astrometry_offsets.png",
+                "caption": "Figure 3: Positional offsets of matched asteroids from the SkyBoT ephemerides. The offsets are observed minus predicted, for SDSS DR17 (left), SDSS Stripe82 (middle), and SkyMapper (right). The color scale indicates the right ascension of the objects. Crosses show the median offset of each sample of footnote 6, with the DR17 groups at $RA\\approx 0^{\\circ}$ and $RA\\approx 180^{\\circ}$ marked separately and colored to match the points beneath them. Only predictions with a reported uncertainty below $0.2\\arcsec$ are shown. The SDSS panels are after the epoch correction of Sect. 3.5, and the SkyMapper predictions refer to mid-exposure.\n"
             },
             {
-                "url": "https://arxiv.org/html/2612.47732v1/fig_efficiency_light.png",
-                "caption": "Figure 4: Detection efficiency per chip from planted objects, with the fitted curves, for every chip with a planted-object run: 61 chips in 2021 July, 17 in 2021 July with the second subtraction (Section\u00a0IV.7), 10 in 2021 August, and 61 in 2023. Dashed lines: the median $m_{50}$ of each panel, 25.34, 25.52, 25.09, and 24.95. The 17 chips of the second panel have a median of 25.27 in the first. The 2023 curves level off at a maximum efficiency of 0.35 to 1.00. Table\u00a02 lists the fits of the first search."
+                "url": "https://arxiv.org/html/2612.50200v1/color_transform_residuals_cdf.svg",
+                "caption": "Figure 4: Cumulative distributions of the residuals between the transformed SkyMapper and the SDSS colors. The sample consists of the asteroids observed by both surveys. The residual is defined as the transformed SkyMapper color minus the SDSS color, the vertical line marks zero residual, and the legend gives the number of asteroids compared for each color index. The dashed horizontal line at a cumulative fraction of 0.5 marks the median, so the crossing of each curve with it is the median residual of that index."
             },
             {
-                "url": "https://arxiv.org/html/2612.47732v1/fig_b5_july_light.png",
-                "caption": "Figure 5: Object B5 (chip N10 chain 0) in July 2021. Top row: each night\u2019s exposures stacked along the object\u2019s motion. Bottom row: the same exposures stacked without motion, where stars stay sharp. Circles mark the predicted position; orange marks the nights in the detected chain. The labels give the pipeline\u2019s uncorrected magnitude and the distance of the July-only fit. July 12 has no coverage at this position."
+                "url": "https://arxiv.org/html/2612.50200v1/figs/combined_colors_weighted.png",
+                "caption": "F$i$$$g$$$u$$$r$$e 5: Distribution of the final weighted colors in the merged SDSS-system catalog. Left: i-$$z$$ versus g-r for the $55\\,960$ asteroids with uncertainties below $0.03$ mag in both colors. Right: r-z versus u-g for the $29\\,869$ asteroids with uncertainties below $0.05$ mag in both colors."
             },
             {
-                "url": "https://arxiv.org/html/2612.47732v1/fig_b5_august_light.png",
-                "caption": "Figure 6: Object B5 in August 2021, chip N8, stacked along the motion that the July orbit predicts at 43\u2009au. Orange: best position, combined S/N 30.0. Dotted blue: the searched area. August 6 and 7 are too shallow to show the object. The panel S/N values come from the first forced run; the text quotes the final forced stacks."
+                "url": "https://arxiv.org/html/2612.50200v1/color_uncertainty_cdf.svg",
+                "caption": "Figure 6: Cumulative distributions of the uncertainties of the final weighted adjacent-color indices in the merged catalog. Each curve gives the fraction of asteroids with a color uncertainty below the value on the horizontal axis."
             },
             {
-                "url": "https://arxiv.org/html/2612.47732v1/fig_nulls_light.png",
-                "caption": "Figure 7: Combined S/N (comb) of every chain on every CCD search, on a logarithmic scale. Top: 61 CCDs in 2021 July and 10 in 2021 August. Middle: 61 CCDs in 2023. Bottom: the 58 CCDs of 2021 July with the second subtraction (Section\u00a0IV.7). Gray: chains from the null searches. Blue: other chains from the TNO search, including the rejected candidates. Orange: the blind chains of the objects of this paper; in the top panel, these include the earlier chains of B29, B30, B32, B33, and B34, and in the bottom panel, B37 lies below its threshold. Green square: the known object 2004 KL19, which the 2023 search of S1 finds. Bars: each search\u2019s threshold, the larger of 10.2 and the null maximum. Over the 132 searches of the top and middle panels, the null maximum exceeds 10.2 on 38 and reaches 15.8 on N15 in July."
+                "url": "https://arxiv.org/html/2612.50200v1/figs/colors_taxonomy.png",
+                "caption": "F$i$$$g$$$$u$$$$r$$e 7: Color\u2013color diagrams of classified asteroids. Left: i-$$$z$$$ vs. g-r. Right: r-z vs. u-g. Each point represents one asteroid, color-coded by its assigned taxonomic complex. Large labeled circles show the templates of the ten classes of Mahlke et al. (2022) that share their names with our complexes, integrated over the SDSS passbands. The template colors use the solar spectrum of Willmer (2018) and the offsets between the AB and native SDSS magnitudes in u and z."
             },
             {
-                "url": "https://arxiv.org/html/2612.47732v1/fig_brightness_light.png",
-                "caption": "Figure 8: The robust brightness filter. Five panels: the flux of each group of exposures of B1, B2, B4, B5, and B6, divided by the object\u2019s median, in time order (July, then August). Shaded band: the median plus or minus $3\\sigma_{G}$. Orange: groups outside the band. The triangle marks a value above the plotted range: B4 on July 11, a group next to a masked bright star that the astrometry also leaves out. Last panel: the largest share of a chain\u2019s S/N on any one night, for the six real tracks and the four known false tracks; a limit of 0.5 would reject B6 and none of the false tracks."
+                "url": "https://arxiv.org/html/2612.50200v1/complex_share_vs_H.svg",
+                "caption": "Figure 8: Observed share of each taxonomic complex as a function of absolute magnitude $H$. The shares are fractions of the asteroids with a single-complex classification in each bin. The vertical axis is logarithmic, so that the narrow complexes remain visible. Bins containing fewer than 200 objects are not shown. These are raw catalog fractions, uncorrected for the recovery rates of Table 18, and the decline of the narrow complexes toward faint magnitudes reflects the classification rather than the underlying population."
             },
             {
-                "url": "https://arxiv.org/html/2612.47732v1/fig_orbits_light.png",
-                "caption": "Figure 9: Heliocentric distance (left) and inclination (right) of the 14 confirmed objects, with the values of Table\u00a05. Blue: 2021 objects, best fit (dot) and quoted range (bar); the lines separate the groups of Table\u00a05. Green: the 2023 objects, from an 11-day arc. Orange: Find_Orb\u2019s fit for the five two-month TNOs of the first search. For B6, the fitted point lies just outside its profile range (Section\u00a0IV.4). The 22 single-run candidates are not shown."
+                "url": "https://arxiv.org/html/2612.50200v1/albedo_distributions_by_complex.svg",
+                "caption": "Figure 9: Albedo distributions of classified asteroids by taxonomic complex. The X-complex distribution is shown together with P- and M-type reference distributions to illustrate the broad range of albedos represented by spectrally similar X-like objects."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.50200v1/ug_vs_ri_CXD.svg",
+                "caption": "F$i$$$g$$$$u$$$r$e 10: Color\u2013color diagram of C-, X-, and D-complex asteroids. The u-g index is a broadband measure of near-UV suppression relative to the visible continuum. The blue points indicate F-like objects with comparatively flat near-UV continua, while the cyan points indicate C-like objects with stronger near-UV suppression consistent with Fe-bearing hydrated silicates. Following Tatsumi et al. (2023), the F-like locus should not be interpreted as necessarily anhydrous, because CI/Ryugu-like hydrated material can show shallow near-UV absorption.\nThe axes show the wavelength-normalized colors, corrected for the solar color. Only objects with a classification probability above 0.95 and color uncertainties below 0.05 mag are shown. The dashed lines mark the solar color. The solid line is the simple cut used to color the points, placed at u-g $-$ r-i $=0.04$ mag. It is a guide to the eye rather than a physically calibrated boundary, and the underlying distribution is continuous across it.\n"
             }
         ],
-        "abstract": "We report a blind shift-and-stack search for trans-Neptunian objects (TNOs) in archival Dark Energy Camera images of a crowded Galactic bulge field at Galactic latitude -7.9 deg and ecliptic latitude -5 deg. The images, from the MISHAPS program, include about 80 r-band exposures of 150 s per night on eight nights in 2021 July and six nights in 2021 August. The pipeline subtracts templates built from other nights, stacks each night's difference images along about 940 trial motions for objects at 20 to 150 au, links nightly detections into orbits, and sets each chip's threshold from null searches along motions that no TNO follows. Planted objects give a median 50% completeness magnitude of r = 25.3 per chip in 2021 July. A first search of 28 of the 62 CCDs finds ten objects at r = 22.6 to 25.2; seven of them, at 31 to 47 au, are detected in both months. An extended search of 61 CCDs in 2021 July and 61 CCDs in 2023 adds 17 objects, six of them confirmed. A second search of 58 of the July CCDs, with a finer star subtraction that reaches a median 0.22 mag deeper, adds nine objects. One of these, found by hand below the automatic threshold, is recovered on four August nights. In total, 14 objects are confirmed with positions in two observing runs, and 22 remain candidates from a single run. Positions of 35 numbered asteroids measured the same way agree with JPL ephemerides to 0.091 arcsec rms. All arcs are one month or shorter, so the orbits remain open. The search of one CCD takes about 30 minutes on one consumer GPU. Archival bulge time-domain surveys can yield faint TNOs, and this search tests on the ground the TNO science planned for the Roman Galactic Bulge Time Domain Survey.\n    "
+        "abstract": "Broadband colors from wide-field surveys are the main source of taxonomic information for most asteroids. Merging surveys in a common photometric system increases the size and homogeneity of color catalogs. The near-ultraviolet (near-UV) u band helps to separate the primitive complexes. We build a homogeneous catalog of asteroid colors from SDSS DR17, Stripe 82, and SkyMapper DR4, and derive probabilistic taxonomic classifications and phase-color trends. Asteroids were identified with SkyBoT ephemerides, and stationary and spurious sources were removed. The SkyMapper colors were transformed into the SDSS system and averaged with the SDSS colors. We classified the asteroids into ten taxonomic complexes with a Bayesian classifier based on four colors, and tested it by cross-validation against spectroscopic classes. The catalog provides SDSS-system colors for 566,120 asteroids (485,268 from SDSS and 152,070 from SkyMapper, with 71,218 in common). Of the 484,956 asteroids with at least two color indices, 262,346 (54.1%) received a taxonomic label. The S, C, and X complexes account for 86.6% of them. The complexes recover the expected albedo ordering and the radial compositional gradient of the main belt, although the classifier does not use albedo. The u-g color separates the C complex into groups with a flat near-UV continuum and with near-UV absorption consistent with hydrated silicates. The u-g phase slope is steepest for the silicate group and smallest for the primitive group. In g-r the primitive and X groups become bluer with phase angle. At faint magnitudes, members of the narrow complexes are increasingly assigned to broader ones. Individual asteroids with a rare-complex label require spectroscopic confirmation.\n    "
     },
-    "2612.47886": {
-        "title": "GLEAM: A Fast Gaia-oriented C-based Software Package for Multi-observable Keplerian Orbit Fitting",
+    "2612.50675": {
+        "title": "Evidence of Aqueous Alteration on the Collisionally Processed Surface of a Jupiter Trojan",
         "authors": [
-            "Yutan Lv",
-            "Chunhui Bao",
-            "Kai Sun",
-            "Sheng Jin",
-            "Jianghui Ji"
+            "Ian Wong",
+            "Matthew Belyakov",
+            "Joshua P. Emery",
+            "Michael E. Brown",
+            "Keith S. Noll"
         ],
         "keywords": "",
         "figures": [
             {
-                "url": "https://arxiv.org/html/2612.47886v1/AST_gaia4.png",
-                "caption": "Figure 1: \nGaia-4 AST-only single-planet fitting diagnostics.\nThe upper panels show the isolated stellar-reflex signals in\n$\\Delta\\alpha^{\\ast}$ and $\\Delta\\delta$ after subtracting the fitted\nfive-parameter astrometric baseline (5p; the single-star astrometric motion).\nThe solid curves are the best-fit reflex model, while the crosses show\nthe model evaluated at the AST epochs.\nThe lower panels show the O\u2013C residuals relative to the full\nfive-parameter plus single-planet model.\n"
+                "url": "https://arxiv.org/html/2612.50675v1/ennomos_compare.svg",
+                "caption": "Figure 1: The reflectance spectra of Ennomos at the two opposite rotational phases are shown in blue and green, alongside the spectrum of Eurybates (purple) obtained as part of JWST program #2574 [79]. The major absorption features are labeled by their respective molecular attributions. The spectra are normalized to unity at 2.5\u2009$\\mu$m and offset for clarity. Both Ennomos and Eurybates show prominent solid CO2 absorption bands at 4.25\u2009$\\mu$m. Only Ennomos displays robust carbonate signatures at 3.8\u20134.0\u2009$\\mu$m, with the amplitude of the feature being significantly stronger on the $\\phi\\,=\\,0.46$ hemisphere."
             },
             {
-                "url": "https://arxiv.org/html/2612.47886v1/AL_HD164604.png",
-                "caption": "Figure 2: HD\u00a0164604 Gaia-like AL-only fitting diagnostics.\nThe upper panel shows the best-fit sky-plane stellar reflex orbit\nin $\\Delta\\alpha^{\\ast}$ and $\\Delta\\delta$, including the combined two-planet\ntrack and the individual full reflex ellipses.\nFilled points show the best-fit reflex positions at the AL epochs.\nCrosses show where each one-dimensional AL measurement would lie in the sky plane\nwhen its residual is projected along the local scan direction.\nThe lower panel shows the AL O\u2013C residuals relative to the combined astrometric and orbital model.\n"
-            },
-            {
-                "url": "https://arxiv.org/html/2612.47886v1/AL_RV_HD164604.svg",
-                "caption": "Figure 3: Joint AL+RV fit for HD\u00a0164604.\nThe upper-left panel shows the best-fit sky-plane\nstellar reflex orbit, and the upper-right panel\nshows the RV model and the MIKE and PFS measurements\nafter subtraction of their respective velocity\noffsets. The lower panels show the AL and RV\nO\u2013C residuals, respectively."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.47886v1/AL_IMG_HD206893.png",
-                "caption": "Figure 4: \nHD\u00a0206893 AL+IMG joint-fitting diagnostics.\nThe upper-left panel shows the AL-constrained sky-plane stellar-reflex orbit,\nincluding the combined two-planet track and the individual reflex ellipses.\nFilled points mark the best-fit reflex positions at the AL epochs, while crosses\nvisualize the one-dimensional AL measurements projected onto the sky plane along\nthe local scan direction.\nThe upper-right panel shows the direct-imaging relative astrometry and the\nbest-fit companion-relative orbits, with open circles marking the model\npositions at the IMG epochs.\nThe bottom panel shows the AL O\u2013C residuals\nrelative to the combined astrometric and orbital model."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.47886v1/IMG_AST_GJ219_IMG.png",
-                "caption": "Figure 5: $\\beta$\u00a0Pictoris IMG relative-orbit diagnostics.\nThe dashed and solid curves show the best-fit companion-relative orbits of\nplanet\u00a0b and planet\u00a0c, respectively.\nPoints with error bars are the IMG detections, while open circles mark the model positions at the IMG observing epochs, intended for comparison with the best-fit planetary orbits. The nearly edge-on orbits ($i\\simeq 90^{\\circ}$) appear almost linear in the sky-plane projection."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.47886v1/IMG_AST_GJ219_AST.png",
-                "caption": "Figure 6: $\\beta$\u00a0Pictoris AST stellar-reflex diagnostics.\nThe upper panels show the isolated stellar-reflex signals of planet\u00a0b and\nplanet\u00a0c after subtracting the fitted five-parameter astrometric baseline and\nthe contribution of the other planet.\nThe solid curves are the best-fit reflex models, and the square points are the\ncorresponding isolated AST measurements.\nThe lower panel shows the full-model O\u2013C residuals in $\\Delta\\alpha^{\\ast}$ and\n$\\Delta\\delta$. The nearly edge-on orbital inclinations ($i\\simeq 90^{\\circ}$)\nmake the projected sky-plane orbits appear almost linear."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.47886v1/RV_AST_GJ3512_RV.png",
-                "caption": "Figure 7: GJ\u00a03512 RV fitting diagnostics.\nThe upper panels show the phase-folded RV signals of planet\u00a0b and planet\u00a0c after\nsubtracting the contribution of the other planet and the instrumental offset.\nThe lower panel shows the full RV time series and the best-fit two-planet\nKeplerian model.\nThe jitter term is\nincluded in the plotted uncertainties."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.47886v1/RV_AST_GJ3512_AST.png",
-                "caption": "Figure 8: GJ\u00a03512 AST fitting diagnostics.\nThe upper panels show the isolated stellar-reflex signals of planet\u00a0b and\nplanet\u00a0c after subtracting the fitted five-parameter astrometric baseline and\nthe contribution of the other planet.\nThe solid curves are the best-fit astrometric reflex models.\nThe lower panel shows the full-model O\u2013C residuals in $\\Delta\\alpha^{\\ast}$ and\n$\\Delta\\delta$. "
+                "url": "https://arxiv.org/html/2612.50675v1/ennomos_carbonate_analogs.svg",
+                "caption": "Figure 2: (a) The reflectance spectra of Ennomos are plotted alongside the globally averaged spectrum of Ceres derived from Dawn data [47, 41] and JWST/NIRSpec spectra of the Jovian irregular satellites Himalia and Lysithea [72]. The spectra show 3.8\u20134.0\u2009$\\mu$m carbonate signatures of varying band strengths. While Himalia and Ceres display prominent Mg-rich hydrated phyllosilicate bands centered at $\\sim$2.7\u2009$\\mu$m, those features are absent on Ennomos and Lysithea, indicating less intensive aqueous alteration. (b) Comparison between the continuum-removed carbonate feature in the $\\phi\\,=\\,0.46$ Ennomos spectrum and a representative sample of laboratory carbonate spectra [8]. The measured band center and $1\\sigma$ uncertainty region of Ennomos\u2019s carbonate signature is denoted by the vertical black line and shaded region. The observed carbonate feature on Ennomos is broadly consistent with calcite, Mg-calcite, and Mg-siderite."
             }
         ],
-        "abstract": "We present GLEAM, a C-based software package for Gaia-oriented Keplerian orbit fitting that combines radial velocities (RV), direct-imaging relative astrometry (IMG), two-dimensional absolute astrometry (AST), and one-dimensional Gaia-like along-scan astrometry (AL) within a unified orbital and likelihood framework. These observables are treated as different projections of a common Keplerian state, enabling joint orbital characterization of single- and multi-companion systems. The AL module directly models along-scan measurements using scan angles and parallax factors, with analytical marginalization over linear astrometric parameters to reduce the sampling dimensionality. The sampling engine employs the Nii-C automatic parallel-tempering Markov Chain Monte Carlo algorithm to efficiently explore high-dimensional and potentially multimodal orbital posteriors. We also develop Gaia-like astrometric simulators for generating synthetic two-dimensional and one-dimensional astrometric data to validate orbit-fitting methods. We demonstrate the package using five planetary systems: Gaia-4, HD~164604, HD~206893, $\\beta$~Pictoris, and GJ~3512, covering various combinations of astrometric, RV, and imaging observations. GLEAM provides a fast and flexible first-stage tool for characterizing Gaia exoplanet candidates and generating initial orbital solutions for subsequent dynamical analyses.\n    "
+        "abstract": "While substantial progress has been made in understanding the surface composition of Jupiter Trojans, their bulk properties remain poorly understood. Collisional families offer a powerful window into the internal chemical composition of primitive asteroids, as well as the thermophysical processes that have shaped their interiors since the time of formation. Recent JWST observations of the collisional fragment Eurybates uncovered a unique CO$_2$ feature not seen on other Trojans, suggesting that the CO$_2$ may stem from impact excavation of carbon-bearing material from the interior. This Letter presents JWST/NIRSpec observations of Ennomos, the largest member of its namesake collisional family. The 1.7-4.9 $\\mu$m spectra of Ennomos display strong CO$_2$ absorption bands analogous to the feature seen on Eurybates. In addition, Ennomos exhibits prominent carbonate signatures, indicating a water-rich interior and significant past aqueous alteration from radiogenic, accretional, and/or impact-induced heating. Based on comparisons with laboratory carbonate samples, the measured carbonate features are consistent with pure calcite, magnesium-bearing calcite containing 15%-25% magnesium, and siderite with a roughly 2:1 iron-to-magnesium ratio. The CO$_2$ on both Eurybates and Ennomos is plausibly derived from radiolysis of carbonates exposed to the surface during the family-forming impacts.\n    "
     },
-    "2612.48202": {
-        "title": "JWST/MIRI constraints on the nucleus of interstellar comet 3I/ATLAS and the interstellar object size distribution",
+    "2612.50787": {
+        "title": "Simultaneous H$\u03b1$ Polarimetric and Spectral Differential Imaging of AB Aur: A Localized H$\u03b1$ Excess at $f_1$ and the Optical Variation of AB Aur b",
+        "authors": [
+            "Taichi Uyama",
+            "Miles Lucas",
+            "Jun Hashimoto",
+            "Ya-Wen Tang",
+            "Yuuhiko Aoyama",
+            "Thayne Currie",
+            "Ruobing Dong",
+            "Olivier Guyon",
+            "Kellen Lawson",
+            "Julien Lozi",
+            "Maxwell Millar-Blanchaer",
+            "Barnaby Norris",
+            "Motohide Tamura",
+            "Peter Tuthill",
+            "Manxuan Zhang",
+            "Kyohoon Ahn",
+            "Jeffrey Chilcote",
+            "Vincent Deo",
+            "Tyler Groff",
+            "Nemanja Jovanovic",
+            "Sandrine Juillard",
+            "Yoshito Ono",
+            "Garima Singh",
+            "Nour Skaf",
+            "S\u00e9bastien Vievard"
+        ],
+        "keywords": "",
+        "figures": [
+            {
+                "url": "https://arxiv.org/html/2612.50787v1/output_VAMPIRES-Ha.png",
+                "caption": "Figure 1: Post-processed VAMPIRES images of AB\u00a0Aur (KL=5). (Top left) Post-ADI H$\\alpha$ image. (Top right) Post-ADI H$\\alpha$_cont image. (Bottom left) Post-SDI image (H$\\alpha$ minus scaled H$\\alpha$_cont) showing the wide field of view. (Bottom right) Zoomed-in post-SDI image showing the inner disk structures. All images are smoothed with a Gaussian of $\\sigma=2$\u00a0pix, and the post-ADI images are shown with an asinh stretch."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.50787v1/charis_image_spectrum.png",
+                "caption": "Figure 2: (Top) Wavelength-collapsed image of the post-processed CHARIS data that were simultaneously taken with the VAMPIRES H$\\alpha$/H$\\alpha$_cont data sets. The main text describes the reduction parameters adopted, though other A-LOCI settings likewise revealed a high SNR ($>10\\sigma$) detection of AB\u00a0Aur\u00a0b. Boccaletti et\u00a0al. (2026) suggested a pinhole-like feature at the position labeled \u201cpinhole feature?\u201d (Bottom) Extracted spectrum of AB\u00a0Aur\u00a0b compared to spectra presented in Currie et\u00a0al. (2022)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.50787v1/fig_vampires_pdi_results.png",
+                "caption": "Figure 3: VAMPIRES PDI images of AB\u00a0Aur in H$\\alpha$ ($\\lambda_{\\mathrm{c}}=656.3$\u2009nm, top row) and H$\\alpha$_cont ($\\lambda_{\\mathrm{c}}=647.7$\u2009nm, bottom row). From left to right the panels show polarized intensity ($PI$), azimuthal Stokes $Q_{\\phi}$, and residual Stokes $U_{\\phi}$. Following the nomenclature of Boccaletti et\u00a0al. (2020); Boccaletti et\u00a0al. (2026), the northern arm, the inner tip of their western spiral, is labeled \u201c$S_{2}$\u201d, the western connection is labeled \u201cbridge\u201d, and the southern inner spiral arm is labeled \u201c$f_{1}$\u201d. The residual $U_{\\phi}$ is minimal relative to $Q_{\\phi}$ in H$\\alpha$_cont, whereas in H$\\alpha$ the common reference angle moves part of $Q_{\\phi}$ into $U_{\\phi}$ (Section\u00a0II.2.4). The images are smoothed with a Gaussian of $\\sigma=1.5$\u00a0pix and shown with an asinh stretch. The dashed circles mark AB\u00a0Aur\u00a0b."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.50787v1/contrast_extended_with_pointsource_jy.png",
+                "caption": "Figure 4: $5\\sigma$ contrast limits for VAMPIRES H$\\alpha$ and H$\\alpha$_cont data as a function of angular separation. The top panels compare the limits at KL=5 with the noise of the post-ADI images, which includes the disk (blue), and with the noise of images derotated with the opposite parallactic angles, in which the disk is smeared out (orange). The bottom panels show the limits with the latter noise for different numbers of KL modes. The dashed and solid curves show the point-source and extended-source limits, respectively. For comparison, the 2020 flux densities of AB\u00a0Aur\u00a0b in each filter (Currie et\u00a0al., 2022) are shown in the bottom panels divided by the 2024 stellar flux densities (squares) and by the 2020 stellar flux densities adopted by Currie et\u00a0al. (2022) (circles), drawn $40$\u00a0mas farther out for clarity. Purple diamonds show the 2024 contrasts of AB\u00a0Aur\u00a0b within $0\\farcs 13$ in diameter (Section\u00a0II.4.1). The solid curves refer to the total flux of the source model, about $1.4$ times the flux in this aperture. The right axes give the limits in flux density for the 2024 stellar flux densities."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.50787v1/output_ZIMPOL-Ha.png",
+                "caption": "Figure 5: Post-processed archival VLT/SPHERE/ZIMPOL images of AB\u00a0Aur at KL=5. (Top) Post-ADI N_H$\\alpha$ (left), post-ADI Cnt_H$\\alpha$ (middle) and post-SDI (N_H$\\alpha$ minus scaled Cnt_H$\\alpha$, right) images. (Bottom) Zoomed-in post-ADI N_H$\\alpha$ (left) and Cnt_H$\\alpha$ (right) images. The supports of the Lyot mask are masked prior to PSF subtraction, and all images are smoothed with a Gaussian filter ($\\sigma\\approx 1.5$\u00a0pix)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.50787v1/SDI-Ha_comp-VAMP_ZIMPOL.png",
+                "caption": "Figure 6: Comparison of the SDI-processed ZIMPOL (left, the SDI image of Figure\u00a0$5$) and VAMPIRES (right, the SDI image of Figure\u00a01) images, overlaid with the corresponding N_H$\\alpha$ (ZIMPOL) and H$\\alpha$ (VAMPIRES) total-intensity contours. The VAMPIRES contours are drawn at 5, $10$, $20$, $40$ and $60$ times the noise of the post-ADI image at the separation of AB\u00a0Aur\u00a0b, after smoothing with a Gaussian of $\\sigma=2$\u00a0pix."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.50787v1/fig_vampires_pdi_discussion.png",
+                "caption": "Figure 7: Multi-modal comparison of the AB\u00a0Aur disk. (Left) VAMPIR$E$S H$\\alpha$ azimuthal Stokes $Q_{\\phi}$ image overlaid with linear polarization angle (E-vector) segments (cyan). The vector lengths are scaled to the fractional polarization degree ($p=PI/I$, with a reference $p=4\\%$ shown in the lower right). Vectors are plotted for $r=0\\farcs 03$\u2013$0\\farcs 75$ in bins of $47$\u00a0mas where $PI$ exceeds $3\\sigma$. (Right) Comparison between VAMPIRES H$\\alpha$ PDI ($Q_{\\phi}$) and H$\\alpha$ ADI contours (cyan). The $Q_{\\phi}$ image is smoothed with a Gaussian of $\\sigma=1.5$\u00a0pix. The contours are those of Figure\u00a06. The dashed circle marks AB\u00a0Aur\u00a0b."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.50787v1/fig_vampires_pdi_polratio.png",
+                "caption": "Figure 8: Apparent fractional polarization degree maps and polarization ratio within $r\\leq 0\\farcs 55$.\n(Left) H$\\alpha$ apparent polarization degree $(Q_{\\phi}/$I$)_{\\mathrm{app}}$ in percent.\n(Middle) Continuum apparent polarization degree $(Q_{\\phi}/I)_{\\mathrm{app}}$ in percent.\n(Right) Polarization ratio $\\mathcal{R}_{\\rm pol}=(Q_{\\phi}/I)_{\\mathrm{H}\\alpha}/(Q_{\\phi}/I)_{\\mathrm{cont}}$. The ratio is shown at $r=0\\farcs 04$\u2013$0\\farcs 40$. The $Q_{\\phi}$ and I images are smoothed with a Gaussian of $\\sigma=1.5$\u00a0pix."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.50787v1/fig_vampires_pdi_spirals.png",
+                "caption": "Figu$r$e 9: Ridge extraction, spiral model overlays and $f_{1}$ inflection node analysis from VAMPIRES H$\\alpha$ $Q_{\\phi}$. (a) Full-disk Cartesian sky projection showing the ridge points of $S_{2}$ and the bridge, the arm centers of $f_{1}$ and the fitted curve for each feature, together with the fitted inflection node (white star).\n(b) Polar projection (${\\rm PA}$ versus r) of the same three tracks over the $Q_{\\phi}(r,\\mathrm{PA})$ brightness map. (c) Cartesian zoom on the southern region, separating the robust inner $f_{1}$ spine (circles) from the lower-significance outer points (squares), and comparing the broken logarithmic model (green) with an unbroken inner-spiral extrapolation (dashed). (d) Polar projection of the same region. (e) Polar deflection plot, showing the arm centers (from both filters) and the pitch angle change at the fitted inflection node, $r_{\\rm kink}=29\\pm 2$\u2009au ($0\\farcs 182$). The arm centers were not used in the fit.\nThe images in panels (a)\u2013(d) are smoothed with a Gaussian of $\\sigma=1.5$\u00a0pix for display and shown with an asinh stretch, and the ridge points and arm centers were extracted as described in Appendix\u00a0F.1."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.50787v1/fig_vampires_coadd_comparison.png",
+                "caption": "Figure 10: Post-ADI images (KL=5) and $5\\sigma$ point-source limits of AB\u00a0Aur in H$\\alpha$ (top) and H$\\alpha$_cont (bottom) for exposures combined with a median, a mean, and a mean after photon counting. The images are smoothed with a Gaussian of $\\sigma=2$\u00a0pix, and those of each filter share the same color scale. The dashed circles mark AB\u00a0Aur\u00a0b. The limits use the noise with the disk smeared out (Section\u00a0II.5) and are corrected for the detector response (Appendix\u00a0A.2)."
+            }
+        ],
+        "abstract": "AB Aur hosts a complex protoplanetary disk and an enigmatic signal widely identified as a protoplanet (AB Aur b). We present 2024 Subaru/SCExAO+VAMPIRES imaging with simultaneous narrowband H$\\alpha$ and adjacent-continuum (H$\\alpha$_cont) filters, which allows polarimetric and spectral differential imaging (PDI and SDI) on the same data set, with simultaneous SCExAO/CHARIS near-infrared imaging, and re-reduced 2021 VLT/SPHERE/ZIMPOL H$\\alpha$/continuum data. VAMPIRES detected AB Aur b in total intensity in both filters, with no large change in shape and a polarization below $24\\%$. CHARIS also detected it, whereas ZIMPOL did not. Since 2020 its optical flux has varied more than the star's, while its near-infrared brightness remained similar, suggesting they trace different components. Like the HST H$\\alpha$ variability, this is a potential signature of variable accretion. These results and earlier near-infrared and H$\\alpha$ observations are consistent with an accreting object embedded in circumplanetary material. In H$\\alpha$ polarized intensity the $S_2$ spiral, the bridge and the $f_1$ arm are detected. The $f_1$ arm follows a logarithmic spiral of sky pitch angle $67^\\circ \\pm 6^\\circ$ out to an inflection node at $29 \\pm 2$ au, beyond which it flattens to $39^\\circ \\pm 4^\\circ$. After SDI, only $f_1$ retains a likely H$\\alpha$ excess, which coincides with the brightest polarized emission at its radius in both filters and can arise from a local density or illumination enhancement scattering the stellar H$\\alpha$ line or from in-situ H$\\alpha$. The suppression of $S_2$ and the bridge and the stable stellar line-to-continuum ratio suggest that the excess is local to $f_1$ and may include an in-situ component.\n    "
+    },
+    "2612.51135": {
+        "title": "The Brightness Distribution of Faint Trans-Neptunian Object Candidates (F146 $\\approx 28$ AB) from a Single Deep, Wide-Field Roman Space Telescope Visit",
         "authors": [
             "Bryce T. Bolin",
-            "Marco Delbo"
+            "Michael W. Coughlin",
+            "Antoine Le Calloch",
+            "Argyro Sasli"
         ],
         "keywords": "",
         "figures": [
             {
-                "url": "https://arxiv.org/html/2612.48202v1/imaging_main.png",
-                "caption": "Figure 2: MIRI/F1800W imaging of 3I/ATLAS on 2025 December 22: (a) observed image $$J$$, (b) convolved coma $$C$$, (c) $J-C$, and (d) empirical PSF at the fitted position, scaled to the Test\u00a03 total flux of 10.176 mJy including the STPSF wing correction. Panels (a,b) share an asinh scale; (c,d) share a signed linear scale, in MJy sr-1. $N$orth is up and east is to the left; circles mark a radius of 1 arcsec, crosses mark the coma centre, and the bar represents 1 arcsec (1304 km). (e) Radial means of J, C, fitted point-source image N (green dashed) and $C+N$. Flux requires a two-dimensional integral, not the unweighted area under this logarithmic plot. (f) Mean brightness in $20^{\\circ}$ sectors at 3.094\u20136 arcsec; azimuth runs from image $+x$ towards $+y$. Error bars propagate the mosaic error array, excluding pixel covariance and coma-model uncertainty; some are smaller than the symbols."
+                "url": "https://arxiv.org/html/2612.51135v1/field.svg",
+                "caption": "Figure 1: The ecliptic field of program 1083. Outlines show the active areas of the 18 WFI detectors in the first F146 exposure. We plot each source at its catalog reference epoch. Gray and orange symbols denote the 410 unmatched asteroid candidates and 58 asteroids with JPL counterparts, respectively. Blue symbols show the 153 distant candidates. The star marks Pinho\u00a0106 on WFI14. The eight narrow teal strips show the images used for the artificial-source searches. Detector gaps and the strips are plotted to scale."
             },
             {
-                "url": "https://arxiv.org/html/2612.48202v1/thermal_main.svg",
-                "caption": "Figure 4: Test\u00a03 NEATM calculation. (a) Spectrum for $D=2.199$ km, $\\eta=1$, $p_{V}=0.05$ and $\\epsilon=0.9$; the point is 10.176 mJy at 17.875 $\\mu$m, with a fixed-coma formal error smaller than the symbol. Grey shading marks the F1800W half-maximum response interval. (b) Diameter versus assumed $\\eta$; the square marks $\\eta=1$. Shading spans the four extractions and does not represent a confidence interval."
+                "url": "https://arxiv.org/html/2612.51135v1/pinho106.png",
+                "caption": "Figure 2: Individual WFI14 images of Pinho\u00a0106 on September 30 and October 1 UT. The same $13\\farcs 20\\times 5\\farcs 17$ field is shown with north up and east to the left. Marks indicate the measured positions in exposures 24, 61 and 109 of the visit. We resampled the calibrated images at 0$\\farcs$055 per displayed pixel and used an inverse hyperbolic sine stretch relative to the local sky. The colors identify the filters. No stationary-source image was subtracted. The object moved 6$\\farcs$25 at position angle $257\\fdg 1$ between panels (a) and (c). The bars are 2\u2033 long."
             },
             {
-                "url": "https://arxiv.org/html/2612.48202v1/sfd_main.svg",
-                "caption": "Figure 6: Joint Poisson SFD inference. Points give mean populations within 3 au above 0.2, 0.8 and 2.2 km: 13, 0.04 and 0.0193. These are individual-discovery abundance estimates, not cumulative catalogue counts. Bars are 68.27 per cent one-discovery counting intervals at fixed $E_{i}$. The line is the maximum-likelihood power law; shading gives pointwise 68.27 per cent credible intervals for mean abundance, marginalising over both slope and normalisation. The annotation gives the marginal slope median and interval. Diameter and selection sensitivities are evaluated separately (Supplementary Section\u00a0S4.5)."
+                "url": "https://arxiv.org/html/2612.51135v1/motion.svg",
+                "caption": "Figure 3: (a) Apparent sky motion as a function of F146 magnitude for the 558 objects with F146 measurements. The 46 asteroids with JPL identifications in this subset are shown separately from the 364 unmatched asteroid candidates and 148 distant candidates. (b) East and north components of motion for all 153 distant candidates. The curve shows circular motion in the local prograde direction closest to the ecliptic at the field center, including the velocity of Roman. Numbers give heliocentric distances in au. The star in both panels denotes Pinho\u00a0106. The catalog gives no individual rate uncertainties."
             },
             {
-                "url": "https://arxiv.org/html/2612.48202v1/psf_profile_supp.svg",
-                "caption": "Figure S2: Empirical and synthetic F1800W PSFs. (a) Azimuthal means of the empirical stellar kernel used for convolution and the STPSF model for a 5772-K blackbody, both normalised to total flux. The empirical curve retains signed noise, including a negative radial mean; the ordinate is logarithmic outside $\\pm 10^{-5}$ and linear near zero. (b) Corresponding enclosed-energy curves. The shaded interval is the 2.5\u20133-arcsec cosine taper applied to the empirical kernel. The STPSF-based retained fraction is $f_{\\rm wing}=0.902689$, giving a scalar total-flux correction $1/f_{\\rm wing}=1.107801$. The synthetic model\u2019s finite box contains 0.967655 of its total energy. Synthetic wings are used to estimate missing light, rather than being added to the empirical convolution image."
+                "url": "https://arxiv.org/html/2612.51135v1/asteroids.svg",
+                "caption": "Figure 4: Distances derived from the Roman measurements of 37 asteroids with arcs of at least 12\u00a0hr compared with independent JPL ephemerides. Orange circles use the tabulated errors. Blue squares include the filter offsets and time correlations in Equation\u00a0(C1). (a) Residuals in units of each fitted distance uncertainty. The bands extend to 1 and $2\\sigma$. (b) Fractional differences with $1\\sigma$ error bars from the local least-squares covariance. Each object appears once for each weighting scheme. The correlated model was informed by these asteroids."
             },
             {
-                "url": "https://arxiv.org/html/2612.48202v1/extraction_diagnostics_supp.svg",
-                "caption": "Figure S4: Supplementary diagnostics for the Test\u00a03 extraction. (a) Intrinsic angular multiplier at selected radii. (b) Direct subtraction of scaled PSFs from the observed MIRI/F1800W comet image $J$, before removing a coma model. The 10.18-mJy curve uses Test\u00a03, 18.39 mJy is an additional trial amplitude, and 42.18 mJy marks the first central monotonicity failure across the first six one-pixel annuli. These trial amplitudes illustrate the direct-subtraction test and do not provide statistical flux limits. Radius in (b) is measured from the fitted PSF centre; the profiles use identical valid pixels. Radial and outer-annulus azimuthal comparisons appear in main-text Fig.\u00a02(e) and (f)."
+                "url": "https://arxiv.org/html/2612.51135v1/radial.svg",
+                "caption": "Figure 5: Heliocentric distances of the 102 candidates measured at four or more epochs. (a) Each horizontal line shows the radii allowed by one track at $\\Delta\\chi^{2}\\leq 3.84$, ordered by the smallest allowed distance. Teal lines mark the 21 sets wholly within $30<r\\leq 60$\u00a0au. The star marks the full orbit fit of Pinho\u00a0106. Vertical lines mark 30 and 60\u00a0au. (b) Counts of tracks requiring (blue) or allowing (orange) $r>R$ from Equation\u00a0(3). Dots mark 10\u00a0au intervals from 30 to 80\u00a0au. The dashed curve uses circular orbits inferred from the apparent rates."
             },
             {
-                "url": "https://arxiv.org/html/2612.48202v1/extraction_uncertainty_supp.svg",
-                "caption": "Figure S6: Additional extraction tests. (a) Total PSF flux versus fitting radius, with the original fixed-coma, diagonal-ERR formal errors; both centroid coordinates are refitted. The horizontal line marks the adopted 1-arcsec result. (b) Conditional flux uncertainty versus the chosen covariance taper extent, retaining pipeline ERR variances. Blue squares hold the coma fixed; black circles propagate the complete sequential coma-plus-PSF estimator. The curves test assumed correlations and do not represent a measured total error."
+                "url": "https://arxiv.org/html/2612.51135v1/curvature.svg",
+                "caption": "Figure 6: Curvature in the four tracks with at least four positions, $S_{\\kappa}>2$ and a signed fit corresponding to $r>60$\u00a0au. Left and right panels give east and north positions after removing the separate best-fitting straight lines using Equation\u00a0(C1). Time is measured from MJD 61313.6826172 UTC. From top to bottom the rows show Pinho\u00a0106, R1083S-17, R1083S-10 and J201106.39$-$195417.5. Bars give the quoted $1\\sigma$ centroid errors. The curves show the projected observer motion including perspective, with the same linear trends projected out. Shading gives the uncertainty in the fitted amplitude alone. Positions measured in groups were adjusted by less than 0.27\u00a0mas for display at their mean epochs."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.51135v1/orbit106.svg",
+                "caption": "Figu$r$e 7: Heliocentric orbits consistent with the 120 positions of Pinho\u00a0106. (a) Increase in $\\chi^{2}$ with distance after minimizing over the other parameters. The vertical dotted line marks 60\u00a0au. Solid and dashed curves use the correlated and diagonal errors, respectively. (b) Allowed radial velocities at the fitted angular parameters. The vertical bands correspond to scalar distance intervals from (a). The point at the escape boundary and the circular orbit (star) differ by only 0.23 in $\\chi^{2}$. (c) Reciprocal semimajor axis and (d) perihelion distance for sections through the fitted family at fixed r. The examples at 65\u00a0au differ by 3\u00a0$\\mathrm{km}\\,\\mathrm{s}^{-1}$ in radial velocity between adjacent marked solutions. Elements are heliocentric at JD 2461314.0 TDB."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.51135v1/recovery.svg",
+                "caption": "Figu$r$e 8: Recovery of artificial TNOs using the first 72 (orange squares) and all 120 exposures (blue circles). (a) Fraction of the 6,400 input objects recovered at each reference F146 magnitude. (b) Median $|\\hat{r}-r|/r$ among the recoveries. Neither search recovered objects at F146\u00a0$=29.5$. (c) Fraction of the recovered objects for which the input r lies within the nominal 95% profile set. The horizontal dashed line marks 95%. (d) Fraction of recoveries with $D_{r}(60~\\mathrm{au})>3.84$. The vertical dotted lines mark 60\u00a0au. Each radius includes 4,800 input orbits. We join sampled values to guide the eye. The two searches use the same planted sources and reuse eight backgrounds."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.51135v1/efficiency.svg",
+                "caption": "Figure 9: Sensitivity of the independent search. (a) Fraction of all plants recovered with $S_{\\kappa}\\geq 5$. The dotted line marks 50%. Panels (b)\u2013(d) use the full visit. Blue circles denote all recoveries and teal squares the subset with $S_{\\kappa}\\geq 5$. (b) Efficiency at F146\u00a0$=27$ in bins of 0.1\u00a0$\\mathrm{arcsec}\\,\\mathrm{hr}^{-1}$ with at least 65 trials over the displayed range. (c) Equivalent area for the adopted placement distribution. The dotted line gives the area from which initial positions were drawn. (d) Fraction of the respective recoveries whose nominal 95% intervals include the input distance, shown for samples of at least 50 recoveries. The dotted line marks 95%. Each magnitude has the same number of inputs at each trial radius."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.51135v1/brightness.svg",
+                "caption": "Figure 10: Brightness and recovery in program 1083. (a) Measured F146 magnitudes for the two searches in 0.5\u00a0mag bins. Open circles count the subset with $S_{\\kappa}\\geq 5$. Five candidates lack F146 photometry. (b) Fraction of planted tracks linked across at least two filters in a separate run of the first search. Points are plotted at the centers of input magnitude bins. Distance bins include the lower endpoint. The curves omit plants inside 30\u00a0au. The two panels use different magnitude scales. The curves do not correct the combined counts in (a)."
             }
         ],
-        "abstract": "We analyse James Webb Space Telescope Mid-Infrared Instrument (MIRI) F1800W imaging of comet 3I/ATLAS obtained on 2025 December 22 at heliocentric and JWST-centric distances of 2.38 and 1.80 au. We model the coma and fit an empirical point-spread function (PSF) to a candidate unresolved component using four extraction prescriptions. Assuming beaming parameter $\\eta=1$, the Near-Earth Asteroid Thermal Model gives $D\\simeq2.2$ km; fitting radii of 0.8-1.2 arcsec give 2.14-2.24 km. Varying $\\eta=0.6$-2.2 gives 1.78-3.20 km. Combining the thermal diameter with the optical nucleus magnitude gives geometric albedo $p_V=0.053\\pm0.020$ at $\\eta=1$. Using approximate discovery rates and diameters of 0.2, 0.8 and 2.2 km for interstellar objects (ISOs) 1I, 2I and 3I, we estimate mean populations of 13, 0.04 and 0.019 above these respective thresholds within 3 au. An approximate joint Poisson fit gives cumulative size-frequency exponent $q=2.87^{+0.93}_{-1.02}$ (68 per cent credible interval). An illustrative uniform prior over $\\eta=0.6$-2.2 gives $q=2.77^{+0.97}_{-1.05}$. These slopes are compatible with collisional-cascade and Jupiter-family comet distributions, but will need to be confirmed in future observations of ISOs.\n    "
+        "abstract": "Serendipitous detections of distant solar system objects in space-based surveys can constrain the faint end of the trans-Neptunian luminosity function and the radial extent of the Kuiper belt. A single Nancy Grace Roman Space Telescope visit near the ecliptic yielded 153 trans-Neptunian object candidates as faint as F146 = 28.99 AB. Counts roughly double per magnitude from F146 = 26 to 28 ($\\alpha = 0.32 \\pm 0.09$ mag$^{-1}$). We detect 59 candidates at F146 $\\geq 28$, but declining completeness leaves any turnover unresolved. Assuming a geometric albedo of 0.10, we estimate diameters of 25--155 km (median 53 km) for the 21 candidates with distances constrained to 30--60 au. At $28 \\leq \\mathrm{F146} < 28.5$, the 95% upper limit on the fraction beyond 60 au ranges from 22% to 41%, depending on the radial model. A separate multiday Roman survey places eight brighter candidates beyond 60 au, including three at 91--100 au with estimated diameters of 160--264 km for the same albedo.\n    "
     },
-    "2612.48788": {
-        "title": "White dwarf pollution in open clusters: Comet injection driven by cluster tides in the Hyades",
+    "2612.49162": {
+        "title": "PROTEUS: simulating the coupled interior-atmosphere evolution of rocky planets through deep time",
         "authors": [
-            "Xabier P\u00e9rez-Couto",
-            "Eva Villaver",
-            "Nooshineh F. Zabihi",
-            "Alexander J. Mustill",
-            "Santiago Torres",
-            "Minia Manteiga",
-            "Jose Luis Gragera-M\u00e1s"
+            "Tim Lichtenberg",
+            "Harrison Nicholls",
+            "Mara Attia",
+            "Laurent Soucasse",
+            "Patrick Bos",
+            "Mariana Sastre",
+            "Dan J. Bower",
+            "Robb Calder",
+            "Lorenzo Cesario",
+            "Emeline Decocq",
+            "Marijn R. van Dijk",
+            "Mohammad Farhat",
+            "Mark Hammond",
+            "Leoni Janssen",
+            "Tadahiro Kimura",
+            "Imre Kisv\u00e1rdai",
+            "Yamila Miguel",
+            "Ioannis Panagiotou",
+            "Flavia C. Pascal",
+            "Raymond T. Pierrehumbert",
+            "Emma Postolec",
+            "Ben Riegler",
+            "Sara Seager",
+            "Oliver Shorttle",
+            "Stef Smeets",
+            "Hanno Spreeuw",
+            "Karen Stuitje",
+            "Shang-Min Tsai",
+            "Anna Grace Ulses"
         ],
         "keywords": "",
         "figures": [
             {
-                "url": "https://arxiv.org/html/2612.48788v1/hyades_acrit_final_new.png",
-                "caption": "Figure 1: Upper panel, strength of the cluster tidal field at the WD location, $\\rho_{\\rm eff}$, as a function of the distance to the cluster centre $R$ (pc). Lower panel, same for the critical semi-major axis above which the loss cone is filled, $a_{\\rm crit}$.\nThe seven known Hyades WDs within the tidal radius are shown for reference (polluted WDs as diamonds and non-polluted WDs as circles). The grey shaded region indicates the $1\\sigma$ interval derived from the final 2000 MCMC walkers. The solid line is for the fiducial $M_{\\rm WD}=0.7$ $M_{\\odot}$. For comparison, we show in both panels as a dashed line the uniform density and the Galactic-tide value for a $M_{\\rm WD}=0.7$ $M_{\\odot}$ star, as obtained by Pham and Rein (2024)."
+                "url": "https://arxiv.org/html/2612.49162v1/proteus_modules_schematic.png",
+                "caption": "Figure 1: Module groups of the PROTEUS framework. Interior structure:\nZalmoxis ([ref-lichtenberg26]), on the PALEOS equations of state ([ref-attia26]). Mantle energetics: Aragog\n([ref-lichtenberg26]), SPIDER\n([ref-bower18]), and a boundary-layer\nmodel. Atmosphere: AGNI\n([ref-nicholls25a];\n[ref-nicholls25b]) and JANUS ([ref-graham21],\n[ref-graham22]). Radiative transfer: SOCRATES\n([ref-manners2024fast];\n[ref-manners24-tech]), with measured\nsurface reflection properties ([ref-hammond25]). Chemistry:\nVULCAN kinetics ([ref-tsai17], [ref-tsai21]) and FastChem equilibrium\n([ref-kitzmann24]). Outgassing:\nCALLIOPE\n([ref-bower22];\n[ref-nicholls24];\n[ref-shorttle24]) and atmodeller\n([ref-bower25]), with LavAtmos rock vapour\n([ref-vanbuchem23]). Escape: ZEPHYRUS\n([ref-postolec26a]). Star: MORS ([ref-johnstone21]).\nTides and orbit: LovePy\n([ref-hay19];\n[ref-nicholls25c]) and Obliqua\n([ref-vandijk26];\n[ref-vandijk26b]). Accretion:\nMorrigan ([ref-kimura25]). Observation and\ninference:\npetitRADTRANS ([ref-molliere19]; [ref-nasedkin24]) and a Bayesian\noptimisation module\n([ref-nicholls26]) operate on the output and are not\nshown."
             }
         ],
-        "abstract": "Between a quarter and a half of white dwarfs (WDs) are polluted by metals, yet the mechanisms that deliver this material remain debated. External channels, such as Galactic tides and stellar flybys, have so far been evaluated only for field stars, neglecting the denser, kinematically colder open clusters in which many WDs were born. The Hyades hosts seven WDs within its tidal radius, four of them polluted. We investigate whether cluster tides, or the higher rate of stellar flybys, can trigger comet injection consistent with the observed pollution of the Hyades WDs. We develop an analytic model of the tidal field of an open cluster and show that it reduces to the Galactic-tide formalism with the local density replaced by an effective density, $\\rho_{\\rm eff}=[\\bar{\\rho}_{\\rm enc}(R)-\\rho(R)]/2$, which peaks near the cluster centre. We apply it to seven single Hyades WDs with Gaia astrometry and ESPRESSO/HIRES radial velocities, and quantify the effect of each close stellar encounter using Monte Carlo linear orbit propagation. Adopting a Sun-like exo-Oort cloud, conservatively depleted by cluster stripping and asymptotic giant branch (AGB) mass loss, we predict accretion rates of $\\sim10^{6}\\,$g$\\,$s$\\,^{-1}$. Our instantaneous rates agree to within 1 dex with those inferred from UV silicon abundances for the three known DAZs, and lie at or below the upper limits for the two unpolluted WDs. We identify 3--8 recent loss-cone-filling encounters per WD. In our impulsive approximation, their contribution is typically an order of magnitude smaller than that of the cluster tide, although still above the UV detection threshold for most WDs. Cluster tides can provide an efficient channel for WD pollution in open clusters. Our framework offers a simple way to estimate cluster-tide-driven accretion rates and to select the most promising targets for UV spectroscopic searches for metal pollution.\n    "
+        "abstract": "PROTEUS (this https URL) is an open-source framework that simulates the coupled evolution of the interiors and atmospheres of rocky planets and sub-Neptunes through deep time. A simulation begins in the magma ocean epoch of a young planet and ends with a solid mantle or permanently molten interior, beneath an atmosphere that is outgassed, altered, or lost. Interior structure, mantle energetics, volatile exchange, atmospheric energy balance, escape, the host star, tides, and accretion events are each modelled by a separate module. PROTEUS integrates these modules forward in time, so that each responds to the current state of the others, and derives synthetic spectra and phase curves from the evolved planet. Because the terrestrial planets of the Solar System passed through the same regime, the framework also serves to reconstruct the early Earth, Venus, Mars, and Mercury. PROTEUS is written in Python and configured through a single TOML file.\n    "
     },
-    "2612.48796": {
-        "title": "A Computational Free Lunch: Profiling Linear Nuisance Terms in Transit Fits",
+    "2612.50386": {
+        "title": "Time Origins and Metadata Defects in ESA Gaia DR4 VOParquet and TAP Products",
         "authors": [
-            "David Kipping",
-            "John Moynihan",
-            "Daniel A. Yahalomi"
+            "River Tamoor Baig"
         ],
         "keywords": "",
         "figures": [
             {
-                "url": "https://arxiv.org/html/2612.48796v1/cost_vs_N_rhat.svg",
-                "caption": "Figure 1: \nComparison of the wall-time for a stretch-move MCMC to reach $\\hat{R}<1.1$ when fitting Kepler transits of HAT-P-7\u2009b. Each epoch is modeled as a product of a quadratic trend and a 7-parameter transit model, thus producing $67$ free parameters for $$N=20$$ transits. Without profiling (blue points), sampling the large parameter volume comes at enormous computational expense. Profiling (orange points) the linear (the quadratic coefficients) greatly reduces this cost, by a factor of 878 for N=20 for example.\n"
+                "url": "https://arxiv.org/html/2612.50386v1/fig1_tperi_proof.svg",
+                "caption": "Figure 1: Radial velocities folded on the J2017.5 phase axis. The solid blue and dashed vermilion curves use the same orbital elements with periastron measured from J2017.5 and J2010.0, respectively. Panels (a) and (b) show an SB1 and an AstroSpectroSB1 in NssTwoBodyOrbit. The periods in (c) and (d), a spectroscopic orbit and BH3, exceed the $2{,}739.375$ d difference between origins. The uncertainties on the individual offsets are conditional on fixed elements."
             },
             {
-                "url": "https://arxiv.org/html/2612.48796v1/corner_N20x.png",
-                "caption": "Figure 2: \nCorner plot of the joint posterior of the transit parameters of $N=20$ epochs of HAT-P-7\u2009b, using Kepler. The blue dashed lines correspond to a full 67 parameter MCMC, spanning the 7 transit parameters shown and 60 trend parameters (3 per epoch). The orange solid lines correspond to an MCMC whicn profiles out the linear trend terms and runs 878 times faster, yet still matches the fully sampled version. Green dot-dashed contours correspond to pre-whitening the data rather than jointly fitting, leading to a noticeable distortion.\n"
+                "url": "https://arxiv.org/html/2612.50386v1/fig2_bh1_and_phase_cdf.svg",
+                "caption": "Figure 2: (a)\u00a0Residuals for 64 retained AL transits of BH1 after fitting five astrometric nuisance parameters at each origin. The unweighted rms falls from 1.586 mas (J2010.0, open triangles) to 0.0357 mas (J2017.5, filled circles). Shared error bars include a 0.05 mas floor in quadrature. (b)\u00a0Fraction exceeding each absolute wrapped phase displacement for all $6{,}596{,}994$ primary solutions (solid) and the maximum per source for $5{,}732{,}880$ distinct IDs (dashed). The dotted line is the uniform-phase expectation $1-2x$. The lower strip shows the excess $P-(1-2x)$ in percentage points (pp); dots mark the 0.01-cycle grid maxima at $x=0.26$ ($$+0.81$$ and $+1.58$\u00a0pp, versus +0.81 and $+1.57$\u00a0pp at $x=0.25$)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.50386v1/fig3_archive_defects_overview.svg",
+                "caption": "Figure 3: Four tests of the stored $$q$$uantities. (a)\u00a0Median and 5th\u201395th percentiles of ApEmission spec ($N=6{,}774$) and phot ($N=42{,}172$) uncertainties in representative shard ApEmission_000_001_001 (the espcs channel is omitted from the panel and verified via the seven-row algebraic closure in Section\u00a0V). The middle line is labeled mm in both plotted groups. (b)\u00a0Sky residuals for the 34 matched pairs among 38 eligible ResolvedPairOrbit systems. All 34 favor J2017.5 (median 13.75 mas) over J2010.0 (169.91 mas). The January 1.0 trials in 2016 and 2000 give 70.29 and 91.38 mas. Boxes span the interquartile range, whiskers extend to the most extreme values within 1.5 such ranges of the box, and circles show more distant values. (c)\u00a0Absolute phase residuals for 387 single-system solutions with the external RV date held fixed. The median falls from 0.2473 to 0.0084 cycle. J2017.5 wins in 346 cases and in 151 of 152 with $r<0.002$ and $u<0.05$. (d)\u00a0Microlensing parallax reference q versus level-0 and level-2 peak times. The diagonal assumes both a common origin and the same reference instant as the plotted peak. The level-0 peak plus $5{,}197.5$ d reproduces q within $20.12\\,\\mu$s for all 1,360 events (inset)."
+            },
+            {
+                "url": "https://arxiv.org/html/2612.50386v1/fig4_sso_xp_and_logage.png",
+                "caption": "Figure 4: Spacecraft timing and logarithmic stellar ages. (a)\u00a0In bin 00 the fitted $B$P and RP delays remain nearly constant as the projected barycentric delay B varies. The dashed line shows a unit slope anchored to the BP median at $B=0$. The enlarged strip shows every available band measurement from the $31{,}197$ nine-CCD matches, including single-band cases. (b)\u00a0Ages from the median of 100 logage draws per star compared with ApXp in row group 0. The diagonal is equality in Gyr. The ages agree with both descriptions in (b). The delays contradict both barycentric declarations in (a)."
             }
         ],
-        "abstract": "The astrophysical model of one or more exoplanet transits can be typically handled with a modest set of parameters (~O[10]), and thus its dimensionality rarely represents a major computational concern in Bayesian inference. However, instrumental and stellar signals are often mixed with that of the transit, potentially leading to significant bloat in dimensionality. Pre-whitening of the data is common, but it fails to propagate the uncertainties and covariances of the nuisance parameters into the final transit posteriors, risking bias and inaccurate marginalized uncertainties. On the other hand, full sampling of the entire parameter volume is often computationally prohibitive. In this work, we demonstrate mathematically how profile likelihoods yields nearly exact transit posteriors and Bayesian evidences for linear nuisance models with fixed, homoscedastic noise and diffuse priors on the nuisance terms. In a test case of twenty Kepler transits of HAT-P-7b with polynomial trends, we verify this claim and show it reduces the computational cost by nearly three orders-of-magnitude, as well as being unbiased unlike pre-whitening. We also show profiling linear terms can be extended to Gaussian process likelihoods at almost no additional expense. Although profiling has already been enacted in numerous past transit studies, our work formalizes its accuracy and conditions for reliable use.\n    "
-    },
-    "2612.48938": {
-        "title": "Water in Protoplanetary Disks with JWST-MIRI: Supersonic Velocities at $< 1$ au, Consistent with High Turbulence",
-        "authors": [
-            "John McCaskill",
-            "Andrea Banzatti",
-            "Sebastiaan Krijt",
-            "Giovanni Rosotti",
-            "Colette Salyk",
-            "Beno\u00eet Tabone",
-            "Ke Zhang",
-            "Klaus M. Pontoppidan",
-            "Till Kaeufer",
-            "Paola Pinilla",
-            "Jenny K. Calahan",
-            "Edwin A. Bergin",
-            "Mar\u00eda Jos\u00e9 Colmenares",
-            "Geoffrey A. Blake",
-            "JDISCS Collaboration"
-        ],
-        "keywords": "",
-        "figures": [
-            {
-                "url": "https://arxiv.org/html/2612.48938v1/figures/model_line_grid_new.png",
-                "caption": "Figure 1: Illustration of the effect of local non-thermal line broadening on opacity overlap, demonstrated here for a single parcel of gas with $T=900\\mathrm{~K}$ and $N=10^{18},10^{19}\\mathrm{~cm^{-2}}$ moving in the frame of the disk. Left panels: Normalized profiles for $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O}$ O-P line pairs with separations of 1.7 (top) and 6.5 km/s (bottom) and $\\Delta v_{\\mathrm{turb}}=0$ (i.e. thermal $\\Delta v_{\\mathrm{th}}$ only), 2, 5, 10\u00a0km/s, where $\\Delta v$ is the standard deviation of a Gaussian line profile (see Appendix B). As $\\Delta v_{\\mathrm{turb}}$ broadens lines beyond $\\Delta v_{\\mathrm{th}}$, the lines increasingly overlap, causing mutual saturation and a decrease in the total flux (thick solid) compared to the sum of the two lines when ignoring the overlap (red dotted), quantified as $\\Delta\\mathcal{O}=F_{1+2}/(F_{1}+F_{2})$, i.e., the ratio of the integrals under the solid and dotted curves. Right panel: $\\Delta\\mathcal{O}$ is sensitive to $\\Delta v_{\\mathrm{turb}}$, $\\Delta\\lambda$, and the column density. While MIRI cannot resolve the line shapes in the left panels (instrumental and Keplerian broadening are included in Figure 2), the flux decrease due to opacity overlap in line pairs with separations $\\sim 1$\u201310\u00a0km/s is large enough to constrain $\\Delta v_{\\mathrm{turb}}$ (see Section\u00a02 and Figure 2)."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48938v1/line_grid.png",
-                "caption": "Figure 2: Best-fit results from the procedure described in Section II.2 for the \u201cturbulent\u201d and \u201cthermal\u201d models. Lower panels show O-P line pairs where transitions are separated by 1\u20137\u00a0km/s (with a Gaussian to show each transition) as an illustration of the overlap effect (Figure 1), in comparison to isolated O-P pairs that fully overlap, which both models fit equally well (upper panels). The two models over the full fitted range are shown in Appendix C. The green dashed model shows how these lines would be narrower as observed with MIRI\u2019s resolving power in the absence of line broadening by Keplerian rotation [15]. The panel to the right shows the effect of line opacity overlap over the larger number of line pairs included in the fits."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48938v1/fit_comparison+hist.png",
-                "caption": "Figure 3: Top: Radial profiles (black) from our \u201cturbulent\u201d fit to CI\u00a0Tau as described in Section II.2, where the radius on the x-axis is from the resolved Keplerian broadening of line widths (Figure 2). Previous fits to CI\u00a0Tau are included for comparison: the parametric radial profile from [87] and the 3-component fit from [116]. Bottom: the three fits are compared on part of the spectrum; the standard deviation of residuals from our turbulent model is a factor of $\\sim 2$\u201310 smaller than residuals from previous models (histogram to the bottom right, considering pixels with $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O}$ lines only). Details on the comparison between the different models are reported in Appendix C. A star marks the two line pairs used for the line-broadening diagnostic ratio in Figure 4."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48938v1/Radial_profiles.svg",
-                "caption": "Figure 3: Top: Radial profiles (black) from our \u201cturbulent\u201d fit to CI\u00a0Tau as described in Section II.2, where the radius on the x-axis is from the resolved Keplerian broadening of line widths (Figure 2). Previous fits to CI\u00a0Tau are included for comparison: the parametric radial profile from [87] and the 3-component fit from [116]. Bottom: the three fits are compared on part of the spectrum; the standard deviation of residuals from our turbulent model is a factor of $\\sim 2$\u201310 smaller than residuals from previous models (histogram to the bottom right, considering pixels with $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O}$ lines only). Details on the comparison between the different models are reported in Appendix C. A star marks the two line pairs used for the line-broadening diagnostic ratio in Figure 4."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48938v1/fig_turb_ratios_hist_R6.svg",
-                "caption": "Figure 4: Distribution of flux ratio values for the local-broadening diagnostic defined in the text (using isolated O-P line pairs with $E_{u}\\sim 6000$\u00a0K). The grey datapoints show measurements in the JDISCS-Cycle1 sample from [15]; their median value is consistent with CI\u00a0Tau and $\\sim 9\\sigma$ away from its thermal model (Figure 2). The shaded region shows values from slab models spanning properties found for the hot reservoir in [116] and this work ($$T=$700$\u20131100\u00a0K and $N=5\\times 10^{17}$\u2013 5 $\\times 10^{18}$\u00a0cm-2). Values at different $\\Delta v$ for a model with T= 950\u00a0K and $N=1\\times 10^{18}$\u00a0cm-2 are shown at the bottom for reference."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48938v1/x1.png",
-                "caption": "Figure 5: Full fit results for CI\u00a0Tau. The total models from the \u201cturbulent\u201d and \u201cthermal\u201d fits reported in Table 2 are shown in silver and red, respectively: blended lines where transitions partly overlap become clearly visible in the excess red flux from the thermal model (see Section II for details). The individual water fit components (5 in total) are reported in different colors for the turbulent model, to illustrate their relative contribution across MIRI wavelengths."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48938v1/x2.png",
-                "caption": "Figure 5: Full fit results for CI\u00a0Tau (continued)."
-            }
-        ],
-        "abstract": "Gas dynamics play a fundamental role in disk evolution and planet formation, and obtaining measurements in inner disks is today a priority. In this work, we show that water spectra observed with JWST-MIRI now provide the opportunity to measure line broadening from the local velocity dispersion, down to 1-$10\\%$ of MIRI's resolving power, from the mutual saturation of partly overlapping transitions. We use a water spectrum from the JDISC Survey observed from the disk of CI Tau and perform a multicomponent slab retrieval that simultaneously fits for: 1) the decoupled excitation of multiple water bands, 2) the disk-rotation Keplerian broadening, and 3) the local-motion line broadening. A significant supra-thermal velocity is clearly favored in the hotter inner disk reservoir (1000-1400 K), indicating a velocity dispersion with $\\sigma \\sim 4$-5 km/s. This is up to a factor of 7 larger than thermal broadening ($\\sim 0.75$ km/s), demonstrating that the disk surface is highly dynamic. We introduce an empirical diagnostic for local line broadening and find that CI Tau is consistent with several T Tauri disks, suggesting that Mach velocities of $\\sim 2$-2.5 are common at $< 1$ au. If attributed to turbulence, this implies $\\alpha \\gtrsim 1$ in the disk surface at $< 0.5$ au, consistent with an MRI-active region. Measuring the local velocity dispersion from MIRI spectra has far-reaching implications for our understanding of disk dynamics, chemistry, and planet formation, including the processes that govern accretion, dust and pebbles, and water abundance in the terrestrial-planet region.\n    "
-    },
-    "2612.48964": {
-        "title": "LightCurve-aware Atmospheric Retrieval (LiCAR) I. Test on JWST NIRSpec observations of WASP-39b",
-        "authors": [
-            "D. Srivastava",
-            "A. Niedzielski",
-            "Q.Changeat"
-        ],
-        "keywords": "",
-        "figures": [
-            {
-                "url": "https://arxiv.org/html/2612.48964v1/fig_schematic.svg",
-                "caption": "Figure 1: LiCAR. The atmospheric parameters $\\boldsymbol{\\theta}_{\\mathrm{atm}}$ give the transmission spectrum $\\delta(\\lambda)$, which together with the orbital ($\\boldsymbol{\\theta}_{\\mathrm{orb}}$), limb-darkening ($\\boldsymbol{\\theta}_{\\mathrm{LD}}$), and systematics ($\\boldsymbol{\\theta}_{\\mathrm{sys}}$) parameters gives the model lightcurves $m(\\lambda,t)$ of all channels. The likelihood compares them with the measured fluxes $y(\\lambda,t)$ for a given noise model ($\\boldsymbol{\\theta}_{\\mathrm{noise}}$). Blue: model parameters; orange: data; green: model; red: joint posterior of all sampled parameters. In this work we sampled the time of mid-transit and kept the other orbital parameters and $\\boldsymbol{\\theta}_{\\mathrm{LD}}$ fixed."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48964v1/fig_white_light.svg",
-                "caption": "Figure 2: White-light lightcurves of the five data sets. Top: normalised flux with the fitted transit, ramp, and trend. Bottom: the template $r_{c}$ (Eq. (4)) minus a constant with the fitted ramp and trend."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48964v1/fig_noise_models_inferno.png",
-                "caption": "Figure 3: The first realisation of each simulated noise model on the G395H data of both detectors, with the shared noise at the strong level ($k=2$). Top: the noise added to every channel and time step. Bottom: the noise in three example channels (offset for clarity). The dashed lines (top) and the grey band (bottom) mark the start and end of the transit. W is white noise."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48964v1/fig_two_solutions.svg",
-                "caption": "Figure 4: G395H spectrum extracted in the first step of the traditional two-step analysis, with the best-fitting model of each of the two water solutions of its second step (highest likelihood within each solution, each with its own depth offset of NRS1). Middle: residuals of both models (dots: more water; crosses: less water). Bottom: difference between the two models (less minus more water) in units of the depth uncertainties."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48964v1/fig_joint_cube.png",
-                "caption": "Figure 5: Lightcurves of the LiCAR fit of all three data sets, with the template. Columns: G140H, PRISM, and G395H. Top: the observed flux of each channel, normalised by its median. Middle: the LiCAR model at the maximum-likelihood point, including the flux levels, the ramp, and the template. Bottom: the residuals divided by the scaled uncertainties. White rows mark the gaps between the two detectors."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48964v1/fig_prism_cube_draft.png",
-                "caption": "Figure 6: Lightcurves of the PRISM data alone, fitted with LiCAR. Columns: independent noise, the template, and the GP with learned loadings, whose model includes the fitted shared series. Top: observed flux; middle: model at the maximum-likelihood point; bottom: residuals divided by the scaled uncertainties."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48964v1/fig_injection.svg",
-                "caption": "Figure 7: Posterior of the water abundance from the G395H lightcurves before and after injecting shared noise of type S1 at the strong level in only two realisations. Left: the traditional two-step analysis. Right: LiCAR with independent noise. Both include the depth offset between the two detectors."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48964v1/fig_h2o_g395h.svg",
-                "caption": "Figure 8: Posterior of the water abundance from the G395H data alone. Left: the traditional two-step analysis, with the tilt step corrected before the fit or fitted, and with the two pipeline versions. Right: LiCAR with different noise treatments and with the tilt step fitted. Each curve is scaled to a peak of 1. The grey band is the 68% interval of the same analysis of all three data sets."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48964v1/fig_corner_atm.svg",
-                "caption": "Figure 9: Posteriors of the atmospheric parameters from LiCAR with the template (solid) and the traditional two-step analysis (dashed), for G395H alone (blue) and all three data sets (orange). The contours enclose 39% and 86% of each posterior."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48964v1/fig_joint_spectrum.svg",
-                "caption": "Figure 10: Transmission spectrum of WASP-39\u2009b from all three data sets. Top: the LiCAR spectrum, obtained by fitting the depth of each channel with the other parameters at their best-fitting values (Sect. 2), with the LiCAR model at the maximum-likelihood point. This spectrum is shown for display only and is not fitted. Bottom: the spectrum extracted in the first step of the traditional two-step analysis, with the best fit of the second step. Each data set is shifted by its fitted depth offset, relative to G395H NRS2 for LiCAR and to G395H for the two-step analysis. The residuals are in units of the depth uncertainties."
-            }
-        ],
-        "abstract": "Usually, exoplanet atmospheric retrievals fit a transmission spectrum, which is reduced from the lightcurves channel by channel, with independent depth uncertainties. Such a reduction hides the effect of systematics shared between channels in James Webb Space Telescope data. We present LightCurve-aware Atmospheric Retrieval (LiCAR), which fits an atmospheric model directly to the spectroscopic lightcurves. LiCAR samples the atmosphere together with the transit times, depth offsets, and instrumental trends, along with a suitable model of the shared noise. We tested the retrieved uncertainties on simulated Near Infrared Spectrograph (NIRSpec) G395H lightcurves with known shared noise, and applied LiCAR and a traditional two-step analysis to NIRSpec G395H, PRISM, and G140H transits of WASP-39b. When the noise covariance is known, traditional fitting of the spectrum or of the lightcurves with LiCAR constrains the atmosphere equally well. When shared noise is treated as independent, both approaches underestimate their uncertainties, but the two-step analysis more severely, and this cannot be discerned from the fit to the spectrum. A common-mode template or a Gaussian process with the same amplitude in every channel does not correct for this shared noise, but one whose amplitude is learned for each channel brings the uncertainties close to the correct values. From the G395H data alone, LiCAR finds the same atmosphere for every noise treatment, whereas the two-step analysis also allows a second solution, looking almost the same in the spectrum, with about a hundred times less water. Adding the G140H and PRISM data removes the second solution, and both analyses agree. LiCAR helps to show that fitting the lightcurves directly matters most when the noise is shared between channels and the spectrum alone allows more than one solution of the atmosphere.\n    "
-    },
-    "2612.49139": {
-        "title": "From Orbits to Observations: Predicting Planet Positions for Roman Coronagraph Reflected Light Imaging Using Gaia DR4 Astrometry",
-        "authors": [
-            "Clarissa R. Do \u00d3",
-            "Amanda Chavez",
-            "Ellis Bogat",
-            "\u00d3scar Carri\u00f3n-Gonz\u00e1lez",
-            "Sarah Blunt",
-            "Alexander Venner",
-            "Jingwen Zhang",
-            "Vanessa P. Bailey",
-            "Schuyler G. Wolff",
-            "William Thompson",
-            "William O. Balmer",
-            "Beth A. Biller",
-            "Wolfgang Brandner",
-            "Steven Giacalone",
-            "Julien H. Girard",
-            "Caleb K. Harada",
-            "Samantha N. Hasler",
-            "Justin Hom",
-            "Isabela G. Huckabee",
-            "Brianna Lacy",
-            "Zhexing Li",
-            "Jorge Llop-Sayson",
-            "Bruce Macintosh",
-            "Mark S. Marley",
-            "Dimitri Mawet",
-            "Maxwell A. Millar-Blanchaer",
-            "Laurent Pueyo",
-            "Susan Redmond",
-            "Dmitry Savransky",
-            "Nicholas Schragal",
-            "Karl R. Stapelfeldt",
-            "Arthur Vigan",
-            "Jason J. Wang",
-            "Marie Ygouf"
-        ],
-        "keywords": "",
-        "figures": [
-            {
-                "url": "https://arxiv.org/html/2612.49139v1/reflected_light_geometry.svg",
-                "caption": "Figure 1: Orbital geometry relevant to reflected light detectability,\nillustrated with a representative orbit based on posterior medians\nfrom our RV-only fit for 47\u00a0UMa\u00a0c.\n(a) The illuminated fraction of the planetary disk at selected\norbital positions for an inclination of $60^{\\circ}$. The adjacent\nside view looks along the line of nodes and marks periastron and\napastron. The gray dashed line marks the sky plane through the star,\nand the arrow points toward the observer. Peach and lavender indicate\nthe regions toward and away from the observer, respectively.\n(b) The same orbit viewed at inclinations of $0^{\\circ}$, $60^{\\circ}$,\nand $90^{\\circ}$, with phase disks shown at the same two true anomalies\nin each projection.\n(c) A face-on view marking periastron and apastron. The orange dashed\nand dash-dotted circles mark the adopted inner and outer working\nangles for Roman Coronagraph Band\u00a01 (575\u00a0nm), $0.156\\arcsec$ and\n$0.447\\arcsec$, respectively."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49139v1/roman_shortlist_18_months.png",
-                "caption": "Figure 2: Roman Band\u00a01 forecasts for the 14 shortlisted planets\nfrom 2026 December\u00a01 through 2028 May\u00a031. For each planet, the left panel shows the predicted sky position on 2027 January\u00a01 from RVs alone (gray) and RVs combined\nwith Gaia DR4 astrometry (pink). Solid and dashed contours enclose\n68% and 95% of the posterior, respectively. North is up and east\nis to the left. The star marks the host, and the dotted circles\nmark the inner and outer working angles. The right panel shows the\nfraction of posterior draws reaching $\\mathrm{SNR}=5$ in a 10\u00a0hr\nexposure under optimistic (solid) and conservative (dashed)\nperformance. Gray shading marks dates excluded by solar elongation\nor the adopted Galactic Bulge survey schedule. The vertical dotted\nline marks 2027 June\u00a01, after the first six months. We adopt\nwide field imaging at 300\u00a0zodi for $\\epsilon$\u00a0Eri\u00a0b and\nnarrow field imaging at 1\u00a0zodi for the other targets. For 14\u00a0Her\u00a0b, the joint fit also includes JWST relative astrometry of planet\u00a0c."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49139v1/eps_eri_orbits_joint_histograms.svg",
-                "caption": "Figure 3: Orbital constraints for $\\epsilon$\u00a0Eridani\u00a0b from RVs alone (gray) and from RVs combined with Gaia DR4 astrometry\n(pink). The upper panels show 90 posterior draws from each fit. In the joint fit panel, blue points mark the predicted planet position on 2027 January\u00a01 for each plotted orbit. Dotted circles in both panels mark the inner and outer working angles of the adopted Roman Band\u00a01 mode. The lower panels\nshow the posterior distributions of planet mass, inclination,\nsemi-major axis, and eccentricity. For the RV-only case, the mass distribution reflects the adopted isotropic inclination prior. The astrometry constrains the orbital orientation and\nnarrows the range of planet masses consistent with the RVs."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49139v1/eps_eri_sky_detectability.svg",
-                "caption": "Figure 4: Predicted sky position and Band\u00a01 detectability of\n$\\epsilon$\u00a0Eri\u00a0b from RVs alone (gray) and RVs combined with\nGaia DR4 astrometry (pink). The left panel shows the\n68% (solid) and 95% (dashed) sky position contours on 2027\nJanuary\u00a01, with north up and east to the left. The star marks\nthe host, and the dotted circles mark the 0.301 and 0.994\u00a0arcsec\nworking angles of the wide field mode. The top right panel shows\nthe probability of reaching $\\mathrm{SNR}=5$ in 10\u00a0hr at 300\u00a0zodi\nunder optimistic (solid) and conservative (dashed) performance.\nDots mark each curve\u2019s maximum on eligible dates. Gray shading\nmarks the solar exclusion before 2026 December\u00a029. The curves\nend on 2027 February\u00a011, the last day before the adopted Galactic\nBulge survey exclusion. The middle right panel shows the planet\u2019s separation with time during those dates relative to the outer working angle. The bottom right panel shows the planet\u2019s phase angle with time."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49139v1/eps_eri_band4_clouds_18mo.svg",
-                "caption": "Figure 5: Roman Coronagraph Band\u00a04 wide-field forecasts\nfor $\\epsilon$\u00a0Eridani\u00a0b from the joint RV + Gaia DR4\nfit. The sky position, projected separation, and phase\nangle panels follow the conventions of\nFigure\u00a04.\nThe upper right panel shows detection probabilities\nfor cloudy atmospheres only, assuming 10\u00a0hr at\n300\u00a0zodi under optimistic (solid) and conservative\n(dashed) performance. Gray and blue shading indicate\nsolar elongation and Galactic Bulge Time Domain Survey\nexclusions, respectively. The bottom panel compares\nPICASO spectra for a clear atmosphere and four\n$f_{\\rm sed}$ values at the median orbital geometry\non 2027 January\u00a01 ($\\alpha_{\\rm ph}=59.0^{\\circ}$,\n$r=3.81$\u00a0AU, $R_{p}=1\\,R_{\\rm Jup}$). Gray shading\nmarks the Band\u00a01 and Band\u00a04 averaging intervals."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49139v1/ups_and_d_orbits_joint_histograms.svg",
-                "caption": "Figure 6: Same as Figure\u00a03, but for\n$\\upsilon$\u00a0Andromedae\u00a0d using the Roman Band\u00a01 narrow-field\nworking angles. The mass and semi-major axis panels include\nat least 99.5% of the draws from each fit. The Gaia\nmeasurements favor a nearly edge-on orbit and narrow the\nrange of planet masses."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49139v1/ups_and_d_sky_detectability.svg",
-                "caption": "Figure 7: Same as Figure\u00a04,\nbut for $\\upsilon$\u00a0Andromedae\u00a0d using Band\u00a01 narrow-field\nimaging, a 20\u00a0hr exposure, and 1\u00a0zodi. The dotted circles\nmark the 0.156 and 0.447\u00a0arcsec working angles. The inset\nenlarges the joint sky position prediction. The middle\nright panel shows the projected separation relative to\nthe inner working angle. Dots mark the optimistic\ndetection probability peaks."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49139v1/14_her_b_orbits_joint_histograms.svg",
-                "caption": "Figure 8: Same as Figure\u00a03, but for\n14\u00a0Herculis\u00a0b using the Roman Band\u00a01 narrow-field working\nangles. The joint fit additionally includes JWST relative\nastrometry of planet\u00a0c. The mass and semi-major axis panels\ninclude at least 99.5% of the draws from each fit."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49139v1/14_her_b_sky_detectability.svg",
-                "caption": "Figure 9: Same as Figure\u00a07,\nbut for 14\u00a0Herculis\u00a0b using a 30.75\u00a0hr exposure at 1\u00a0zodi.\nThe joint fit additionally includes JWST relative\nastrometry of planet\u00a0c. Dots mark the RV-only optimistic\npeak and the first and last dates of the joint optimistic\npeak."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49139v1/roman_band1_contrast_three_targets_observing_exposures.png",
-                "caption": "Figure 10: Predicted Roman Band\u00a01 planet-to-star flux ratio versus projected separation on 2027 January\u00a01. Gray points show\nRV-only draws and pink points show draws from the joint fits\nto RVs+Gaia DR4 astrometry. The 14\u00a0Her fit also includes\nJWST relative astrometry of planet\u00a0c. The solid teal and dashed\nbrown curves give the faintest flux ratio that reaches\n$\\mathrm{SNR}=5$ under optimistic and conservative performance,\nrespectively, at the exposure shown in each panel. We use\nwide field imaging at 300\u00a0zodi for $\\epsilon$\u00a0Eri\u00a0b and\nnarrow field imaging at 1\u00a0zodi for $\\upsilon$\u00a0And\u00a0d and\n14\u00a0Her\u00a0b. Each curve uses the joint posterior median\nexozodiacal surface brightness. Dotted vertical lines mark\nthe working angles with gray shading marking the separations outside them. The distinct bands of predicted flux ratios arise from the discrete cloud prescriptions sampled from the PICASO grid."
-            }
-        ],
-        "abstract": "Planning reflected light imaging with the Coronagraph Instrument aboard the Nancy Grace Roman Space Telescope requires predicting when exoplanets will be bright enough to detect and within the instrument's working angles. Here we forecast Band 1 (575 nm, 10% bandwidth) observing opportunities for 14 radial velocity (RV) planets over 18 months using reflected light atmospheric models and the Roman Coronagraph exposure time calculator. These forecasts helped the Roman Coronagraph Community Participation Program identify $\\epsilon$ Eridani b, $\\upsilon$ Andromedae d, and 14 Herculis b as first semester targets. We compare the original RV-only fits with joint fits incorporating Gaia Data Release 4 astrometry, which constrains orbital inclinations and longitudes of the ascending nodes for the targets. The joint fits yield inclinations of $31\\pm3^\\circ$, ${102^{+7}_{-8}}^\\circ$, and $137.7\\pm0.4^\\circ$, respectively. On 2027 January 1, the addition of Gaia DR4 data reduces the 95% credible sky areas by factors of approximately 31, 8.5, and 960 relative to the RV-only fits. For $\\epsilon$ Eridani b, the median projected separation of $1.011^{+0.050}_{-0.049}$ arcsec lies just beyond the adopted wide-field outer working angle of $0.994$ arcsec, with 36% of the posterior draws within the working angles. The median separations of $\\upsilon$ Andromedae d and 14 Herculis b are 160 and 163 mas, just 4 and 8 mas beyond the narrow-field inner working angle of 155.6 mas. Both medians fall inside that limit by February 11, favoring early observations of these targets. A second observation opportunity opens for $\\upsilon$ Andromedae d in January 2028, when its median separation reaches 169 mas.\n    "
-    },
-    "2612.49142": {
-        "title": "Predictions and Constraints for the First Roman Coronagraph Target Planets in Reflected-Light: Implications for Detections and Non-Detections",
-        "authors": [
-            "Isabela G. Huckabee",
-            "Dmitry Savransky",
-            "Nikole K. Lewis",
-            "Sarah E. Moran",
-            "Mark S. Marley",
-            "Samantha N. Hasler",
-            "Aneesh Baburaj",
-            "Bruce Macintosh",
-            "Brianna Lacy",
-            "\u00d3scar Carri\u00f3n-Gonz\u00e1lez",
-            "Jorge Llop-Sayson",
-            "Vanessa P. Bailey",
-            "Ellis Bogat",
-            "Wolfgang Brandner",
-            "Julien H. Girard",
-            "Justin Hom",
-            "Clarissa Do \u00d3",
-            "Laurent Pueyo",
-            "Jason J. Wang",
-            "Schuyler Wolff"
-        ],
-        "keywords": "",
-        "figures": [
-            {
-                "url": "https://arxiv.org/html/2612.49142v1/rl_targets_teff_mass.svg",
-                "caption": "Figure 1: The mass and estimated effective temperature $T_{\\text{eff}}$ phase space of potential Roman RL targets (blue circles), a selection of directly imaged companions (yellow squares) and hot Jupiters (red-orange triangles), Roman CGI first semester targets (pink diamonds) and Jupiter (red circle). The sources and methods for deriving mass and $T_{\\text{eff}}$ are detailed in the appendix (Tables 3 and 4). For all populations (RL, directly imaged companions, and hot Jupiters), $T_{\\text{eff}}^{4}$ = $T_{int}^{4}+T_{eq}^{4}$ where $T_{\\text{eff}}\\sim T_{int}$ for the self-luminous directly imaged companions and $T_{\\text{eff}}\\sim T_{eq}$ for the highly irradiated hot Jupiters (see section II.1 for a discussion of intrinsic temperature $T_{int}$). The RL targets are fundamentally cooler and therefore more akin to our own Jupiter than a Hot Jupiter or brown dwarf. The Roman Coronagraph will be the first instrument to observe planet photometry in this phase space."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49142v1/tps.svg",
-                "caption": "Figure 2: $T(P)$ profiles for $\\epsilon$ Eri b (left), $\\upsilon$ And d (middle), and 14 Her b (right) using the [54] parameterization at different intrinsic temperatures with the condensation curves of H2O (dashed-dotted), NH3 (dotted), KCl (solid), and ZnS (dashed) denoted in black, including the crossings of any $T(P)$ profiles as circles. These profiles were computed using mass solutions pre-Gaia DR4 (1.0$M_{J}$, 10.25$M_{J}$, and 8.9$M_{J}$ for $\\epsilon$ Eri b, $\\upsilon$ And d, and 14 Her b respectively). In all cases, the major expected cloud species will be H2O. In addition, an intrinsic temperature of 300K would result in a cloud-free atmospheres for all planets."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49142v1/epserib_1mj_final.svg",
-                "caption": ""
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49142v1/epserib_13mj_final.svg",
-                "caption": ""
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49142v1/upsAndd_10mj_final.svg",
-                "caption": ""
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49142v1/upsAndd_4mj_final.svg",
-                "caption": ""
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49142v1/14herb_89mj_final.svg",
-                "caption": ""
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49142v1/14herb_71mj_final.svg",
-                "caption": ""
-            }
-        ],
-        "abstract": "The Nancy Grace Roman Space Telescope Coronagraph Instrument aims to image the first mature giant exoplanets in reflected light. First semester operations include observations of the planets $\\epsilon$ Eri b, $\\upsilon$ And d, and 14 Her b, which have been confirmed with radial velocity but whose atmospheric compositions are unknown. We model their reflected-light spectra with the radiative transfer code PICASO for a range of intrinsic temperatures, sedimentation efficiencies, and masses. We compare the predicted Roman Coronagraph Band 1 (0.575 $\\mu$m) planet--star flux contrasts with conservative and optimistic performance predictions of the instrument. We find water clouds substantially improve detectability, and models with water clouds are 2-4$\\times$ brighter than clear models. $\\epsilon$ Eri b is the most favorable target: several cloudy scenarios exceed the predicted conservative contrast limit, and even a cloud-free scenario exceeds the predicted optimistic contrast limit. No modeled scenario for $\\upsilon$ And d or 14 Her b exceeds the conservative limit, and only a subset of cloudy scenarios exceed the optimistic limits. Regardless of planet brightness, detection is not guaranteed because the planets may fall outside the Coronagraph's field of view, and the true on-sky performance of the instrument is still unknown. At the optimistic contrast limit, a non-detection of $\\epsilon$ Eri b would suggest a high intrinsic temperature, an absence of water clouds, or deep compact clouds, whereas for the other two planets it would disfavor some water cloud scenarios, with no constraint on their modeled atmospheres at the conservative limit.\n    "
-    },
-    "2612.49143": {
-        "title": "The Discovery and Characterization of the Active Asteroid 311P/PANSTARRS (P/2013 P5)",
-        "authors": [
-            "Bryce T. Bolin",
-            "Larry Denneau",
-            "Roberto Bonamico",
-            "Dimitrios Athanasopoulos",
-            "Marco Micheli",
-            "David J. Tholen",
-            "Josef Hanu\u0161",
-            "Richard J. Wainscoat",
-            "Marco Delbo",
-            "Christoffer Fremling",
-            "Cicero X. Lu",
-            "Laura-May Abron",
-            "E. Rodrigo Carrasco",
-            "Kristin Chiboucas",
-            "Aleksandar Cikota",
-            "Jeong-Eun Heo",
-            "Brian C. Lemaux",
-            "Callie Matulonis",
-            "Teo Mo\u010dnik",
-            "John T. Rayner",
-            "Henrique Reggiani",
-            "Mat\u00edas Rodr\u00edguez-Henr\u00edquez",
-            "Roque Ruiz-Carmona",
-            "Sunny Stewart",
-            "Josh Walawender"
-        ],
-        "keywords": "",
-        "figures": [
-            {
-                "url": "https://arxiv.org/html/2612.49143v1/imaging.png",
-                "caption": "F$i$gure 1: 311P at discovery and recovery in 2013 August and during the 2025 August follo$w$-up. North is up and east is left. Red ticks mark the photocenter. Times give the mean exposure midpoint in UTC for each stack. Green and purple arrows show the projected antisolar and negative heliocentric velocity directions.\n(a) Median of four 45\u00a0s PS1 w images registered on 311P. Field stars appear at multiple positions.\n(b) Mean PS1 residual after subtraction of the trailed stellar profile normalized within $1^{\\prime\\prime}$. Each pixel gives a percentage of the flux within $3^{\\prime\\prime}$. Dashed circles mark $1.3^{\\prime\\prime}$ and $3^{\\prime\\prime}$. The solid circle marks a field source $7.07^{\\prime\\prime}$ from 311P in the fourth exposure. Each PS1 field spans $52^{\\prime\\prime}$.\n(c) Mean of three 120\u00a0s UH88 $r^{\\prime}$ images after field-star subtraction. The field spans $220^{\\prime\\prime}$ and the $40^{\\prime\\prime}$ bar corresponds to 34,400\u00a0km. The blue bracket marks the outermost $20^{\\prime\\prime}$ interval meeting our detection criterion at PA $239.2^{\\circ}$. Circles mark cataloged field sources near the tail axis.\n(d) Median of 40 Gemini South i images (6000\u00a0s) registered on 311P. The field spans $24^{\\prime\\prime}$ and the $5^{\\prime\\prime}$ bar corresponds to 8845\u00a0km. We smoothed (a) and (c) for display with Gaussian kernels of $\\sigma=0.50^{\\prime\\prime}$ and $0.86^{\\prime\\prime}$, respectively."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49143v1/tail_profiles.svg",
-                "caption": "Figure 2: Surface brightness contrast bet$w$een a strip through the tail of 311P and the mean of two flanking strips. Blue and orange denote the PS1 w and UH88 $r^{\\prime}$ observations, respectively.\n(a) Contrast in the median images as a function of PA, measured $3^{\\prime\\prime}$\u2013$6^{\\prime\\prime}$ from 311P. A flanking strip crossing the tail gives a negative contrast. Shading spans the central 68% of the contrasts measured around artificial point sources. The dotted and dot-dashed lines mark the approximate antisolar and negative heliocentric velocity directions.\n(b) Contrast along PA $239.2^{\\circ}$, determined from the UH88 images at $20^{\\prime\\prime}$\u2013$60^{\\prime\\prime}$. Circles and triangles give the means in the $3^{\\prime\\prime}$\u2013$10^{\\prime\\prime}$ interval and successive $10^{\\prime\\prime}$ intervals. We leave gaps where field sources prevent adequate coverage. Vertical bars give 1.48 times the median absolute deviation of the comparison strips. Dashed lines show the means over $20^{\\prime\\prime}$\u2013$60^{\\prime\\prime}$, $60^{\\prime\\prime}$\u2013$90^{\\prime\\prime}$, and $90^{\\prime\\prime}$\u2013$120^{\\prime\\prime}$. The upper axis uses 862\u00a0km\u00a0arcsec-1, the mean projected scale for the two nights."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49143v1/reflectance_colors.png",
-                "caption": "Figu$r$e 3: (a) GMOS-N spectrum of 311P on 2024 January 3 UT. Yellow circles and error bars show reflectance relative to PS1 r in 47 bins of 100\u00a0\u00c5 from 0.460 to 0.950\u00a0$\\mu$m, with a detector gap at 0.800\u20130.820\u00a0$\\mu$m. Shading gives the $1\\sigma$ dispersion about the Bus\u2013DeMeo C (blue) and S (orange) means. The Cg template (dashed green), based on one asteroid, best fits the 28 continuum bins and $Y-J$ (Section\u00a03). (b) The star marks the synthetic Sloan colors from all 53 GMOS-N bins through 1.010\u00a0$\\mu$m. The joint 68.27% ellipse (white) assumes Gaussian errors and a flat blue extrapolation. The cyan and gold semiaxes measure 0.0486 and 0.0234\u00a0mag. The dashed line and vertical gray band show $a^{*}=+0.050\\pm 0.052$\u00a0mag ($1\\sigma$) from the colors of O.\u00a0R. Hainaut et\u00a0al. [45] (Section\u00a0IV.1). (c) The $g-r$ and $r-i$ colors from GMOS-N (star) and the 2013 September 30 photometry (diamond). Bars give $1\\sigma$ errors in each color. Of the 8,544 comparison asteroids from the first SDSS Moving Object Catalog [58], 8,541 fall within the axes in (b) and 8,542 in (c). We randomly offset only the SDSS markers by up to 0.005\u00a0mag per axis to separate coincident points. We color the SDSS asteroids by $a^{*}$ and $i-z$ [93], as in our diagrams for 2020\u00a0CD3 and 2024\u00a0PT5 [14, 11]. Blue, red, and green mark the approximate C-, S-, and V-type loci."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49143v1/311P_uniform.png",
-                "caption": "Figure 4: Uniform frequency search using all 348 measurements. Black points show the minimum RMS over six starting poles before screening. The orange circle (2.561632910\u00a0hr) and blue diamond (2.705995644\u00a0hr) mark the two lowest distinct minima passing the $5^{\\circ}$ inertia-axis check. The red cross at 2.508510267\u00a0hr marks the unrestricted minimum, which fails this check. The lower panels show period offsets in seconds from the two minima. Open circles mark frequencies on the original coarse grid."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49143v1/shapes348.png",
-                "caption": "Figure 5: Convex models at the two lowest distinct minima passing the $5^{\\circ}$ test in Figure\u00a04. We show two equatorial views and a polar view at equal volume and scale, the ecliptic pole $(\\lambda,\\beta)$ and the inertia-equivalent axis ratios. The red curves show the joint fits at the mean APO geometry. The RMS uses the individual observing geometries for all 348 measurements (top) and for APO alone (bottom). The 2.706\u00a0hr model better fits the bright points near phase 0.05 at right, but the decrease in HST RMS from 2.73% to 2.19% favors 2.56\u00a0hr overall. Symbols show absolute standardized residuals from separate predictions fitted without APO (Appendix\u00a0C.1). The $1.5\\sigma$, $2\\sigma$ and $2.5\\sigma$ cuts retain 59, 68 and 70 points at left and 60, 67 and 71 at right. Blue circles pass all cuts, teal squares pass the two looser cuts, orange triangles pass only at $2.5\\sigma$ and magenta diamonds pass none. All six selections favor 2.56\u00a0hr on the uniform grid at $5^{\\circ}$."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49143v1/311P_orbit_mainbelt.png",
-                "caption": "Figure 6: Left. Heliocentric orbits and positions of 311P (star), Earth and Mars on 2013 August 15 from JPL Horizons. In J2000 ecliptic coordinates the $$X$$\u2013$Z$ projection (top) has an expanded vertical scale and the X\u2013$Y$ projection (bottom) has equal scales. Right. Proper semimajor axes and eccentricities of 120,060 numbered asteroids from AstDyS, colored by NEOWISE visible geometric albedo $p_{V}$ on a logarithmic scale [82]. The red star marks 311P. The other large symbols identify 51 active objects, with colors independent of albedo. Circles indicate a likely contribution from sublimation, possibly in combination with rotation as in P/2013 R3. Squares mark objects for which another mechanism is favored. Triangles denote an uncertain mechanism. The classifications follow D. Jewitt & H.\u00a0H. Hsieh [66] with updates through 2026 October 12. Filled symbols mark activity first reported since 2022. The diamond identifies P/2026 N2 [87, 25]. A central black dot marks objects plotted using osculating elements because proper elements were unavailable. Vertical lines mark mean-motion resonances with Jupiter. Along the curve, the perihelion distance equals the aphelion distance of Mars."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49143v1/observatory_lightcurves.svg",
-                "caption": "Figure 7: The 28 light curves of 311P by observatory. Black points show all 348 measurements. The red line gives the joint 2.561632910\u00a0hr model at the nominal Family\u00a0I pole $(340.3^{\\circ},-36.0^{\\circ})$, accounting for the changing observing geometry. Time runs from the first light-time-corrected epoch in each series. The headers give the UT start dates. Fluxes are relative to the mean of each series. The scales vary. Dashes span gaps longer than 0.5\u00a0hr. The gap across the six excluded HST exposures on 2015 March 19 is blank. The three HST filters on 2013 November 13 have separate normalizations."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49143v1/wise_w3.png",
-                "caption": "Figure 8: Left. WISE $12~\\mu{\\rm m}$ stack of twenty 8.8\u00a0s exposures weighted as for the photometry and smoothed with a $6.5^{\\prime\\prime}$ FWHM Gaussian. Red ticks mark 311P\u2019s predicted position. Darker pixels indicate higher flux. Right. Effective NEATM beaming parameter versus thermal inertia for a 2.56\u00a0hr spin. We digitized the approximate morning (circles) and afternoon (squares) curves from Marco Delbo\u2019s smooth-sphere calculation. Shading illustrates 5% flux errors. The measured uncertainty is 32%. Horizontal lines give $\\eta$ for $D=0.883$\u00a0km at the measured flux (dashed) and $1\\sigma$ above it (dotted)."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.49143v1/eta_gamma.svg",
-                "caption": "Figure 8: Left. WISE $12~\\mu{\\rm m}$ stack of twenty 8.8\u00a0s exposures weighted as for the photometry and smoothed with a $6.5^{\\prime\\prime}$ FWHM Gaussian. Red ticks mark 311P\u2019s predicted position. Darker pixels indicate higher flux. Right. Effective NEATM beaming parameter versus thermal inertia for a 2.56\u00a0hr spin. We digitized the approximate morning (circles) and afternoon (squares) curves from Marco Delbo\u2019s smooth-sphere calculation. Shading illustrates 5% flux errors. The measured uncertainty is 32%. Horizontal lines give $\\eta$ for $D=0.883$\u00a0km at the measured flux (dashed) and $1\\sigma$ above it (dotted)."
-            }
-        ],
-        "abstract": "We present the discovery of the active asteroid 311P/PANSTARRS by Pan-STARRS1 on 2013 August 15 and its characterization with IRTF, APO, Gemini North and South, and Keck in 2023-2025. All four discovery images show a tail at position angle $236^\\circ$. The next night we traced it about 70 arcsec southwest (60,000 km projected) at $239^\\circ$ with the UH 2.24 m telescope. No tail appears in 40 Gemini South images from 2025 August 13-14. For 100 $\\mu$m grains (density 1000 kg m$^{-3}$, albedo 0.05) accelerated by radiation pressure, $3\\sigma$ limits on steady emission are 0.11 kg s$^{-1}$ from annular photometry and 0.017 kg s$^{-1}$ for a narrow antisolar tail. Convex inversion (348 measurements, 28 light curves) favors a 2.56 hr sidereal period for all four limits ($3^\\circ$ to $10^\\circ$) on the angle between the spin and maximum-inertia axes. At the nominal $5^\\circ$ limit, 2.706 hr is the next distinct minimum. At 2.56 hr the median ecliptic poles $(\\lambda,\\beta)$ are $(341.1^{+6.6}_{-5.6},-40.8^{+5.2}_{-8.0})$ and $(157.2^{+8.4}_{-6.3},-54.5^{+6.8}_{-7.2})$ in degrees. Pooling retrograde solutions gives $a/b=1.12\\pm0.03$ and $c/b=0.56^{+0.09}_{-0.10}$ (16th-84th bootstrap percentiles). At this period, rotational mass shedding may have contributed to the dust loss observed in 2013. Our 0.460-1.010 $\\mu$m Gemini North spectrum has a slope of $+0.91\\pm0.50\\%$ per 0.1 $\\mu$m over 0.465-0.835 $\\mu$m. Synthetic Sloan colors are $g-r=0.550\\pm0.036$, $r-i=0.123\\pm0.013$, and $i-z=0.006\\pm0.016$ mag. Keck/MOSFIRE gives $Y-J=0.07\\pm0.17$ mag (AB). The Bus-DeMeo Cg template best fits the continuum and $Y-J$ ($\\chi^2_u=0.520$, $u=28$). We favor the C complex and find no significant 1 $\\mu$m band. A C-type albedo of 0.05 implies a spherical equivalent diameter of 883 m. At the planned 2034 rendezvous, Tianwen-2 will test the spin period and search for renewed activity.\n    "
-    },
-    "2612.47377": {
-        "title": "Linear stability of triangular relative equilibria under arbitrary central forces",
-        "authors": [
-            "John A. Arredondo",
-            "Alejandro C\u00e1rdenas-Avenda\u00f1o"
-        ],
-        "keywords": "",
-        "figures": [
-            {
-                "url": "https://arxiv.org/html/2612.47377v1/fig_notation.svg",
-                "caption": "Figure 1: Notation for a noncollinear triangle. The masses $m_{1}$, $m_{2}$, and $m_{3}$ run countercloc$$k$$wise around its vertices. The side of length $r_{k}$ lies opposite body k and joins the other two bodies, and $A_{k}$ is the interior angle at body k. The side $r_{1}$, for example, is the separation of bodies 2 and 3, whose mutual force function in Eq. (4) is $g_{1}=g_{23}$."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.47377v1/fig_oblate.svg",
-                "caption": "Figure 2: Stability of the triangle when one body is oblate, for motion in the plane and in the quadrupole approximation of Eq. (27). Shaded regions are linearly stable. Left: restricted limit. The curves give the critical mass fraction of the smaller primary as a function of the oblateness parameter of the larger primary ($\\eta_{1}$, blue) or of the smaller primary ($\\eta_{2}$, orange). The particle is linearly stable below the blue curve whichever primary is oblate (blue shading), and between the two curves only if the oblate primary is the smaller one (orange shading). The solid and dash-dotted curves are double roots of the particle quadratic $P_{2}$, located numerically. The dashed and dotted lines are their first-order expansions, with slopes $-(1+13/\\sqrt{69})/9$ and $(1-13/\\sqrt{69})/9$. The horizontal line gives the Newtonian value. Right: three finite masses with body 1 oblate, for $\\eta_{1}=0,0.01,0.03$. Each curve is a boundary of linear stability, a double root of the finite-mass cubic located numerically along rays of fixed $m_{2}/m_{3}$. In a scan of each ray up to $m_{2}+m_{3}=\\mu/2$, the linearly stable triangles are those between the origin and the boundary. The three shadings overlap, so that the darkest region is stable for all three values of $\\eta_{1}$."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.47377v1/fig_fc.svg",
-                "caption": "Figure 3: Largest value o$f$ the mass parameter f of Eq. (1) for which an equilateral triangle under a common force law is spectrally stable. Left: as a function of the stiffness, from Corollary 3.2. At $1/3$ every mass triple is admitted and at zero none is. Vertical lines mark the stiffnesses 2, 3, and 4, and the value $1/27$ at $\\kappa=3$ is the Gascheau\u2013Routh threshold. The strip above the panel shows the stiffnesses attained by Newtonian gravity (filled circle) and by the Manev and Schwarzschild-type laws $g=r^{-1}+r^{-2}$ and $g=r^{-1}+r^{-3}$; open circles exclude the endpoints. Right: Eq. (29) for the Manev law ($b=2$, solid) and the Schwarzschild-type law ($b=3$, dashed), plotted against the side length on a logarithmic scale, in units such that the coefficient of the second term is one. The horizontal line is the Newtonian limit and the vertical line marks $d=\\sqrt{3}$, below which the Schwarzschild-type law admits no stable triangle."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.47377v1/fig_krein.svg",
-                "caption": "Figure 4: Eigenvalues of the Hermitian matrix $\\mathsf{L}^{\\prime}_{\\Omega}$ on $\\mathcal{Z}^{\\perp}$ as functions of the frequency $\\Omega$ in units of $\\omega$. The line styles identify the four eigenvalues in ascending order. Circles mark the frequencies $\\sqrt{-z_{s}}$ calculated from the cubic. Filled and open circles indicate positive and negative energies, respectively, calculated from the eigenvectors of $\\mathsf{S}$. At a filled circle the vanishing eigenvalue crosses zero upward, and at the open circle downward, as in Eq. (41). Left, panel (a): a Newtonian equilateral triangle with masses $(0.97,0.02,0.01)$, with signatures $(-,+,+)$. The two highest eigenvalues start at 2.93 and 3, above the plotted range. Center, panel (b): the Lennard-Jones isosceles triangle $\\mathrm{I}_{1}$ (Appendix E) with masses $(0.1,0.45,0.45)$ and $\\psi_{*}=0.99\\,\\psi_{\\max}$, giving stiffnesses $(1.36,-1.66,-1.66)$ and signatures $(+,+,+)$. Right: enlargement of the first positive zero crossing of the third eigenvalue in (b). The vertical ranges of the three panels differ."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.47377v1/fig_lj.svg",
-                "caption": "Figure 5: Relative equilibria of three unit masses under the Lennard-Jones law, in the plane of half-inertia $I_{\\rm CLP}$ (Corbera et al. 2004) and force ratio $\\psi_{*}/\\psi_{\\max}$. Top: the four branches given by the two solutions $d_{1}<d_{2}$ of $\\psi(d)=\\psi_{*}$: equilateral with short ($\\mathrm{E}_{1}$) or long ($\\mathrm{E}_{2}$) sides, and isosceles with short ($\\mathrm{I}_{1}$) or long ($\\mathrm{I}_{2}$) legs. Thick segments satisfy the four strict inequalities of Theorem 3.1 and are linearly stable. Thin segments fail at least one. Bottom: enlargement of the boxed region. The diamond marks the fold at $\\psi_{*}=\\psi_{\\max}$, where the four branches meet. The circles mark the ends of the stable segments: $c_{0}=0$ and $\\operatorname{Disc}(P_{3})=0$ on $\\mathrm{I}_{2}$, and $\\kappa=2$ on $\\mathrm{E}_{2}$."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.47377v1/fig_manev.svg",
-                "caption": "Figure 6: Mass limits for linear stability under the Manev law, with a term in $r^{-2}$ added to the Newtonian one. Left: stability boundaries in the plane of the two smaller mass fractions at the rotation rates for which the equal-mass triangle has the side $r_{0}=2,5,12,40$ (colors, light to dark). Solid curves show the boundary from Eq. (29) for the law common to all pairs. Dashed curves show the boundary for the mass-dependent law of Eq. (42), a double root of the cubic located numerically along rays of fixed $m_{2}/m_{3}$. For the common law the stable triangles are those between the origin and the boundary. A scan of each ray up to $m_{2}+m_{3}=\\mu/2$ found the same for the mass-dependent law. Right: critical combined mass fraction on $m_{2}=m_{3}$ versus $r_{0}$ on a logarithmic scale, for the common law (solid) and the mass-dependent law (dashed). Circles and squares pick out the four sizes at left. Both laws approach the horizontal Newtonian limit."
-            }
-        ],
-        "abstract": "Three bodies can orbit at the corners of a rigidly rotating triangle, as the Trojan asteroids and co-orbital satellites approximately do. Under Newtonian gravity the triangle is equilateral and linearly stable only if one mass greatly exceeds the other two (Gascheau--Routh condition). Radiation pressure, oblateness, and other physical effects alter each pair force differently, changing the triangle's shape and stability. We determine which properties of three arbitrary central pair forces decide the linear stability of the triangle. We linearized the planar equations of motion of three finite masses and reduced the three internal motions to a closed-form cubic in the squared growth rate. Besides the mass fractions and the angles, its coefficients contain one number per side, the \\emph{stiffness}, which measures how steeply the force between the two bodies falls off with separation. The triangle is linearly stable when four inequalities in these quantities hold strictly, and exponentially unstable when any is violated. A massless particle with two distinct nonzero oscillation frequencies stays linearly stable when given a sufficiently small mass, provided the other two bodies form a stable pair whose radial oscillation shares neither frequency. When it shares one, and both forces on the particle have positive stiffness, the small mass destabilizes the triangle at the lower frequency but not at the higher one. Our results provide a procedure to test the stability of a rotating triangle under any central pair forces from its masses, its sides, and its pair laws. We apply it to radiation pressure, oblate bodies, and the Manev, Schwarzschild-type, and Lennard-Jones laws. For Saturn's co-orbital satellites and for the Sun, Jupiter, and a Trojan asteroid, oblateness shifts the critical mass fraction by less than one percent, so the classical condition remains adequate.\n    "
-    },
-    "2612.48505": {
-        "title": "New Analysis of the Guest Star 185 CE: (Super)nova or Comet?",
-        "authors": [
-            "Boshun Yang",
-            "Susanne M Hoffmann"
-        ],
-        "keywords": "",
-        "figures": [
-            {
-                "url": "https://arxiv.org/html/2612.48505v1/figures/fig1_nanmen.png",
-                "caption": "Figure 1: Reconstruction of Han-period Nanmen and neighboring asterisms. A and B mark the reconstructed positions of Nanmen\u2019s right-hand star from the coordinates in the Kaiyuan Zhanjing and Xu Hou Han Shu, respectively. C marks the position obtained by emending the latter text\u2019s \u201c4 du in Zhen\u201d to \u201c4 du in Jiao.\u201d The solid line joins the preferred pair, $\\alpha$ and $\\beta$ Cen; dashed lines show alternative pairs. The labels Jiao, Kang, and Zhen name three of the traditional 28 celestial lodges; Kulou names a neighboring asterism. Ancient coordinates are quoted in du, whose scale differs slightly from the modern degree. The axes give modern right ascension and declination; RCW 86 is marked by a cross, and A, B, and C use distinct enclosed symbols."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48505v1/figures/fig2_sishi.png",
-                "caption": "Figure 2: Reconstruction of \u201cNanmen is aligned at dusk\u201d in the Tsinghua manuscript Sishi for 300\u00a0BCE June\u00a020 (Julian calendar) at 19:41 local mean solar time, 42 minutes after sunset. The Sishi originated in the state of Chu, but the exact observing site is unknown. We therefore follow Ma (2024, p.\u00a031, n.\u00a04) and Jia (2026, p.\u00a0177) in placing the observer at present-day Jingzhou, Hubei ($30^{\\circ}20^{\\prime}$\u00a0N, $112^{\\circ}11^{\\prime}$\u00a0E), in the heartland of Chu. The solid black line joins $\\alpha$ and $\\beta$ Cen. Dashed lines mark alternative pairs involving Crux. Geometric altitudes are shown without refraction. Visibility in twilight is not modeled."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48505v1/figures/fig3_sn_lightcurves.jpg",
-                "caption": "Figure 3: Schematic light curves for SNe of Types Ia, Ib, II-L, II-P, and SN 1987A (Wheeler 1990). The curve for SNe Ib includes SNe Ic as well, and represents an average. For SNe II-L, SN 1979C and SN 1980K are used, but these might be unusually luminous. Note that all SN light curves start (SN becomes visible) prior to peak brightness (gray line), but for Type II-P this time interval is larger than the others. Reproduced with permission from \u201cIntroduction to Supernovae\u201d by J.\u00a0C. Wheeler, in Supernovae, edited by J.\u00a0C. Wheeler, T.\u00a0Piran, and S.\u00a0Weinberg. Copyright \u00a9 1990 World Scientific Publishing Co. Pte. Ltd. The colored highlights, guide lines, and magnitude labels were added by the present authors."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48505v1/figures/fig4_venus.jpg",
-                "caption": "Figure 4: Venus and the Pleiades, April 2020, taken with a Canon EOS camera in Jena (Germany) by SMH. The conjunction was observed $\\sim$30\u2218 above the local horizon, and it is obvious that Venus ($-4.5$ mag) is blurred and shows rays and horns, while the much fainter stars of the Pleiades ($+3$ mag) appear as clear dots. As a planet of the solar system, Venus is not distant enough to sparkle in many colors, but a supernova would."
-            }
-        ],
-        "abstract": "The nature of the guest star recorded near the Chinese asterism Nanmen in 185 CE and its association with the supernova remnant RCW 86 remain disputed. We reassess the record using early astrological terminology, newly studied star catalog data, seasonal sky descriptions, and naked-eye visibility simulations. The phrase \"chu Nanmen zhong\" should be translated as 'appeared within (the area of) Nanmen' and does not establish motion; the terms xi and nu do not specify fixed brightness levels, and the comparison 'as large as half a mat' does not distinguish a comet from a supernova. We favor the interpretation of an extraordinarily bright stellar transient over a comet. A sequential reading of the descriptions allows the brightness maximum significantly after the discovery date on 185 December 7. Together with the date of disappearance in early July 186 CE and the absence of strong nova candidates, this suggests a supernova rather than a nova. The date of disappearance allows both the Type II-L and Type Ia supernova. Catalog variants and seasonal reconstructions favor $\\alpha$ and $\\beta$ Cen as the members of Nanmen, placing RCW 86 within the relevant region.\n    "
-    },
-    "2612.48967": {
-        "title": "Testing False Positive Biosignature Scenarios with the Habitable Worlds Observatory",
-        "authors": [
-            "Edward W. Schwieterman",
-            "Joshua Krissansen-Totton",
-            "Jacob Lustig-Yaeger",
-            "Sukrit Ranjan",
-            "Natalie Hinkel",
-            "Eric Mamajek",
-            "Giada Arney",
-            "Ravi Kopparapu",
-            "Victoria Meadows",
-            "Stephanie Olson",
-            "Niki Parenteau"
-        ],
-        "keywords": "",
-        "figures": [
-            {
-                "url": "https://arxiv.org/html/2612.48967v1/Figure1.png",
-                "caption": "Figure 1: Visualization of proposed planetary processes that could lead to detectable abiotic $\\text{O}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$ and/or $\\text{O}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}$ and molecules whose presence or absence could spectrally fingerprint that scenario. While abiotic $\\text{O}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$ accumulation from H loss is thought to be favored in M dwarf HZs due to their extended pre-main sequence phases, it is also predicted to accumulate in the Venus Zone of Sun-like stars (Luger and Barnes, 2015), potentially including regions between the optimistic and conservative inner edges of the habitable zone. Reproduced from Meadows (2017), Figure 5, under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). Illustration credit: R. Hasler, V. Meadows, and S. Domagal-Goldman."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48967v1/Figure2.png",
-                "caption": "Figure 2: Simple logic matrix describing testable hypotheses and resulting interpretations of \u201cTrue Positive\u201d and \u201cFalse Positive\u201d biosignatures depending on how intrinsically rare or common they are. Adapted from the shared Living Worlds SCDD logic matrix (see also Arney et al., 2026, Figure 8); heading omitted."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48967v1/Figure3.png",
-                "caption": "Figure 3: Physical parameters and number of targets required for abiotic $\\text{O}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$ \u201cfalse positives\u201d search on rocky planets. Columns denote progress in the search for these (unconfirmed) biosignature false positives and corresponding constraints on the prevalence of the abiotic $\\text{O}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$ production mechanisms on terrestrial planets in the solar neighborhood. Rows denote required physical parameter measurements and the number of accessible targets. The variable \u201cA\u201d represents the required abundance (mixing ratio) constraint. The variable \u201cN\u201d is the number of planets that must be observed to rule out each column\u2019s prevalence scenario (X%) to 2$\\sigma$ (95% confidence). \n*Essential for science case; other gases preferred for context\n**PAL = Present Atmospheric Level\n"
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48967v1/Figure4.png",
-                "caption": "Figure 4: Graphical representation of Equation (1). The number of candidate planets that must be observed to constrain various fractions of planets with observable false positive biosignature indicators for given confidence levels."
-            },
-            {
-                "url": "https://arxiv.org/html/2612.48967v1/Figure5.png",
-                "caption": "Figure 5: Simulated spectra of planets with abiotic $\\text{O}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$. First panel: 10-bar, abiotic, $\\text{O}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$-rich atmosphere retaining a surface ocean. Second panel: 10-bar, abiotic, $\\text{O}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$-rich atmosphere following complete desiccation and loss of the ocean. Bottom panel: desiccated, $\\text{CO}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$-rich atmosphere photochemically altered to $\\text{CO}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$/CO/$\\text{O}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$ due to the absence of hydrogen-dependent catalysts. Compare with the conceptual illustrations in Figure\u00a01. Adapted from Meadows et al. (2018), Figure 8, under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/); Earth-like comparison panel omitted."
-            }
-        ],
-        "abstract": "The search for life is one of the primary science cases for the Habitable Worlds Observatory. Important potential biosignatures include molecular oxygen (O$_2$) and its photochemical proxy ozone (O$_3$), which could signify the presence of a global biosphere powered by oxygenic photosynthesis, as is the case for Earth. However, some proposed planetary processes---such as a runaway greenhouse coupled with massive hydrogen escape---could lead to the abiotic accumulation of substantial free O$_2$. It is unknown how common these processes are. We propose collecting a valuable control sample for interpreting oxygen-based biosignatures on temperate and potentially habitable planets by searching for O$_2$ and/or O$_3$ on non-habitable planets. These non-habitable planets will include those that receive too much radiation (i.e., located in the \"Venus Zone\") and those for which habitable conditions can be excluded through spectral characterization, such as a lack of water vapor. We identify near-UV sensitivity (0.25-0.40 $\\mu$m) as a key capability for detecting O$_3$ on hypothetical O$_2$-enriched Venus Zone planets, where shorter wavelengths confer advantages for inner-working-angle (IWA) and thus implied yield. If we find abiotic O$_2$ is uncommon on non-habitable planets, we can be more confident in our interpretation of O$_2$ as a biosignature on habitable worlds. On the other hand, the detection of substantial O$_2$ and/or O$_3$ on non-habitable planets would validate some predictions for planetary atmospheric evolution and demand stricter contextual standards of evidence for potential biosignatures that may be detected in the main HWO sample of candidate ExoEarths.\n    "
+        "abstract": "Applying the embedded VOTable XML time origin in ESA's Gaia Data Release 4 (DR4) orbital catalogs shifts periastron 7.5 yr (2,739.375 d) early. Although all 10 orbital VOParquet products declare J2010.0, fixed-element tests on 14 radial-velocity systems, three along-scan astrometric systems, and 34 matched resolved pairs, alongside cross-table phase comparisons, show that periastron is referenced to J2017.5. Using J2010.0 displaces orbital phase beyond 0.10 cycle for 80.44% of 6,596,994 primary solutions and beyond 0.25 cycle for 50.81%. A table-wide offset is unsafe, however, because nonzero external dates in constrained radial-velocity rows already hold full Julian Dates, while other products bind intervals or spacecraft-centric times to barycentric time. Auditing representative headers across all 142 public DR4 bulk products and selected Table Access Protocol (TAP) columns uncovers defects in 27 products beyond ESA's Known Issues as of 2026 December 22. These span three malformed XML headers, shared TAP and VOParquet unit errors across over 71 million populated cells, incompatible Unified Content Descriptors, and linear units on logarithmic stellar ages and accretion rates. In Solar System epoch spectra, headers and documentation both specify barycentric times. Measured transit delays across three archive bins support spacecraft reception times instead. I provide column-specific conversion rules, a provenance-checked Python reference implementation that suspends overrides when headers change, and numerical tests that catch errors even when metadata and documentation agree.\n    "
     }
 }
